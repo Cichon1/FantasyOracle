@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T14:06:21+00:00",
+ "updated": "2026-11-28T21:43:48+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts",
+ "reason": "player_stats,play_by_play,schedule_and_lines,ftn_charting,injury_news",
  "steps": [
   {
    "step": "bash",
@@ -13,7 +13,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 4,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 229,
+   "seconds": 187,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 89,
+   "seconds": 70,
    "ok": true
   }
  ],
@@ -94,19 +94,19 @@
    "checked": 384,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 8,
+   "manual_out_skipped": 10,
    "not_expected_next_game": [],
    "out_last_row": 40,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47940,
+  "training_snapshots": 47932,
   "rounds": {
    "QB": 50,
-   "RB": 85,
-   "WR/TE": 63
+   "RB": 72,
+   "WR/TE": 70
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 88,
+  "seconds": 69,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -116,43 +116,43 @@
    "QB": [
     [
      "Joe Burrow",
-     118.9
+     119.5
     ],
     [
      "Trevor Lawrence",
-     113.6
+     112.6
     ],
     [
      "Josh Allen",
-     111.9
+     111.1
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     109.9
+     110.0
     ],
     [
      "Christian McCaffrey",
-     106.4
+     105.6
     ],
     [
      "Bijan Robinson",
-     103.7
+     103.4
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     74.8
+     75.3
     ],
     [
      "Trey McBride",
-     70.8
+     70.7
     ],
     [
      "Isaiah Likely",
-     70.2
+     70.5
     ]
    ],
    "WR": [
@@ -162,32 +162,33 @@
     ],
     [
      "Jaxon Smith-Njigba",
-     111.4
+     111.0
     ],
     [
      "Justin Jefferson",
-     97.9
+     97.8
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 12,
-  "nfl_rows": 352,
-  "nfl_matched": 352,
+  "nfl_rows": 353,
+  "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 145,
+  "espn_out": 148,
   "espn_unmatched": [],
-  "hash": "33e4500edb4e",
+  "hash": "a6663476b960",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
    "Alec Pierce",
    "Malik Willis",
+   "A.J. Brown",
    "De'Zhaun Stribling",
    "George Holani"
   ],
-  "rows_added": 49,
-  "values_updated": 1
+  "rows_added": 51,
+  "values_updated": 21
  }
 }
