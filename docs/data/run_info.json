@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T20:02:05+00:00",
+ "updated": "2026-11-29T20:06:34+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,ftn_charting,injury_news,inactives",
+ "reason": "injury_news,inactives",
  "steps": [
   {
    "step": "bash",
-   "seconds": 37,
+   "seconds": 40,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 148,
+   "seconds": 30,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 58,
+   "seconds": 36,
    "ok": true
   }
  ],
@@ -54,9 +54,9 @@
   "inactives": {
    "nflverse_roster": 17,
    "file": "ref/inactives_2026_wk12.csv",
-   "matched": 28,
+   "matched": 36,
    "unmatched": [],
-   "total": 45
+   "total": 53
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
@@ -66,13 +66,13 @@
    },
    "availability": {
     "designated": 8,
-    "news_unlikely": 0,
+    "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
-  "inactive_rows": 0,
+  "inactive_rows": 1,
   "players": 388,
-  "upcoming": 264,
+  "upcoming": 263,
   "season_scoreboard": {
    "model": 0.425,
    "experts": 0.4327,
@@ -94,12 +94,12 @@
   ],
   "last_week": 17,
   "players": 452,
-  "out_this_week": 70,
+  "out_this_week": 71,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 120,
   "freshness": {
-   "checked": 380,
+   "checked": 379,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 9,
@@ -114,10 +114,10 @@
    "WR/TE": 62
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 57,
+  "seconds": 35,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
@@ -142,7 +142,7 @@
     ],
     [
      "Jahmyr Gibbs",
-     105.0
+     104.5
     ],
     [
      "Christian McCaffrey",
@@ -184,12 +184,12 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 195,
+  "espn_out": 199,
   "espn_unmatched": [
    "Dru Phillips (NYG)",
    "Matthew Wright (TEN)"
   ],
-  "hash": "0e9b090088c7",
+  "hash": "d6588dcef0d2",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -199,7 +199,7 @@
    "De'Zhaun Stribling",
    "George Holani"
   ],
-  "rows_added": 86,
+  "rows_added": 90,
   "values_updated": 1
  }
 }
