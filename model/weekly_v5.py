@@ -164,8 +164,8 @@ def blend_sites(up):
 #   rates        share of regulars who played, by final designation (nflverse reports + stats, 2018-2026)
 #   model_ratio  actual / our model's walk-forward projection by designation (2023-2026, inactives = 0)
 # The sites' numbers are scaled by the play rate before the blend; the model's by its ratio where it's 2+ SE from 1
-# (Q + DNP final day, Doubtful); news "unlikely to play" (injury_news.py -> game_news.csv) scales the final number to
-# UNLIKELY_PLAY. UNLIKELY_PLAY is an assumption (no archive of such reports to measure it; the daily feed copies in
+# (Q + DNP final day, Doubtful); news "unlikely to play" (injury_news.py -> game_news.csv) caps the final number at
+# UNLIKELY_PLAY x his if-he-plays number. UNLIKELY_PLAY is an assumption (no archive of such reports to measure it; the daily feed copies in
 # automation/history/injury_news start one).
 AVAIL_FALLBACK = {"rates": {"Doubtful": 0.006, "Q": 0.629, "Q+DNP": 0.414, "Q+Full": 0.765, "Q+Limited": 0.656},
                   "model_ratio": {"Doubtful": 0.117, "Q": 0.881, "Q+DNP": 0.768, "Q+Full": 1.072, "Q+Limited": 0.931},
@@ -212,24 +212,27 @@ def game_news(rows, week):
 
 
 def availability_factors(rows, season, week):
-    """-> (site factor, model factor, final factor, designation, unlikely) per row."""
+    """-> (site factor, model factor, designation, unlikely) per row."""
     t = avail_table()
     grp = designation(rows, season, week)
     unl = game_news(rows, week)
     site = grp.map(t["rates"]).fillna(1.0)
     use = {g for g, r in t["model_ratio"].items() if abs(r - 1) >= 2 * t["model_ratio_se"].get(g, 1)}
     model = grp.map({g: r for g, r in t["model_ratio"].items() if g in use}).fillna(1.0)
-    final = pd.Series(1.0, index=rows.index)
-    final[unl] = UNLIKELY_PLAY / site[unl]          # the blended number already holds the designation's rate
-    return site, model, final.clip(upper=1.0), grp, unl
+    return site, model, grp, unl
 
 
 def official_blend(rows, cfg, season, week):
     out, info = _official_blend(rows, cfg, season, week)
     try:
-        site, model, final, grp, unl = availability_factors(out, season, week)
-        out["pred_ppr_official"] = out["pred_ppr_official"] * final
-        out["pred_ppr_fp_blend"] = out["pred_ppr_fp_blend"] * final
+        site, model, grp, unl = availability_factors(out, season, week)
+        # news "unlikely to play": at most UNLIKELY_PLAY x his if-he-plays number. If-he-plays = the calibrated model
+        # (an expected value at his designation's play rate) / that rate. A cap, not a multiplier, so a site that has
+        # already zeroed him out isn't counted twice.
+        if_plays = out["pred_ppr_model"] * model / site
+        cap = UNLIKELY_PLAY * if_plays
+        for c in ("pred_ppr_official", "pred_ppr_fp_blend"):
+            out.loc[unl, c] = np.minimum(out.loc[unl, c], cap[unl])
         out["avail_designation"], out["avail_news_unlikely"] = grp, unl
         info["availability"] = {"designated": int((grp != "").sum()), "news_unlikely": int(unl.sum()),
                                 "unlikely_play": UNLIKELY_PLAY}
@@ -241,7 +244,7 @@ def official_blend(rows, cfg, season, week):
 def _scaled_model(rows, season, week):
     """the model member with its designation calibration (shown proj_model stays the raw model)."""
     try:
-        _, model, _, _, _ = availability_factors(rows, season, week)
+        _, model, _, _ = availability_factors(rows, season, week)
         return rows["pred_ppr_model"] * model
     except Exception:       # noqa: BLE001
         return rows["pred_ppr_model"]
@@ -266,7 +269,7 @@ def _official_blend(rows, cfg, season, week):
     if min(cover.values()) < SITE_MIN_COVER:
         return fp, {"blend": "model+FantasyPros", "reason": "site coverage", "coverage": cover}
     try:        # the sites' numbers assume he plays: scale by his designation's play rate
-        sf, _, _, _, _ = availability_factors(up, season, week)
+        sf, _, _, _ = availability_factors(up, season, week)
         for c in ("sleeper", "espn"):
             up[c] = up[c] * sf
     except Exception:       # noqa: BLE001

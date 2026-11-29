@@ -60,7 +60,7 @@ MORE = re.compile(r"(?:miss|out for|sidelined for)\s+(?:at least\s+)?(?:the\s+)?
                   + r"\s+(?:more\s+)?(games?|weeks?|contests?)", re.I)
 VAGUE = re.compile(r"week-to-week|multi-week|multiple weeks|days to weeks|extended absence|significant amount of time", re.I)
 # this week's game (Nov 29, Bowers: officially questionable, then "unlikely to play" per Rapoport on Sunday morning)
-GAME_NO = re.compile(r"\b(unlikely to (?:play|suit up|be active|go)|not expected to (?:play|suit up|be active|dress)"
+GAME_NO = re.compile(r"\b(unlikely[\"\u201c\u201d']?\s+to (?:play|suit up|be active|go)|not expected to (?:play|suit up|be active|dress)"
                      r"|expected to (?:miss|sit(?: out)?|be inactive|be held out)|trending (?:toward|towards) "
                      r"(?:not playing|sitting|missing|being inactive)|will not play|won't play|doubtful to play"
                      r"|(?:will|is going to) be held out)\b", re.I)
