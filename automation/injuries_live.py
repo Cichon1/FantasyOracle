@@ -197,7 +197,8 @@ def raw_stamp(week):
     try:   # multi-week news for QB/RB/WR/TE (injury_news.py): return dates and what the news text says
         import injury_news as NEWS
         key += sorted((e["team"] or "", e["name"], e["status"] or "", (e["return"] or "")[:10],
-                       str(NEWS.parse_text(e["short"] + " " + e["long"], e["last"])[:4]))
+                       str(NEWS.parse_text(e["short"] + " " + e["long"], e["last"])[:4]),
+                       str(NEWS.game_flag(e["short"] + " " + e["long"], e["last"])[0]))
                       for e in NEWS.entries(NEWS.fetch()) if e["pos"] in NEWS.POS and e["status"] not in (None, "Active"))
     except Exception:
         pass

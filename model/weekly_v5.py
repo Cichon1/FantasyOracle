@@ -159,11 +159,103 @@ def blend_sites(up):
     return up
 
 
+# --- availability (Nov 29, 2026; Bowers Week 12: Q after a Friday DNP, then "unlikely to play"; model 8.0 but the
+# official number 11.5 = TE5 because Sleeper 14.1 / ESPN 15.1 assume he plays). lab21_q_play_rates.py measures:
+#   rates        share of regulars who played, by final designation (nflverse reports + stats, 2018-2026)
+#   model_ratio  actual / our model's walk-forward projection by designation (2023-2026, inactives = 0)
+# The sites' numbers are scaled by the play rate before the blend; the model's by its ratio where it's 2+ SE from 1
+# (Q + DNP final day, Doubtful); news "unlikely to play" (injury_news.py -> game_news.csv) scales the final number to
+# UNLIKELY_PLAY. UNLIKELY_PLAY is an assumption (no archive of such reports to measure it; the daily feed copies in
+# automation/history/injury_news start one).
+AVAIL_FALLBACK = {"rates": {"Doubtful": 0.006, "Q": 0.629, "Q+DNP": 0.414, "Q+Full": 0.765, "Q+Limited": 0.656},
+                  "model_ratio": {"Doubtful": 0.117, "Q": 0.881, "Q+DNP": 0.768, "Q+Full": 1.072, "Q+Limited": 0.931},
+                  "model_ratio_se": {"Doubtful": 0.014, "Q": 0.105, "Q+DNP": 0.078, "Q+Full": 0.058, "Q+Limited": 0.039}}
+UNLIKELY_PLAY = 0.15
+HERE_W = os.path.dirname(os.path.abspath(__file__))
+
+
+def avail_table():
+    p = os.path.join(HERE_W, "lab", "q_play_rates.json")
+    try:
+        return json.load(open(p))
+    except Exception:       # noqa: BLE001
+        return AVAIL_FALLBACK
+
+
+def designation(rows, season, week):
+    """final injury designation of each row for (season, week): Doubtful, Q+DNP, Q+Limited, Q+Full, Q, or ''."""
+    f = os.path.join(HERE_W, "data", "inj", f"inj_{season}.parquet")
+    out = pd.Series("", index=rows.index)
+    if not os.path.exists(f):
+        return out
+    inj = pd.read_parquet(f, columns=["week", "gsis_id", "report_status", "practice_status"])
+    inj = inj[inj["week"] == week].drop_duplicates("gsis_id", keep="last").set_index("gsis_id")
+    rs = rows["player_id"].map(inj["report_status"]).fillna("")
+    ps = rows["player_id"].map(inj["practice_status"]).fillna("")
+    q = rs == "Questionable"
+    out[q] = "Q"
+    out[q & ps.str.startswith("Full")] = "Q+Full"
+    out[q & ps.str.startswith("Limited")] = "Q+Limited"
+    out[q & ps.str.startswith("Did Not")] = "Q+DNP"
+    out[rs == "Doubtful"] = "Doubtful"
+    wk = rows["week"] == week if "week" in rows else True
+    return out.where(wk, "")
+
+
+def game_news(rows, week):
+    f = os.path.join(HERE_W, "game_news.csv")
+    if not os.path.exists(f):
+        return pd.Series(False, index=rows.index)
+    g = pd.read_csv(f, dtype={"player_id": str})
+    ids = set(g.loc[(g["week"] == week) & (g["flag"] == "unlikely"), "player_id"])
+    return rows["player_id"].isin(ids) & ((rows["week"] == week) if "week" in rows else True)
+
+
+def availability_factors(rows, season, week):
+    """-> (site factor, model factor, final factor, designation, unlikely) per row."""
+    t = avail_table()
+    grp = designation(rows, season, week)
+    unl = game_news(rows, week)
+    site = grp.map(t["rates"]).fillna(1.0)
+    use = {g for g, r in t["model_ratio"].items() if abs(r - 1) >= 2 * t["model_ratio_se"].get(g, 1)}
+    model = grp.map({g: r for g, r in t["model_ratio"].items() if g in use}).fillna(1.0)
+    final = pd.Series(1.0, index=rows.index)
+    final[unl] = UNLIKELY_PLAY / site[unl]          # the blended number already holds the designation's rate
+    return site, model, final.clip(upper=1.0), grp, unl
+
+
 def official_blend(rows, cfg, season, week):
+    out, info = _official_blend(rows, cfg, season, week)
+    try:
+        site, model, final, grp, unl = availability_factors(out, season, week)
+        out["pred_ppr_official"] = out["pred_ppr_official"] * final
+        out["pred_ppr_fp_blend"] = out["pred_ppr_fp_blend"] * final
+        out["avail_designation"], out["avail_news_unlikely"] = grp, unl
+        info["availability"] = {"designated": int((grp != "").sum()), "news_unlikely": int(unl.sum()),
+                                "unlikely_play": UNLIKELY_PLAY}
+    except Exception as e:       # noqa: BLE001
+        info["availability"] = {"error": str(e)[:200]}
+    return out, info
+
+
+def _scaled_model(rows, season, week):
+    """the model member with its designation calibration (shown proj_model stays the raw model)."""
+    try:
+        _, model, _, _, _ = availability_factors(rows, season, week)
+        return rows["pred_ppr_model"] * model
+    except Exception:       # noqa: BLE001
+        return rows["pred_ppr_model"]
+
+
+def _official_blend(rows, cfg, season, week):
     """cfg["weekly_blend"] == "sites": model + Sleeper + ESPN when both sites cover this week; otherwise (or when set to
     "experts") the FantasyPros rank blend. Keeps the FantasyPros blend as pred_ppr_fp_blend for comparison."""
+    raw = rows["pred_ppr_model"].copy()
+    rows = rows.copy()
+    rows["pred_ppr_model"] = _scaled_model(rows, season, week)
     fp = blend_with_experts(rows)
     fp["pred_ppr_fp_blend"] = fp["pred_ppr_official"]
+    fp["pred_ppr_model"] = raw
     fp["blend_source"] = "model+FantasyPros"
     if cfg.get("weekly_blend") != "sites":
         return fp, {"blend": "model+FantasyPros", "reason": "config"}
@@ -173,7 +265,15 @@ def official_blend(rows, cfg, season, week):
         return fp, {"blend": "model+FantasyPros", "reason": f"site files: {e}"[:200]}
     if min(cover.values()) < SITE_MIN_COVER:
         return fp, {"blend": "model+FantasyPros", "reason": "site coverage", "coverage": cover}
+    try:        # the sites' numbers assume he plays: scale by his designation's play rate
+        sf, _, _, _, _ = availability_factors(up, season, week)
+        for c in ("sleeper", "espn"):
+            up[c] = up[c] * sf
+    except Exception:       # noqa: BLE001
+        pass
+    up["pred_ppr_model"] = _scaled_model(up, season, week)
     out = blend_sites(up)
+    out["pred_ppr_model"] = raw.reindex(out.index)
     out["blend_source"] = "model+Sleeper+ESPN"
     return out, {"blend": "model+Sleeper+ESPN", "coverage": {k: round(v, 3) for k, v in cover.items()}}
 

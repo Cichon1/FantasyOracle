@@ -1,0 +1,81 @@
+{
+ "rates": {
+  "Doubtful": 0.006,
+  "Q": 0.629,
+  "Q+DNP": 0.414,
+  "Q+Full": 0.765,
+  "Q+Limited": 0.656
+ },
+ "n": {
+  "Doubtful": 326,
+  "Q": 42,
+  "Q+DNP": 485,
+  "Q+Full": 404,
+  "Q+Limited": 1814
+ },
+ "rates_2023_on": {
+  "Doubtful": 0.008,
+  "Q": 0.739,
+  "Q+DNP": 0.447,
+  "Q+Full": 0.787,
+  "Q+Limited": 0.63
+ },
+ "by_position": {
+  "Doubtful": {
+   "QB": 0.0,
+   "RB": 0.0,
+   "TE": 0.0,
+   "WR": 0.016
+  },
+  "Q": {
+   "QB": 0.0,
+   "RB": 0.643,
+   "TE": 0.727,
+   "WR": 0.667
+  },
+  "Q+DNP": {
+   "QB": 0.276,
+   "RB": 0.368,
+   "TE": 0.338,
+   "WR": 0.472
+  },
+  "Q+Full": {
+   "QB": 0.758,
+   "RB": 0.74,
+   "TE": 0.656,
+   "WR": 0.842
+  },
+  "Q+Limited": {
+   "QB": 0.479,
+   "RB": 0.642,
+   "TE": 0.631,
+   "WR": 0.702
+  }
+ },
+ "seasons": [
+  2018,
+  2026
+ ],
+ "model_ratio": {
+  "Doubtful": 0.117,
+  "Q": 0.881,
+  "Q+DNP": 0.768,
+  "Q+Full": 1.072,
+  "Q+Limited": 0.931
+ },
+ "model_ratio_se": {
+  "Doubtful": 0.014,
+  "Q": 0.105,
+  "Q+DNP": 0.078,
+  "Q+Full": 0.058,
+  "Q+Limited": 0.039
+ },
+ "model_ratio_n": {
+  "": 2835,
+  "Doubtful": 85,
+  "Q": 25,
+  "Q+DNP": 172,
+  "Q+Full": 246,
+  "Q+Limited": 660
+ }
+}

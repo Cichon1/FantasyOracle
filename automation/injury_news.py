@@ -59,6 +59,11 @@ RANGE = re.compile(N + r"\s*(?:-to-|-| to )\s*" + N + r"\s+weeks", re.I)
 MORE = re.compile(r"(?:miss|out for|sidelined for)\s+(?:at least\s+)?(?:the\s+)?(?:next\s+)?" + N
                   + r"\s+(?:more\s+)?(games?|weeks?|contests?)", re.I)
 VAGUE = re.compile(r"week-to-week|multi-week|multiple weeks|days to weeks|extended absence|significant amount of time", re.I)
+# this week's game (Nov 29, Bowers: officially questionable, then "unlikely to play" per Rapoport on Sunday morning)
+GAME_NO = re.compile(r"\b(unlikely to (?:play|suit up|be active|go)|not expected to (?:play|suit up|be active|dress)"
+                     r"|expected to (?:miss|sit(?: out)?|be inactive|be held out)|trending (?:toward|towards) "
+                     r"(?:not playing|sitting|missing|being inactive)|will not play|won't play|doubtful to play"
+                     r"|(?:will|is going to) be held out)\b", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (FantasyOracle injury news)"}
 
 
@@ -99,6 +104,14 @@ def parse_text(text, last):
     if vague:
         ev.append(VAGUE.search(body).group(0))
     return season_over, g, wk, vague, "; ".join(dict.fromkeys(ev))
+
+
+def game_flag(text, last):
+    """'unlikely' when sentences about him say he probably won't play his next game (not about returning to a game
+    in progress: "won't return" doesn't match). -> (flag or None, evidence)."""
+    body = " ".join(about(text, last))
+    m = GAME_NO.search(body)
+    return ("unlikely", m.group(0)) if m else (None, "")
 
 
 def fetch():
@@ -150,6 +163,34 @@ def estimate(e, games, week):
         if cand and (through is None or max(cand) > through):
             through = max(cand)
     return {"out_through_week": through, "how": ", ".join(how), "evidence": ev, "vague": vague}
+
+
+def build_game(feed, data_dir, season, week):
+    """this week's game: players the news says probably won't play (status not already Out; news dated after his
+    team's previous game and before this week's). -> rows for model/game_news.csv."""
+    pl = pd.read_parquet(os.path.join(data_dir, "players.parquet"), columns=["gsis_id", "espn_id", "display_name", "latest_team"])
+    pl = pl.dropna(subset=["espn_id"]).assign(espn_id=lambda d: d["espn_id"].astype(str).str.replace(r"\.0$", "", regex=True))
+    by_espn = pl.drop_duplicates("espn_id").set_index("espn_id")["gsis_id"]
+    g = pd.read_parquet(os.path.join(data_dir, "games.parquet"))
+    g = g[(g["season"] == season) & (g["game_type"] == "REG")]
+    rows = []
+    for e in entries(feed):
+        if e["pos"] not in POS or e["status"] in (None, "Active", "Out", "Injured Reserve") or not e["team"]:
+            continue
+        flag, ev = game_flag(e["short"] + " " + e["long"], e["last"])
+        if not flag or e["espn_id"] not in by_espn.index:
+            continue
+        tg = g[(g["home_team"] == e["team"]) | (g["away_team"] == e["team"])]
+        this = tg[(tg["week"] == week) & tg["home_score"].isna()]
+        prev = tg[tg["home_score"].notna()]
+        nd = pd.Timestamp(e["date"][:10]) if e.get("date") else None
+        if this.empty or nd is None:
+            continue
+        if len(prev) and nd <= pd.Timestamp(prev["gameday"].max()):
+            continue                                  # news from before his last game: not about this one
+        rows.append({"player_id": by_espn[e["espn_id"]], "player": e["name"], "team": e["team"], "season": season,
+                     "week": week, "flag": flag, "evidence": ev, "news_date": e["date"][:16], "status": e["status"]})
+    return rows
 
 
 def build(feed, data_dir, season, week, today=None):
@@ -212,17 +253,27 @@ def main():
     ap.add_argument("--feed", default=None, help="a saved copy of the ESPN feed instead of fetching it")
     ap.add_argument("--auto", default=os.path.join(ROOT, "model", "auto_out.csv"))
     ap.add_argument("--site", default=os.path.join(ROOT, "docs", "data"))
+    ap.add_argument("--game", default=os.path.join(ROOT, "model", "game_news.csv"))
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     feed = json.load(open(a.feed)) if a.feed else fetch()
     auto, site = build(feed, a.data, a.season, a.week)
+    game = build_game(feed, a.data, a.season, a.week)
+    for r in game:                                    # listed on the site's injury news card too
+        site.append({"player_id": r["player_id"], "player": r["player"], "team": r["team"], "position": "",
+                     "status": r["status"], "espn_return": "", "news_date": r["news_date"][:10], "out_through_week": None,
+                     "how": f"news: unlikely to play Week {a.week}", "evidence": r["evidence"], "applied": True,
+                     "manual_through_week": None, "news": ""})
     cols = ["player_id", "player", "team", "position", "from_week", "out_through_week", "season", "added", "source"]
     s = pd.DataFrame(site)
     if a.dry:
         pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 80)
+        print(pd.DataFrame(game).to_string() if game else "no this-week news")
         print(s.drop(columns=["news"]).to_string() if len(s) else "no multi-week news")
         return
     pd.DataFrame(auto, columns=cols).to_csv(a.auto, index=False)
+    pd.DataFrame(game, columns=["player_id", "player", "team", "season", "week", "flag", "evidence", "news_date",
+                                "status"]).to_csv(a.game, index=False)
     if len(s):
         s.to_csv(os.path.join(a.site, "injury_news_v5.csv"), index=False)
     else:
@@ -246,7 +297,8 @@ def main():
     keep = [e for e in entries(feed) if e["status"] not in (None, "Active")]
     with gzip.open(os.path.join(hist, dt.date.today().isoformat() + ".json.gz"), "wt") as f:
         json.dump(keep, f)
-    print(f"injury news: {len(auto)} automatic return estimates, {len(s)} items on the site")
+    print(f"injury news: {len(auto)} automatic return estimates, {len(game)} unlikely to play this week, "
+          f"{len(s)} items on the site")
 
 
 if __name__ == "__main__":
