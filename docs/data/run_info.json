@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-28T21:43:48+00:00",
+ "updated": "2026-11-29T02:59:21+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,ftn_charting,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 37,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 61,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 187,
+   "seconds": 41,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 70,
+   "seconds": 49,
    "ok": true
   }
  ],
@@ -106,21 +106,21 @@
    "WR/TE": 70
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 69,
+  "seconds": 48,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     119.5
+     121.2
     ],
     [
      "Trevor Lawrence",
-     112.6
+     113.1
     ],
     [
      "Josh Allen",
@@ -138,27 +138,27 @@
     ],
     [
      "Bijan Robinson",
-     103.4
+     103.9
     ]
    ],
    "TE": [
     [
+     "Isaiah Likely",
+     74.3
+    ],
+    [
      "George Kittle",
-     75.3
+     71.1
     ],
     [
      "Trey McBride",
      70.7
-    ],
-    [
-     "Isaiah Likely",
-     70.5
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     127.3
+     128.2
     ],
     [
      "Jaxon Smith-Njigba",
@@ -176,9 +176,9 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 148,
+  "espn_out": 147,
   "espn_unmatched": [],
-  "hash": "a6663476b960",
+  "hash": "51fa4e65fb96",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -188,7 +188,7 @@
    "De'Zhaun Stribling",
    "George Holani"
   ],
-  "rows_added": 51,
+  "rows_added": 50,
   "values_updated": 21
  }
 }
