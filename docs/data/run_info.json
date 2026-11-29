@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T20:06:34+00:00",
+ "updated": "2026-11-29T20:19:55+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "injury_news,inactives",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 42,
    "ok": true
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 30,
+   "seconds": 31,
    "ok": true
   },
   {
@@ -94,17 +94,17 @@
   ],
   "last_week": 17,
   "players": 452,
-  "out_this_week": 71,
+  "out_this_week": 72,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 120,
   "freshness": {
-   "checked": 379,
+   "checked": 378,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 9,
    "not_expected_next_game": [],
-   "out_last_row": 43,
+   "out_last_row": 44,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47931,
@@ -156,11 +156,11 @@
     ],
     [
      "Trey McBride",
-     69.8
+     70.0
     ],
     [
      "Isaiah Likely",
-     69.6
+     69.8
     ]
    ],
    "WR": [
@@ -184,12 +184,12 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 199,
+  "espn_out": 210,
   "espn_unmatched": [
    "Dru Phillips (NYG)",
    "Matthew Wright (TEN)"
   ],
-  "hash": "d6588dcef0d2",
+  "hash": "b329a107d472",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -199,7 +199,7 @@
    "De'Zhaun Stribling",
    "George Holani"
   ],
-  "rows_added": 90,
+  "rows_added": 99,
   "values_updated": 1
  }
 }
