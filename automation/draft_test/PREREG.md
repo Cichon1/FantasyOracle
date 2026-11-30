@@ -171,3 +171,10 @@ Situations reported for each: draft slot, round, roster so far, tiers left by po
   consensus, and predicts each player's order within his position, blended 50/50 with the market's order and mapped
   onto the market's points curve. Developed on 2013-2019 only (tuning numbers in the CONFIG comment). This is the
   second board tested on 2020-2025: v1's failure stays on record, and v2's result is reported next to it.
+- Nov 30 (before any v2 tournament result): strategy tournament v2 (`tournament2.py` docstring) fixes run 1's
+  handicaps: every board strategy uses ADP timing (value now + expected best value left at my next pick) with
+  roster-aware values; boards ADP / board v2 / FP ECR; K and DEF drafted and scored; the test seat is run both as a
+  typical manager and as an active one (3 waiver moves, DEF streaming, a lineup-fit trade proposal every week through
+  Week 11; partners answer half the time and need +0.5 pts/wk and 90% value) against 11 typical managers; strategy
+  list adds qb_te_lean (the draft the in-season tournaments evolved). Same outcomes and season-level statistics as
+  run 1. Run 1 stays on record.

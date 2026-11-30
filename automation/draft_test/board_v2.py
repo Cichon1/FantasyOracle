@@ -394,5 +394,19 @@ def test():
             json.dump(out, fh, indent=1)
 
 
+def preds():
+    """frozen v2's walk-forward predictions, 2013-2025, both leagues (for the strategy tournament)."""
+    d = load()
+    out = []
+    for y in [s for s in SEASONS if s >= 2013]:
+        parts = []
+        for lg in ["bdsm", "league"]:
+            t = predict_season(d, y, lg, CONFIG)
+            parts.append(t[["season", "gsis_id", "pred", "fp_ecr"]].rename(columns={"pred": f"pred_{lg}"}))
+        out.append(parts[0].merge(parts[1][["gsis_id", "pred_league"]], on="gsis_id"))
+        print(y, flush=True)
+    pd.concat(out).to_parquet(os.path.join(OUT, "board_v2_preds.parquet"), index=False)
+
+
 if __name__ == "__main__":
-    {"build": build, "tune": tune, "test": test}[sys.argv[1]]()
+    {"build": build, "tune": tune, "test": test, "preds": preds}[sys.argv[1]]()

@@ -1,0 +1,59 @@
+name: Draft tournament v2
+on:
+  workflow_dispatch:
+    inputs:
+      sims:
+        description: "simulated leagues per slot"
+        default: "16"
+concurrency:
+  group: draft-tourney
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        league: [bdsm, league]
+        season: [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pandas pyarrow scikit-learn numpy
+      - name: Inputs
+        run: mkdir -p model/lab/draft && cp automation/draft_test/inputs/* model/lab/draft/
+      - name: Simulate (autosaves each slot)
+        env:
+          SIMS: ${{ inputs.sims }}
+          OUT2: out
+        run: python automation/draft_test/tournament2.py ${{ matrix.league }} ${{ matrix.season }} 1-12
+      - name: Keep results (also on failure / timeout)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: t2-${{ matrix.league }}-${{ matrix.season }}
+          path: out/
+          if-no-files-found: warn
+  collect:
+    needs: sim
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Commit results
+        run: |
+          mkdir -p automation/draft_test/results/tourney2
+          find art -name '*.parquet' -exec cp {} automation/draft_test/results/tourney2/ \;
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add automation/draft_test/results/tourney2
+          git commit -m "Draft tournament v2 results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
