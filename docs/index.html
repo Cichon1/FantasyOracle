@@ -283,6 +283,11 @@ html, body { overflow-x: clip; }
 .fo-league { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--color-fg-muted); }
 .fo-league select { font: inherit; font-size: 0.875rem; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: 8px; padding: 6px 28px 6px 10px; max-width: 260px; }
 .fo-updated { font-size: 0.75rem; color: var(--color-fg-muted); white-space: nowrap; }
+/* sport switch: football (this page) / hockey (hockey/) */
+.sport-switch { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); }
+.sport-switch a { padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 500; color: var(--color-fg-muted); text-decoration: none; white-space: nowrap; }
+.sport-switch a:hover { color: var(--color-fg); }
+.sport-switch a[aria-current="page"] { background: var(--color-fg); color: var(--color-bg); }
 .fo-subnav { display: flex; gap: 4px; flex-wrap: wrap; margin-top: -6px; }
 .fo-subnav:empty { display: none; }
 .fo-subnav button { all: unset; cursor: pointer; padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; color: var(--color-fg-muted); border: 1px solid var(--color-border-line); background: var(--color-panel); }
@@ -400,6 +405,7 @@ html, body { overflow-x: clip; }
     <a class="fo-brand" href="#home" data-go="home"><img src="icons/icon-192.png?v=2" alt="" width="30" height="30"><span>Fantasy Oracle</span></a>
     <nav class="fo-nav" id="fo-nav" aria-label="Sections"></nav>
     <div class="fo-bar-right">
+      <nav class="sport-switch" aria-label="Sport"><a href="./" aria-current="page">🏈 Football</a><a href="hockey/">🏒 Hockey</a></nav>
       <label class="fo-league"><span class="fo-league-lab">League</span><select id="fo-league" aria-label="League"></select></label>
       <span class="fo-updated" id="fo-updated"></span>
     </div>
