@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T11:51:29+00:00",
+ "at": "2026-11-30T12:14:26+00:00",
  "week": 12,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
@@ -21,7 +21,7 @@
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
    "players": 25,
-   "nonzero": 12,
+   "nonzero": 22,
    "coverage": [
     "week"
    ],
@@ -33,11 +33,11 @@
     ],
     [
      "Chase Brown",
-     0.0
+     3.5
     ],
     [
      "Omarion Hampton",
-     0.0
+     18.9
     ],
     [
      "Jaylen Waddle",
