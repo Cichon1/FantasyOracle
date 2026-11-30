@@ -165,3 +165,9 @@ Situations reported for each: draft slot, round, roster so far, tiers left by po
   * 12 slots x 16 simulated leagues per (season, league, seat config), common random numbers.
   * Our board's 2013-2019 predictions come from the period its settings were tuned on, so "ours" in those seasons is
     optimistic; its fair seasons are 2020-2025.
+- Nov 30 (before any v2 test result): board v2 (`board_v2.py`). v1 was a thin first pass; v2 adds expected fantasy
+  points and efficiency regression, second-half form, snap share, injury history, combine, team context (coach
+  change, QB quality / change, teammates' market value, vacated targets / carries, team volume) and the expert
+  consensus, and predicts each player's order within his position, blended 50/50 with the market's order and mapped
+  onto the market's points curve. Developed on 2013-2019 only (tuning numbers in the CONFIG comment). This is the
+  second board tested on 2020-2025: v1's failure stays on record, and v2's result is reported next to it.
