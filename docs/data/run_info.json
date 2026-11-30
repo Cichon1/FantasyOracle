@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-29T20:19:55+00:00",
+ "updated": "2026-11-30T02:15:11+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_news,inactives",
  "steps": [
   {
    "step": "bash",
-   "seconds": 42,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 31,
+   "seconds": 230,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 36,
+   "seconds": 118,
    "ok": true
   }
  ],
@@ -54,35 +54,35 @@
   "inactives": {
    "nflverse_roster": 17,
    "file": "ref/inactives_2026_wk12.csv",
-   "matched": 36,
+   "matched": 41,
    "unmatched": [],
-   "total": 53
+   "total": 58
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.982,
-    "espn": 0.994
+    "sleeper": 0.974,
+    "espn": 1.0
    },
    "availability": {
-    "designated": 8,
-    "news_unlikely": 1,
+    "designated": 4,
+    "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
-  "inactive_rows": 1,
+  "inactive_rows": 0,
   "players": 388,
-  "upcoming": 263,
+  "upcoming": 120,
   "season_scoreboard": {
-   "model": 0.425,
-   "experts": 0.4327,
-   "official": 0.4347
+   "model": 0.4184,
+   "experts": 0.4255,
+   "official": 0.4292
   },
   "latest_week_scoreboard": {
    "week": 12,
-   "model": 0.6788,
-   "experts": 0.6275,
-   "official": 0.6638
+   "model": 0.5997,
+   "experts": 0.5403,
+   "official": 0.5976
   }
  },
  "ros_info": {
@@ -90,91 +90,96 @@
   "season": 2026,
   "week": 12,
   "next_frames": [
-   13
+   13,
+   14
   ],
   "last_week": 17,
   "players": 452,
-  "out_this_week": 72,
+  "out_this_week": 61,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 120,
+  "next_game_rows": 340,
   "freshness": {
-   "checked": 378,
+   "checked": 389,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 9,
-   "not_expected_next_game": [],
-   "out_last_row": 44,
+   "manual_out_skipped": 8,
+   "not_expected_next_game": [
+    "Demarcus Robinson",
+    "KeAndre Lambert-Smith",
+    "Teagan Quitoriano"
+   ],
+   "out_last_row": 30,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47931,
+  "training_snapshots": 47935,
   "rounds": {
    "QB": 50,
-   "RB": 70,
-   "WR/TE": 62
+   "RB": 94,
+   "WR/TE": 56
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 35,
+  "seconds": 116,
   "model_cache": {
-   "hit": 27,
-   "miss": 0,
+   "hit": 9,
+   "miss": 27,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     118.9
+     84.6
     ],
     [
-     "Trevor Lawrence",
-     114.0
+     "Josh Allen",
+     84.4
     ],
     [
-     "C.J. Stroud",
-     111.7
+     "Caleb Williams",
+     84.2
     ]
    ],
    "RB": [
     [
-     "Bijan Robinson",
-     105.3
+     "Jahmyr Gibbs",
+     112.5
     ],
     [
-     "Jahmyr Gibbs",
-     104.5
+     "Bijan Robinson",
+     105.8
     ],
     [
      "Christian McCaffrey",
-     101.8
+     99.0
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     70.3
+     63.3
     ],
     [
-     "Trey McBride",
-     70.0
+     "Harold Fannin Jr.",
+     61.4
     ],
     [
      "Isaiah Likely",
-     69.8
+     53.9
     ]
    ],
    "WR": [
     [
-     "Ja'Marr Chase",
-     127.0
-    ],
-    [
      "Jaxon Smith-Njigba",
-     112.1
+     100.3
     ],
     [
-     "Justin Jefferson",
-     97.2
+     "Ja'Marr Chase",
+     87.1
+    ],
+    [
+     "Amon-Ra St. Brown",
+     78.6
     ]
    ]
   }
@@ -184,22 +189,17 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 210,
+  "espn_out": 219,
   "espn_unmatched": [
    "Dru Phillips (NYG)",
    "Matthew Wright (TEN)"
   ],
-  "hash": "b329a107d472",
+  "hash": "316a34f5ae03",
   "manual_out": [
    "Drake Maye",
-   "Josh Jacobs",
-   "Alec Pierce",
-   "Malik Willis",
-   "A.J. Brown",
-   "De'Zhaun Stribling",
-   "George Holani"
+   "Josh Jacobs"
   ],
-  "rows_added": 99,
+  "rows_added": 103,
   "values_updated": 1
  }
 }

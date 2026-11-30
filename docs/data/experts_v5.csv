@@ -1,4 +1,4 @@
 source,spearman,pairwise,topk_hit,vs_experts,vs_experts_se,win_share,weeks
-Model v5,0.437,0.6553,0.6395,0.0129,0.0058,0.582,232
-FantasyPros experts,0.4241,0.6502,0.6394,0.0,0.0,,232
-Official (model + experts),0.4386,0.6547,0.6422,0.0145,0.0035,0.621,232
+Model v5,0.4356,0.6542,0.6385,0.013,0.0058,0.586,232
+FantasyPros experts,0.4226,0.6492,0.6365,0.0,0.0,,232
+Official (model + experts),0.4375,0.6538,0.6408,0.0149,0.0035,0.629,232
