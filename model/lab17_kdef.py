@@ -31,8 +31,8 @@ def season_units(S, games, scoring="yahoo"):
         "return_yards"])
     p = p[p["season_type"] == "REG"]
     fg = p[p["field_goal_result"] == "made"]
-    if scoring == "bdsm":      # BDSM League: 0.1 per field-goal yard; missed FG 0-19 -2, 20-29 -1; missed PAT -0.5
-        fgp = 0.1 * fg["kick_distance"]
+    if scoring in ("bdsm", "ezekiel"):   # BDSM League: 0.1 per field-goal yard; missed FG 0-19 -2, 20-29 -1; missed PAT -0.5
+        fgp = 0.1 * fg["kick_distance"]   # Ezekiel 25.17 (Dec 1, 2026): 0.1 per FG yard, PAT 1, no miss penalties
     else:
         fgp = np.select([fg["kick_distance"] >= 50, fg["kick_distance"] >= 40], [5, 4], 3)
     k = pd.DataFrame({"week": fg["week"], "team": fg["posteam"], "pts": fgp})

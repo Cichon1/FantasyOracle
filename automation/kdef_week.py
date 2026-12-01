@@ -31,10 +31,11 @@ def main():
     rows = []
     # "default" = Yahoo default scoring; a league id = that league's own K / DEF scoring (BDSM League: 0.1 per FG
     # yard, short misses negative, return yards 25 per point; read from league_scoring_v5.csv on Nov 22)
-    for scoring, lab in [("yahoo", "default"), ("bdsm", "126912")]:
+    # Ezekiel 25.17 (Dec 1): kickers 0.1 per FG yard + 1 per PAT, no miss penalties (league has no team defenses)
+    for scoring, lab in [("yahoo", "default"), ("bdsm", "126912"), ("ezekiel", "727092")]:
         u = K.build(a.season, a.data, scoring)
         u = u[(u["season"] == a.season) & u["week"].between(a.week, a.week + 2)].copy()
-        for unit, col in [("DEF", "def"), ("K", "k")]:
+        for unit, col in ([("K", "k")] if scoring == "ezekiel" else [("DEF", "def"), ("K", "k")]):
             x = u[["season", "week", "team", "opp", "home", "spread", "implied", "opp_implied", "dome", f"{col}_proj",
                    f"{col}_avg"]].rename(columns={f"{col}_proj": "proj", f"{col}_avg": "recent_avg"})
             x["unit"] = unit

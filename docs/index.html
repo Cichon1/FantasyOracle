@@ -571,8 +571,8 @@ html, body { overflow-x: clip; }
         slot (fixed slots first, then flex). <b>Start %</b> is the chance he finishes the week as a fantasy starter (top 12 QB
         or TE, 24 RB, 36 WR); High is 65%+, Medium 35–65%, Low under 35%. Notes flag a change from the lineup set on Yahoo
         and bench players within 1.5 points of a starter. <b>Vegas line</b>: the sportsbooks' median line for his main
-        stat and their chance he scores a touchdown (pulled Thursday evening and Sunday morning). Kickers, defenses and
-        IDP are left to you.</p>
+        stat and their chance he scores a touchdown (pulled Thursday evening and Sunday morning). In an IDP league (Ezekiel
+        25.17) the IDP &amp; kicker card below handles DL / LB / DB and K.</p>
         <p class="nf-team-meta" id="team-lineup-meta"></p>
         <div class="nf-tablebox">
           <table class="nf-table" id="team-lineup-table">
@@ -591,6 +591,29 @@ html, body { overflow-x: clip; }
         <div class="nf-tablebox">
           <table class="nf-table" id="team-waiver-table">
             <thead><tr><th class="nf-l">Player</th><th class="nf-l">Pos</th><th>This wk</th><th>ROS / gm</th><th>ROS start %</th><th class="nf-hide-sm">Adds 24h</th><th class="nf-l">Upgrade</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="nf-card" id="team-idp-card" hidden>
+        <h2 id="team-idp-title">IDP &amp; kicker start / sit</h2>
+        <p class="nf-note">Your best IDP lineup this week in this league's scoring, from our IDP model (expected points:
+        points if he plays x chance he plays). DL / LB players fill either slot. <b>Start %</b>: chance he finishes top 24
+        at his group. The kicker row uses the league's kicker scoring (0.1 per field-goal yard, 1 per extra point) from the
+        Vegas lines; kickers are close to random week to week, so only stream for a clear edge.</p>
+        <div class="nf-tablebox">
+          <table class="nf-table" id="team-idp-table">
+            <thead><tr><th class="nf-l">Slot</th><th class="nf-l">Player</th><th class="nf-l">Opp</th><th>Proj</th><th>Start %</th><th class="nf-l">Note</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <h3 class="nf-h3">IDP waiver wire</h3>
+        <p class="nf-note">Unrostered defenders by expected points per week through Week 17. <b>Upgrade</b>: per week over
+        your weakest starter he could replace.</p>
+        <div class="nf-controls" id="team-idpw-pos" role="group" aria-label="IDP position"></div>
+        <div class="nf-tablebox">
+          <table class="nf-table" id="team-idpw-table">
+            <thead><tr><th class="nf-l">Player</th><th class="nf-l">Pos</th><th>This wk</th><th>ROS / wk</th><th class="nf-hide-sm">Wk 15–17</th><th class="nf-l">Upgrade</th></tr></thead>
             <tbody></tbody>
           </table>
         </div>
@@ -686,6 +709,30 @@ html, body { overflow-x: clip; }
         this season 0.35 vs 0.26); a top-5 defense by our ranks scored about 2.5 points a week more than an average one.
         Kickers are close to random for everyone (ours 0.14, experts 0.14, ESPN 0.14, Sleeper 0.10; worth about a point a
         week at best), so use them as a tiebreaker.</p>
+      </div>
+      <div id="idp-view" hidden>
+        <div class="nf-controls" id="idp-week" role="group" aria-label="Week"></div>
+        <p class="nf-team-meta" id="idp-meta"></p>
+        <div class="nf-tablebox">
+          <table class="nf-table" id="idp-table">
+            <thead><tr><th>Rank</th><th class="nf-l">Player</th><th class="nf-l">Pos</th><th class="nf-l">Opp</th>
+              <th class="nf-l nf-hide-sm">Injury</th><th>Play %</th><th>Proj</th><th class="nf-hide-sm">Low–High</th><th>Start %</th>
+              <th>Tkl</th><th>Sack</th><th class="nf-hide-sm">TFL</th><th class="nf-hide-sm">PD</th><th class="nf-hide-sm">INT</th>
+              <th id="idp-act-h">ROS / wk</th><th class="nf-hide-sm" id="idp-po-h">Wk 15–17</th><th class="nf-l">In Ezekiel</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="nf-note">Every defensive player in <b>Ezekiel 25.17</b>'s IDP scoring (solo or assisted tackle 1, sack 3,
+        INT 5, forced fumble 2, fumble recovery 2, TD 6, safety 2, pass defended 1, TFL 1, blocked kick 2, 0.1 per turnover
+        return yard). <b>Proj</b> = expected points: points if he plays x <b>Play %</b> (injury report, practice, reserve
+        lists, Yahoo status before the report is out). <b>Low–High</b>: 10th–90th percentile of what players with this
+        projection actually scored. <b>Start %</b>: chance he finishes top 24 at his position group (2 starters x 12
+        teams). Stat columns are projected per game played. <b>ROS / wk</b>: expected points per week through Week 17
+        (byes and injury risk count); <b>Wk 15–17</b>: the fantasy playoffs. Past weeks show the projection made before
+        kickoff and the actual points.
+        <b>How accurate</b> (walk-forward, every game 2022 to 2026 Week 12, model never saw the test season): rank
+        correlation within position each week 0.50 vs Sleeper's IDP projections 0.42 (better in every season), typical
+        miss 2.65 points vs Sleeper 2.79 and a season-average baseline 2.77.</p>
       </div>
     </div>
 
@@ -1909,6 +1956,112 @@ window.foAvail = (() => {
       wb.appendChild(tr);
     });
   }
+  // ---------------------------------------------------------------- IDP + kicker (Ezekiel 25.17; Dec 1, 2026)
+  const ist = { pos: 'All' }, idpwBox = document.getElementById('team-idpw-pos');
+  ['All', 'DL', 'LB', 'DB'].forEach((p) => {
+    const b = document.createElement('button'); b.className = 'nf-chip'; b.textContent = p; b.setAttribute('aria-pressed', p === ist.pos);
+    b.addEventListener('click', () => { ist.pos = p; idpwBox.querySelectorAll('button').forEach((c) => c.setAttribute('aria-pressed', c.textContent === p)); drawIdpTeam(); });
+    idpwBox.append(b, ' ');
+  });
+  function drawIdpTeam() {
+    const card = document.getElementById('team-idp-card');
+    const L = dash.data('leagues'), RO = dash.data('league_rosters'), D = dash.data('idp'), KD = dash.data('kdef');
+    if ([L, RO, D].some((d) => d.status !== 'ok') || !st.league) { card.hidden = true; return; }
+    const lg = L.data.find((l) => String(l.league_id) === st.league);
+    const IS = ['DL', 'LB', 'DB'];
+    const slots = String(lg && lg.lineup || '').split(' ').filter((x) => IS.includes(x));
+    if (!slots.length) { card.hidden = true; return; }
+    card.hidden = false;
+    const tb = document.querySelector('#team-idp-table tbody'), wb = document.querySelector('#team-idpw-table tbody');
+    tb.replaceChildren(); wb.replaceChildren();
+    const yid = (v) => (v === '' || v == null ? '' : String(Math.round(+v)));
+    const wk = d3.max(D.data, (r) => +r.week);
+    document.getElementById('team-idp-title').textContent = 'IDP & kicker start / sit · Week ' + wk;
+    const proj = new Map(D.data.filter((r) => +r.week === wk).map((r) => [yid(r.yahoo_id), r]));
+    const roster = RO.data.filter((p) => String(p.league_id) === st.league);
+    const mine = roster.filter((p) => String(p.is_me) === '1' && p.kind === 'IDP').map((p) => {
+      const r = proj.get(yid(p.yahoo_id));
+      const out = p.slot === 'IR' || CANT_PLAY.has(p.status);
+      const v = !r || out ? 0 : num(r.exp);
+      const why = !r ? 'No projection' : r.opp === 'BYE' ? 'Bye' : out ? (p.status || 'Out') : num(r.p_play) === 0 ? String(r.injury) : '';
+      return { p, r, v, why, el: String(p.pos_list || '').split(',').filter((x) => IS.includes(x)), yahooStart: p.slot !== 'BN' && p.slot !== 'IR' };
+    });
+    // best lineup: exhaustive search over the slots (DL/LB players can fill either), top 6 candidates per slot
+    const pool = mine.slice().sort((x, y) => y.v - x.v);
+    let best = { s: -1, a: [] };
+    const rec = (i, usedSet, acc, a) => {
+      if (i === slots.length) { if (acc > best.s) best = { s: acc, a: a.slice() }; return; }
+      const cands = pool.filter((m) => !usedSet.has(m) && m.el.includes(slots[i])).slice(0, 6);
+      if (!cands.length) { a.push(null); rec(i + 1, usedSet, acc, a); a.pop(); return; }
+      cands.forEach((m) => { usedSet.add(m); a.push(m); rec(i + 1, usedSet, acc + m.v, a); a.pop(); usedSet.delete(m); });
+    };
+    rec(0, new Set(), 0, []);
+    const lineup = slots.map((x, i) => ({ slot: x, m: best.a[i] || null }));
+    const row = (slot, m, bench) => {
+      const tr = document.createElement('tr'); if (bench) tr.className = 'nf-benchrow';
+      cell(tr, slot, 'nf-l');
+      if (!m) { cell(tr, 'Empty — nobody eligible', 'nf-l nf-bad'); ['', '', '', ''].forEach((t) => cell(tr, t)); tb.appendChild(tr); return; }
+      cell(tr, m.p.player + ' (' + String(m.p.pos_list).replace(',', '/') + ')', 'nf-l');
+      cell(tr, m.r ? (m.r.opp === 'BYE' ? 'Bye' : (+m.r.home === 1 ? 'vs ' : '@ ') + m.r.opp) : '—', 'nf-l nf-muted');
+      cell(tr, m.why ? '0.0' : f1(m.v), m.why ? 'nf-muted' : '');
+      cell(tr, m.why || !m.r ? '—' : Math.round(num(m.r.start_pct)) + '%');
+      const note = cell(tr, '', 'nf-l');
+      const flag = (t, c) => { const x = document.createElement('span'); x.className = 'nf-flag ' + (c || ''); x.textContent = t; note.appendChild(x); };
+      if (m.why) flag(m.why, 'bad');
+      else if (m.r && num(m.r.p_play) < 0.9) flag(m.r.injury + ' · ' + Math.round(100 * num(m.r.p_play)) + '% to play');
+      if (!m.why && !bench && !m.yahooStart) flag('Start — on your bench in Yahoo', 'good');
+      else if (bench && m.yahooStart && !m.why) flag('Sit — starting in Yahoo');
+      tb.appendChild(tr);
+    };
+    lineup.forEach((l) => row(l.slot, l.m, false));
+    // kicker
+    const myK = roster.filter((p) => String(p.is_me) === '1' && p.kind === 'K');
+    let kTot = 0;
+    if (KD.status === 'ok' && myK.length && String(lg.lineup).split(' ').includes('K')) {
+      const sc = KD.data.some((r) => String(r.scoring) === st.league) ? st.league : 'default';
+      const ks = KD.data.filter((r) => +r.week === wk && r.unit === 'K' && String(r.scoring) === sc);
+      const byTeam = new Map(ks.map((r) => [r.team, r]));
+      const ownedK = new Set(roster.filter((p) => p.kind === 'K').map((p) => p.nfl));
+      const k = myK.map((p) => ({ p, r: byTeam.get(p.nfl) })).sort((a, b) => num(b.r && b.r.proj) - num(a.r && a.r.proj))[0];
+      const best = ks.filter((r) => !ownedK.has(r.team)).sort((a, b) => num(b.proj) - num(a.proj))[0];
+      const tr = document.createElement('tr');
+      cell(tr, 'K', 'nf-l'); cell(tr, k.p.player + ' (' + k.p.nfl + ')', 'nf-l');
+      cell(tr, k.r ? (+k.r.home === 1 ? 'vs ' : '@ ') + k.r.opp : 'Bye', 'nf-l nf-muted');
+      kTot = k.r ? num(k.r.proj) : 0; cell(tr, f1(kTot)); cell(tr, k.r ? '#' + k.r.rank : '—');
+      const note = cell(tr, '', 'nf-l'), x = document.createElement('span');
+      const g = best ? num(best.proj) - kTot : 0;
+      x.className = 'nf-flag ' + (g >= 1.5 ? 'good' : ''); x.textContent = best ? (g >= 1.5 ? 'Stream ' + best.team + ' kicker (' + sg(g) + ')' : 'Keep (best free: ' + best.team + ' ' + sg(g) + ')') : '';
+      note.appendChild(x); tb.appendChild(tr);
+    }
+    const total = lineup.reduce((t, l) => t + (l.m && !l.m.why ? l.m.v : 0), 0) + kTot;
+    const tt = document.createElement('tr'); tt.className = 'nf-total-row';
+    cell(tt, ''); cell(tt, 'Projected total (IDP + K)', 'nf-l'); cell(tt, ''); cell(tt, f1(total)); cell(tt, ''); cell(tt, '');
+    tb.appendChild(tt);
+    const bench = mine.filter((m) => !lineup.some((l) => l.m === m)).sort((a, b) => b.v - a.v);
+    if (bench.length) {
+      const dv = document.createElement('tr'); dv.className = 'nf-divider'; const td = cell(dv, 'Bench', 'nf-l'); td.colSpan = 6; tb.appendChild(dv);
+      bench.forEach((m) => row(m.p.slot === 'IR' ? 'IR' : 'BN', m, true));
+    }
+    // waiver wire
+    const owned = new Set(roster.filter((p) => p.kind === 'IDP').map((p) => yid(p.yahoo_id)));
+    const starters = lineup.filter((l) => l.m && l.m.r);
+    const weakest = (el) => starters.filter((l) => el.includes(l.slot)).sort((a, b) => num(a.m.r.ros_ppw) - num(b.m.r.ros_ppw))[0];
+    const fa = D.data.filter((r) => +r.week === wk && !owned.has(yid(r.yahoo_id))
+      && (ist.pos === 'All' || String(r.pos).split('/').includes(ist.pos)))
+      .map((r) => { const el = String(r.pos).split('/'), w = weakest(el); return { r, w, g: num(r.ros_ppw) - (w ? num(w.m.r.ros_ppw) : 0) }; })
+      .sort((a, b) => (ist.pos === 'All' ? b.g - a.g : num(b.r.ros_ppw) - num(a.r.ros_ppw))).slice(0, 15);
+    fa.forEach(({ r, w, g }) => {
+      const tr = document.createElement('tr');
+      cell(tr, r.player + ' (' + r.team + ')', 'nf-l'); cell(tr, String(r.pos), 'nf-l');
+      cell(tr, r.opp === 'BYE' ? 'Bye' : f1(num(r.exp)), r.opp === 'BYE' ? 'nf-muted' : '');
+      cell(tr, f1(num(r.ros_ppw))); cell(tr, f1(num(r.playoff_pts)), 'nf-hide-sm');
+      const up = cell(tr, '', 'nf-l'), x = document.createElement('span');
+      x.className = 'nf-flag ' + (g > 0.5 ? 'good' : '');
+      x.textContent = w ? (g > 0 ? sg(g) + '/wk over ' : 'Not better than ') + w.m.p.player : 'No starter to compare';
+      up.appendChild(x); wb.appendChild(tr);
+    });
+    if (!fa.length) message(wb, 6, 'No unrostered defenders with a projection here.');
+  }
   // ---------------------------------------------------------------- trade finder
   const tst = { kind: 'All', mode: 'Win-win' }, kindBox = document.getElementById('team-trade-kind'), modeBox = document.getElementById('team-trade-mode');
   ['Win-win', 'Fleece', 'Long shots', 'Escape last place'].forEach((k) => {
@@ -2299,8 +2452,9 @@ window.foAvail = (() => {
   dash.onData(drawTrades);
   dash.onData(drawNeeds);
   dash.onData(drawSell);
+  dash.onData(drawIdpTeam);
   const _draw = draw;
-  draw = () => { _draw(); drawTrades(); drawNeeds(); drawSell(); };
+  draw = () => { _draw(); drawTrades(); drawNeeds(); drawSell(); drawIdpTeam(); };
 })();
 </script>
 
@@ -2320,7 +2474,7 @@ window.foAvail = (() => {
   });
   // Nov 24, 2026: FLEX (W/R/T) ranks RB / WR / TE together; K and DEF show the team kicker / defense table
   const FLEX = 'FLEX (W/R/T)', isFlex = (pos) => pos === 'RB' || pos === 'WR' || pos === 'TE';
-  chipRow(chips, ['All', 'QB', 'RB', 'WR', 'TE', FLEX, 'K', 'DEF'], 'pos');
+  chipRow(chips, ['All', 'QB', 'RB', 'WR', 'TE', FLEX, 'K', 'DEF', 'DL', 'LB', 'DB'], 'pos');
   chipRow(schips, ['All', 'Upcoming', 'Final', 'Inactive'], 'status');
   document.getElementById('proj-search').addEventListener('input', (e) => { state.q = e.target.value.toLowerCase(); draw(); });
   function weekChips() {
@@ -2457,15 +2611,75 @@ window.foAvail = (() => {
       tb.appendChild(tr);
     });
   }
+  // ---------------------------------------------------------------- IDP (Ezekiel 25.17 scoring, idp_v5.csv; Dec 1, 2026)
+  const IDP = ['DL', 'LB', 'DB'], iv = { week: null }, idpView = document.getElementById('idp-view');
+  function drawIdp() {
+    const unit = state.pos, D = dash.data('idp'), RO = dash.data('league_rosters');
+    const tb = document.querySelector('#idp-table tbody'), wkBox = document.getElementById('idp-week'), meta = document.getElementById('idp-meta');
+    tb.replaceChildren();
+    const msg = (t) => { const tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = 17; td.className = 'nf-muted'; td.textContent = t; tr.appendChild(td); tb.appendChild(tr); };
+    document.getElementById('proj-title').textContent = unit + ' rankings (IDP, Ezekiel scoring)';
+    if (D.status !== 'ok' || !D.data.length) { meta.textContent = ''; msg(D.status === 'error' ? 'Failed to load' : '—'); return; }
+    const weeks = [...new Set(D.data.map((r) => +r.week))].sort((a, b) => a - b), last = weeks[weeks.length - 1];
+    if (!weeks.includes(iv.week)) iv.week = last;
+    if (wkBox.dataset.sig !== weeks.join(',')) {
+      wkBox.dataset.sig = weeks.join(','); wkBox.replaceChildren();
+      weeks.forEach((w) => { const b = document.createElement('button'); b.className = 'nf-chip'; b.textContent = 'Week ' + w; b.dataset.w = w;
+        b.addEventListener('click', () => { iv.week = w; drawIdp(); }); wkBox.append(b, ' '); });
+    }
+    wkBox.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.w === iv.week)));
+    const past = iv.week < last;
+    document.getElementById('idp-act-h').textContent = past ? 'Actual' : 'ROS / wk';
+    document.getElementById('idp-po-h').textContent = past ? '+/−' : 'Wk 15–17';
+    const yid = (v) => (v === '' || v == null ? '' : String(Math.round(+v)));
+    const ez = RO.status === 'ok' ? RO.data.filter((p) => String(p.league_id) === '727092' && p.kind === 'IDP') : [];
+    const holder = new Map(ez.map((p) => [yid(p.yahoo_id), p]));
+    const rows = D.data.filter((r) => +r.week === iv.week && String(r.pos).split('/').includes(unit))
+      .sort((a, b) => nfNum(b.exp) - nfNum(a.exp));
+    rows.forEach((r, i) => { r._rk = i + 1; });
+    const q = state.q, shown = rows.filter((r) => !q || (r.player + ' ' + r.team + ' ' + r.opp).toLowerCase().includes(q)).slice(0, 150);
+    const mineAt = rows.filter((r) => { const h = holder.get(yid(r.yahoo_id)); return h && String(h.is_me) === '1'; });
+    const freeBest = rows.find((r) => !holder.has(yid(r.yahoo_id)) && r.opp !== 'BYE');
+    meta.textContent = 'Week ' + iv.week + (past ? ' · final: projection made before kickoff vs actual' : '') + ' · Ezekiel 25.17 IDP scoring'
+      + (mineAt.length ? ' · yours: ' + mineAt.map((r) => r.player + ' #' + r._rk).join(', ') : '')
+      + (freeBest && !past ? ' · best available: ' + freeBest.player + ' (' + f1(nfNum(freeBest.exp)) + ')' : '');
+    if (!shown.length) { msg('No players match.'); return; }
+    const v = (x, f) => (x === '' || x == null || isNaN(+x) ? '—' : f(+x));
+    shown.forEach((r) => {
+      const h = holder.get(yid(r.yahoo_id)), mine = h && String(h.is_me) === '1';
+      const tr = document.createElement('tr'); tr.className = mine ? 'nf-mine' : !h ? 'nf-fa' : '';
+      const c = (t, cls) => { const td = document.createElement('td'); td.textContent = t; if (cls) td.className = cls; tr.appendChild(td); return td; };
+      c(r._rk);
+      c(r.player + ' (' + r.team + ')', 'nf-l nf-name');
+      c(String(r.pos), 'nf-l');
+      c(r.opp === 'BYE' ? 'Bye' : (+r.home === 1 ? 'vs ' : '@ ') + r.opp, 'nf-l' + (r.opp === 'BYE' ? ' nf-muted' : ''));
+      const inj = String(r.injury || 'Not listed');
+      c(inj, 'nf-l nf-hide-sm ' + (inj === 'Not listed' ? 'nf-muted' : /Out|Doubtful|Reserve|IR|O$/.test(inj) ? 'nf-bad' : inj === 'Bye' ? 'nf-muted' : 'nf-warn'));
+      c(v(r.p_play, (x) => Math.round(100 * x) + '%'), 'nf-muted');
+      const pj = c(f1(nfNum(r.exp))); pj.style.fontWeight = '600';
+      c(v(r.low, f1) + '–' + v(r.high, f1), 'nf-hide-sm nf-muted');
+      c(v(r.start_pct, (x) => Math.round(x) + '%'));
+      c(v(r.tkl, f1)); c(v(r.sack, (x) => d3.format('.2f')(x))); c(v(r.tfl, (x) => d3.format('.2f')(x)), 'nf-hide-sm');
+      c(v(r.pd, (x) => d3.format('.2f')(x)), 'nf-hide-sm'); c(v(r.int, (x) => d3.format('.2f')(x)), 'nf-hide-sm');
+      if (past) {
+        c(v(r.act_pts, f1));
+        const d = nfNum(r.act_pts) - nfNum(r.exp), td = c(isNaN(d) ? '—' : sg(d), 'nf-hide-sm'); if (!isNaN(d)) td.classList.add(d >= 0 ? 'nf-good' : 'nf-bad');
+      } else { c(v(r.ros_ppw, f1)); c(v(r.playoff_pts, f1), 'nf-hide-sm'); }
+      c(mine ? 'Yours' : h ? h.team : 'Available', 'nf-l' + (h && !mine ? ' nf-muted' : ''));
+      tb.appendChild(tr);
+    });
+  }
   draw = () => {
+    const idp = IDP.includes(state.pos);
     const kdef = state.pos === 'K' || state.pos === 'DEF';
-    projBox.hidden = kdef; kView.hidden = !kdef; schips.hidden = kdef;
+    projBox.hidden = kdef || idp; kView.hidden = !kdef; idpView.hidden = !idp; schips.hidden = kdef || idp;
+    if (idp) { drawIdp(); return; }
     if (kdef) { drawKdef(); return; }
     drawTable();
     const wk = nfWeek();
     document.getElementById('proj-title').textContent = 'Week ' + wk + (state.pos === FLEX ? ' FLEX (RB / WR / TE)' : '') + ' projections';
   };
-  dash.onData(() => { if (state.pos === 'K' || state.pos === 'DEF') drawKdef(); });
+  dash.onData(() => { if (state.pos === 'K' || state.pos === 'DEF') drawKdef(); if (IDP.includes(state.pos)) drawIdp(); });
   if (window.foLeagueSel) foLeagueSel.onChange(() => { if (state.pos === 'K' || state.pos === 'DEF') drawKdef(); });
   else setTimeout(() => window.foLeagueSel && foLeagueSel.onChange(() => { if (state.pos === 'K' || state.pos === 'DEF') drawKdef(); }), 0);
   // ranks: by official projected PPR within each week (inactive / did-not-play rows sit at 0, so they rank last)
@@ -5026,6 +5240,9 @@ fetch('data/datasets.json', {cache: 'no-store'}).then((r) => r.json()).then((c) 
     'ros-table': { keep: ['Rank', 'Player', 'Pos', 'ROS PPR'], first: ['Opp. allowed', 'Season PPG', 'Model rank', 'Expert rank', 'This wk proj', 'Games', 'Low', 'High', 'Injury', 'This week', 'Per game', 'Pos rank', 'Start %'] },
     'team-lineup-table': { keep: ['Slot', 'Player', 'Proj'], first: ['Note', 'Vegas line', 'Start %'] },
     'kdef-table': { name: 'Team', keep: ['Rank', 'Team', 'Proj'], first: ['Recent avg', 'Spread', 'Opp pts', 'Team pts', 'In your league', 'Opp'] },
+    'idp-table': { keep: ['Rank', 'Player', 'Proj'], first: ['INT', 'PD', 'TFL', 'Low–High', 'Injury', 'Wk 15–17', '+/−', 'Play %', 'Sack', 'Pos', 'In Ezekiel', 'Start %', 'Opp'] },
+    'team-idp-table': { keep: ['Slot', 'Player', 'Proj'], first: ['Note', 'Start %', 'Opp'] },
+    'team-idpw-table': { keep: ['Player', 'Upgrade'], first: ['Wk 15–17', 'This wk', 'Pos', 'ROS / wk'] },
     'team-waiver-table': { keep: ['Player', 'Upgrade'], first: ['Adds 24h', 'ROS start %', 'gm', 'This wk', 'Pos', 'ROS'] },
     'ta-mine-table': { name: 'Player', keep: ['Pick', 'Player', 'Trade'], first: ['Experts', 'Trades', 'Status', 'Slot', 'Actual', 'vs market', 'ROS rank', 'Pts / wk', 'Pos'] },
     'ta-theirs-table': { name: 'Player', keep: ['Pick', 'Player', 'Trade'], first: ['Experts', 'Trades', 'Status', 'Slot', 'Actual', 'vs market', 'ROS rank', 'Pts / wk', 'Pos'] },

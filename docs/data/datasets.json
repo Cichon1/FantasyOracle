@@ -221,7 +221,7 @@
    "file": "kdef_v5.csv",
    "title": "Kicker and defense projections, Weeks 13-15",
    "description": "Team kicker and team defense projected fantasy points by week (scoring: Yahoo default, or a league id for that league's own K / DEF rules), from Vegas lines (implied points, spread), dome, home and recent scoring; weeks without lines yet fall back to season averages.",
-   "updated": "2026-12-01T23:07:37+00:00"
+   "updated": "2026-12-01T23:50:22+00:00"
   },
   "playoff_sched": {
    "file": "playoff_sched_v5.csv",
@@ -234,6 +234,12 @@
    "title": "Injury news: multi-week absences (Week 13)",
    "description": "QB/RB/WR/TE whose ESPN injury entry points to missing games after this week: ESPN's return date and the news text (season-ending, 'at least N games', 'N-to-M weeks'). applied = used as an automatic return estimate (a manual estimate for the same player wins); vague news ('week-to-week') is listed without a change.",
    "updated": "2026-12-01T23:03:09+00:00"
+  },
+  "idp": {
+   "file": "idp_v5.csv",
+   "title": "IDP projections, Week 13 (Ezekiel 25.17 scoring)",
+   "description": "Defensive players: projected Ezekiel IDP points if he plays, chance to play, expected points, 10th-90th percentile range, projected stat line, rest of season through Week 17 and the playoff weeks; earlier weeks keep their pre-kickoff projection with actual points.",
+   "updated": "2026-12-01T23:49:55+00:00"
   }
  },
  "note": "Week 13 projections"

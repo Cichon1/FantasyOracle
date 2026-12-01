@@ -130,6 +130,9 @@ def main():
         # kicker / defense weekly projections for the streaming card (optional: never fails the update)
         subprocess.run([sys.executable, os.path.join(ROOT, "automation", "kdef_week.py"), "--data",
                         os.path.join(MODEL, "data"), "--season", str(season), "--week", str(w_proj), "--out", SITE])
+        # IDP projections for Ezekiel 25.17, this week through Week 17 (Dec 1; optional: never fails the update)
+        subprocess.run([sys.executable, os.path.join(ROOT, "automation", "idp_week.py"), "--data",
+                        os.path.join(MODEL, "data"), "--season", str(season), "--week", str(w_proj), "--out", SITE])
         # fantasy playoff schedules, Weeks 15-17, for the Rest of season tab (optional: never fails the update)
         subprocess.run([sys.executable, os.path.join(ROOT, "automation", "playoff_sched.py"), "--data",
                         os.path.join(MODEL, "data"), "--season", str(season), "--out", SITE])
