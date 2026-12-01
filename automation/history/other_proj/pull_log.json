@@ -110,5 +110,75 @@
   "nonzero": 1088,
   "weeks": 18,
   "errors": []
+ },
+ "sleeper_idp_2022": {
+  "at": "2026-12-01T22:34:29+00:00",
+  "rows": 8786,
+  "nonzero": 8786,
+  "weeks": 17,
+  "errors": []
+ },
+ "espn_idp_2022": {
+  "at": "2026-12-01T22:34:40+00:00",
+  "rows": 0,
+  "nonzero": 0,
+  "weeks": 0,
+  "errors": []
+ },
+ "sleeper_idp_2023": {
+  "at": "2026-12-01T22:34:56+00:00",
+  "rows": 5664,
+  "nonzero": 5664,
+  "weeks": 17,
+  "errors": []
+ },
+ "espn_idp_2023": {
+  "at": "2026-12-01T22:35:07+00:00",
+  "rows": 0,
+  "nonzero": 0,
+  "weeks": 0,
+  "errors": []
+ },
+ "sleeper_idp_2024": {
+  "at": "2026-12-01T22:35:24+00:00",
+  "rows": 11278,
+  "nonzero": 11278,
+  "weeks": 17,
+  "errors": []
+ },
+ "espn_idp_2024": {
+  "at": "2026-12-01T22:35:35+00:00",
+  "rows": 17,
+  "nonzero": 17,
+  "weeks": 17,
+  "errors": []
+ },
+ "sleeper_idp_2025": {
+  "at": "2026-12-01T22:35:51+00:00",
+  "rows": 10588,
+  "nonzero": 10588,
+  "weeks": 17,
+  "errors": []
+ },
+ "espn_idp_2025": {
+  "at": "2026-12-01T22:36:02+00:00",
+  "rows": 17,
+  "nonzero": 17,
+  "weeks": 17,
+  "errors": []
+ },
+ "sleeper_idp_2026": {
+  "at": "2026-12-01T22:36:19+00:00",
+  "rows": 12300,
+  "nonzero": 12300,
+  "weeks": 18,
+  "errors": []
+ },
+ "espn_idp_2026": {
+  "at": "2026-12-01T22:36:32+00:00",
+  "rows": 0,
+  "nonzero": 0,
+  "weeks": 0,
+  "errors": []
  }
 }
