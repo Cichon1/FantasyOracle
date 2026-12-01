@@ -23,6 +23,11 @@ for ds, f in FILES.items():
     shutil.copyfile(os.path.join(out, f), os.path.join(SITE, f))
     cat["datasets"][ds]["updated"] = now
 cat["updated"] = now
+try:  # "Updated ... · Week N projections" in the page header, like football's
+    import csv
+    cat["note"] = "Week %s projections" % next(csv.DictReader(open(os.path.join(out, "build_info.csv"))))["week"]
+except Exception:
+    cat["note"] = ""
 json.dump(cat, open(cat_p, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 os.makedirs(GOOD, exist_ok=True)
 shutil.copyfile(bundle, os.path.join(GOOD, "bundle.txt"))

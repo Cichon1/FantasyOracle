@@ -1,7 +1,7 @@
 # Hockey (Boat Crew 2)
 
 NHL fantasy projections for Boat Crew 2 (Yahoo league 114445, points scoring, daily lineups), shown at
-`docs/hockey/` (the 🏒 Hockey side of the site's Football / Hockey switch).
+`docs/hockey/` (the Hockey side of the site's Football / Hockey switch).
 
 Kept separate from football: its own model (`hockey/model/`), data (`hockey/data/base/`, NHL 2021-22 to 2025-26),
 scripts (`hockey/automation/`), last good run (`hockey/state/last_good/`) and site files (`docs/hockey/`). It runs

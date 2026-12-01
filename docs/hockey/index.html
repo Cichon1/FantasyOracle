@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fantasy Oracle · Hockey (Boat Crew 2)</title>
+<title>Fantasy Oracle · Hockey</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -11,104 +11,284 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="dash-shim.js"></script>
 <link rel="manifest" href="../manifest.webmanifest">
-<link rel="icon" href="../favicon.ico">
-<style>
-.sport-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
-.sport-switch { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); }
-.sport-switch a { padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 500; color: var(--color-fg-muted); text-decoration: none; white-space: nowrap; font-family: var(--font-anthropic-sans); }
-.sport-switch a:hover { color: var(--color-fg); }
-.sport-switch a[aria-current="page"] { background: var(--color-fg); color: var(--color-bg); }
-</style>
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="../icons/icon-180-solid.png?v=2">
+<meta name="theme-color" content="#1f5fa6">
 </head>
 <body>
 <div class="hub-wrap">
-<div class="sport-bar"><nav class="sport-switch" aria-label="Sport"><a href="../">🏈 Football</a><a href="./" aria-current="page">🏒 Hockey</a></nav><div class="hub-bar" id="hub-updated"></div></div>
+<div class="hub-bar" id="hub-updated"></div>
 <div id="dash-root">
 <style>
-#dash-root .nh { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
-.nh h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
-.nh .lede { color: var(--color-fg-muted); font-size: var(--cds-font-size-body); margin: 0 0 var(--cds-gap-md); max-width: 60rem; }
-.nh .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-lg); }
-.nh .tile, .nh .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
-.nh .tile .k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.nh .tile .v { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-weight: 400; font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0; }
-.nh .tile .s { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.nh .tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); margin-bottom: var(--cds-gap-md); }
-.nh .tabs button, .nh .chips button { font: inherit; font-size: var(--cds-font-size-body); background: none; border: 0; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); cursor: pointer; border-bottom: 2px solid transparent; }
-.nh .tabs button[aria-selected=true] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
-.nh .chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); align-items: center; margin-bottom: var(--cds-gap-sm); }
-.nh .chips .k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.nh .chips button { border: 1px solid var(--color-border-line); border-radius: 999px; padding: var(--cds-pad-xs) var(--cds-pad-md); font-size: var(--cds-font-size-caption); }
-.nh .chips button[aria-pressed=true] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
-.nh .chips select, .nh .chips input { font: inherit; font-size: var(--cds-font-size-caption); padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 10rem; }
-.nh .card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
-.nh .card .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); }
-.nh .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); margin-bottom: var(--cds-gap-md); }
-.nh .stack > * + * { margin-top: var(--cds-gap-md); }
-.nh .tw { max-height: 34rem; overflow: auto; }
-.nh table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
-.nh th { position: sticky; top: 0; background: var(--color-panel); text-align: right; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; cursor: pointer; }
-.nh td { text-align: right; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+/* ===== Hockey page, matched to the football page's layout (Dec 1, 2026) ===== */
+/* rink theme: ice background, navy ink, rink-blue accent; position colors for badges and row stripes */
+:root {
+  --fo-accent: #1f5fa6;
+  --color-fg: #0f1b2d; --color-fg-muted: #5c6878; --color-bg: #f1f4f8; --color-panel: #ffffff; --color-border-line: #dfe5ed;
+  --hk-ice: #e8f0f9;
+  --hk-C: #7a5cc7; --hk-LW: #2b8fa8; --hk-RW: #3a9a6b; --hk-D: #d9822b; --hk-G: #b04a7a;
+  --nf-accent: var(--fo-accent);
+  --nf-head-bg: color-mix(in srgb, var(--fo-accent) 6%, var(--color-panel));
+  --nf-zebra: color-mix(in srgb, var(--color-fg) 2.5%, var(--color-panel));
+  --nf-hover: color-mix(in srgb, var(--fo-accent) 8%, var(--color-panel));
+  --nf-rule: color-mix(in srgb, var(--color-border-line) 70%, transparent);
+  --hk-mine-bg: color-mix(in srgb, var(--fo-accent) 11%, var(--color-panel));
+  --hk-fa-bg: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel));
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fo-accent: #6ea8ec;
+    --color-fg: #e6ebf2; --color-fg-muted: #98a4b5; --color-bg: #0d1219; --color-panel: #151c26; --color-border-line: #263142;
+    --hk-ice: #17263a;
+    --hk-C: #a58cf0; --hk-LW: #5cc0d4; --hk-RW: #63c493; --hk-D: #f0a35a; --hk-G: #dd7aa8;
+  }
+}
+html, body { overflow-x: clip; }
+.hub-wrap { max-width: 1760px; margin-left: auto; margin-right: auto; padding: 0 28px 40px; }
+.hub-bar { display: none; }
+#dash-root .nh { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: grid; gap: 20px; position: relative; }
+.nh > * { min-width: 0; }
+
+/* top bar (same as football) */
+.fo-bar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 18px; margin: 0 calc(50% - 50vw); padding: 10px calc(50vw - 50%);
+  background: color-mix(in srgb, var(--color-panel) 88%, transparent); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--color-border-line); }
+.fo-bar > * { min-width: 0; }
+.fo-brand { display: flex; align-items: center; gap: 10px; color: var(--color-fg); text-decoration: none; font-weight: 650; font-size: 1.05rem; letter-spacing: -0.01em; white-space: nowrap; cursor: pointer; }
+.fo-brand svg { flex: none; }
+.fo-nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
+.fo-nav::-webkit-scrollbar { display: none; }
+.fo-nav button { all: unset; cursor: pointer; padding: 7px 12px; border-radius: 8px; font-size: 0.9rem; color: var(--color-fg-muted); white-space: nowrap; font-weight: 500; }
+.fo-nav button:hover { color: var(--color-fg); background: color-mix(in srgb, var(--color-fg) 6%, transparent); }
+.fo-nav button[aria-selected="true"] { color: var(--color-fg); background: color-mix(in srgb, var(--fo-accent) 12%, transparent); box-shadow: inset 0 -2px 0 var(--fo-accent); }
+.fo-bar-right { display: flex; align-items: center; gap: 14px; }
+.sport-switch { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-bg); }
+.sport-switch a { padding: 4px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 500; color: var(--color-fg-muted); text-decoration: none; white-space: nowrap; }
+.sport-switch a:hover { color: var(--color-fg); }
+.sport-switch a[aria-current="page"] { background: var(--color-fg); color: var(--color-bg); }
+.fo-league { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--color-fg-muted); white-space: nowrap; }
+.fo-league b { font-size: 0.875rem; font-weight: 500; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: 8px; padding: 6px 10px; }
+.fo-updated { font-size: 0.75rem; color: var(--color-fg-muted); white-space: nowrap; }
+.fo-nav button:focus-visible, .sport-switch a:focus-visible, .fo-more:focus-visible, .nh .chips button:focus-visible { outline: 2px solid var(--fo-accent); outline-offset: 2px; }
+
+/* page heads */
+.fo-hello h1 { font-size: 1.6rem; font-weight: 650; letter-spacing: -0.02em; margin: 6px 0 2px; }
+.fo-sub { margin: 0; color: var(--color-fg-muted); font-size: 0.9rem; }
+.nh section { display: grid; gap: 16px; }
+.nh section[hidden] { display: none; }
+.nh .lede { color: var(--color-fg-muted); font-size: 0.9rem; line-height: 1.5; margin: 0; max-width: 62rem; }
+
+/* home: league card, glance cards */
+.fo-leagues { display: grid; grid-template-columns: minmax(min(100%, 22rem), 30rem) 1fr; gap: 16px; align-items: stretch; }
+.fo-lg { display: grid; gap: 6px; padding: 16px 18px; border-radius: 12px; background: var(--color-panel); border: 1px solid var(--fo-accent); box-shadow: 0 0 0 1px var(--fo-accent); align-content: start; }
+.fo-lg-name { font-size: 0.78rem; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+.fo-lg-team { font-weight: 650; font-size: 1rem; }
+.fo-lg-rec { font-size: 1.5rem; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.fo-lg-rec small { font-size: 0.85rem; font-weight: 500; color: var(--color-fg-muted); margin-left: 6px; letter-spacing: 0; }
+.fo-lg-wk { font-size: 0.85rem; color: var(--color-fg-muted); }
+.fo-lg-wk b { color: var(--color-fg); font-weight: 600; }
+.fo-meter { height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--color-fg) 10%, transparent); overflow: hidden; margin-top: 4px; }
+.fo-meter > span { display: block; height: 100%; background: var(--fo-accent); }
+.fo-home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); gap: 16px; }
+.fo-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.fo-card-head h2 { margin: 0; }
+.fo-more { font-size: 0.82rem; color: var(--fo-accent); cursor: pointer; text-decoration: none; white-space: nowrap; font-weight: 500; }
+.fo-more:hover { text-decoration: underline; }
+.fo-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.fo-list li { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--nf-rule); font-size: 0.875rem; }
+.fo-list li:first-child { border-top: 0; }
+.fo-list .fo-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--color-fg-muted); }
+.fo-list .fo-dot.bad { background: var(--color-bad); } .fo-list .fo-dot.warn { background: var(--color-warn); } .fo-list .fo-dot.ok { background: var(--color-ok); } .fo-list .fo-dot.acc { background: var(--fo-accent); }
+.fo-list .fo-main b { font-weight: 600; }
+.fo-list .fo-detail { display: block; color: var(--color-fg-muted); font-size: 0.8rem; }
+.fo-list .fo-val { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; text-align: right; }
+.fo-list .fo-val.good { color: var(--color-ok); } .fo-list .fo-val.bad { color: var(--color-bad); }
+.fo-list li.fo-empty { grid-template-columns: 1fr; color: var(--color-fg-muted); }
+
+/* tiles and cards */
+.nh .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 16px; }
+.nh .tile, .nh .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 12px; padding: 20px; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04); min-width: 0; }
+.nh .tile .k { font-size: 0.8rem; color: var(--color-fg-muted); }
+.nh .tile .v { font-size: 1.9rem; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin: 6px 0 4px; line-height: 1.15; overflow-wrap: anywhere; }
+.nh .tile .s { font-size: 0.8rem; color: var(--color-fg-muted); line-height: 1.4; }
+.nh .card h2 { font-size: 1.02rem; font-weight: 650; letter-spacing: -0.01em; margin: 0 0 6px; }
+.nh .card .note { font-size: 0.82rem; color: var(--color-fg-muted); margin: 0 0 14px; line-height: 1.5; max-width: 72rem; }
+.nh .card .note b { color: var(--color-fg); font-weight: 600; }
+.nh .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 16px; }
+.nh .stack { display: grid; gap: 16px; }
+.nh .stack > * + * { margin-top: 0; }
+
+/* chips, pickers, search */
+.nh .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 10px; }
+.nh .chips .k { font-size: 0.8rem; font-weight: 600; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; margin-right: 4px; }
+.nh .chips button { all: unset; cursor: pointer; padding: 5px 12px; border-radius: 8px; font-size: 0.82rem; color: var(--color-fg); border: 1px solid var(--color-border-line); background: var(--color-panel); }
+.nh .chips button:hover { border-color: color-mix(in srgb, var(--color-fg) 30%, var(--color-border-line)); }
+.nh .chips button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.nh .chips select, .nh .chips input { font: inherit; font-size: 0.85rem; padding: 6px 10px; border: 1px solid var(--color-border-line); border-radius: 8px; background: var(--color-panel); color: var(--color-fg); min-width: 12rem; }
+.nh .chips input[type=search] { flex: 1 1 16rem; max-width: 26rem; }
+
+/* tables (same look as football's) */
+.nh .tw { max-height: 36rem; overflow: auto; border: 1px solid var(--nf-rule); border-radius: 9px; }
+.nh table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.nh th { position: sticky; top: 0; z-index: 1; background: var(--nf-head-bg); text-align: right; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 600; color: var(--color-fg-muted); padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; cursor: pointer; user-select: none; }
+.nh th:hover, .nh th[aria-sort] { color: var(--color-fg); }
+.nh th[aria-sort="descending"]::after { content: " \2193"; } .nh th[aria-sort="ascending"]::after { content: " \2191"; }
+.nh td { text-align: right; padding: 7px 10px; background: var(--color-panel); border-bottom: 1px solid var(--nf-rule); white-space: nowrap; }
+.nh tbody tr:nth-child(even) td { background: var(--nf-zebra); }
+@media (hover: hover) { .nh tbody tr:hover td { background: var(--nf-hover); } }
+.nh tbody tr:last-child td { border-bottom: 0; }
+.nh tr[data-pos] td:first-child { box-shadow: inset 3px 0 0 var(--hk-pc, transparent); }
 .nh th.l, .nh td.l { text-align: left; }
-.nh td.pl { font-weight: var(--cds-font-weight-medium); }
-.nh .st { color: var(--color-bad); font-size: var(--cds-font-size-caption); margin-left: var(--cds-gap-xs); }
-.nh .pos { color: var(--color-ok); }
+.nh td.pl { font-weight: 600; color: var(--color-fg); }
+.nh .hk-pos { display: inline-block; min-width: 2.2em; text-align: center; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; font-weight: 600; line-height: 1.5;
+  color: color-mix(in srgb, var(--hk-pc) 80%, var(--color-fg)); background: color-mix(in srgb, var(--hk-pc) 15%, transparent); }
+.nh .hk-pos + .hk-pos { margin-left: 3px; }
+.nh .st { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 999px; font-size: 0.85em; font-weight: 600; color: var(--color-bad); background: color-mix(in srgb, var(--color-bad) 12%, transparent); }
+.nh .pos { color: var(--color-ok); font-weight: 600; }
 .nh .neg { color: var(--color-fg-muted); }
-.nh .mine { background: color-mix(in srgb, var(--color-fg) 6%, transparent); }
-.nh .fa { background: color-mix(in srgb, var(--color-ok) 20%, transparent); box-shadow: inset 4px 0 0 var(--color-ok); }
-.nh .ovr { margin-left: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); font-weight: 400; color: var(--color-fg-muted); border: 1px dashed var(--color-border-line); border-radius: 999px; padding: 0 .4em; cursor: help; }
-.nh .fab { display: inline-block; margin-left: var(--cds-gap-xs); padding: 0 .4em; border-radius: 999px; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); line-height: 1.5; color: var(--color-bg); background: var(--color-ok); vertical-align: .05em; }
-.nh .swatch { display: inline-block; width: .8em; height: .8em; border-radius: 2px; vertical-align: -0.1em; margin-right: .25em; }
-.nh .hide-n { }
-@media (max-width: 640px) { .nh .hide-n { display: none; } }
-.nh .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); opacity: 0; }
+.nh tr.mine td, .nh tbody tr.mine:nth-child(even) td { background: var(--hk-mine-bg); }
+.nh tr.mine td:first-child { box-shadow: inset 4px 0 0 var(--fo-accent); }
+.nh tr.fa td, .nh tbody tr.fa:nth-child(even) td { background: var(--hk-fa-bg); }
+.nh tr.fa td:first-child { box-shadow: inset 4px 0 0 var(--color-ok); }
+.nh .ovr { margin-left: 6px; font-size: 0.85em; font-weight: 500; color: var(--color-fg-muted); border: 1px dashed var(--color-border-line); border-radius: 999px; padding: 0 .45em; cursor: help; }
+.nh .fab { display: inline-block; margin-left: 6px; padding: 0 .45em; border-radius: 999px; font-size: 0.85em; font-weight: 600; line-height: 1.5; color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 14%, transparent); }
+.nh .swatch { display: inline-block; width: .85em; height: .85em; border-radius: 2px; vertical-align: -0.1em; margin-right: .3em; }
+.nh .swatch.mine { background: var(--hk-mine-bg); box-shadow: inset 3px 0 0 var(--fo-accent); }
+.nh .swatch.fa { background: var(--hk-fa-bg); box-shadow: inset 3px 0 0 var(--color-ok); }
+.nh input[type=checkbox] { accent-color: var(--fo-accent); width: 16px; height: 16px; }
+
+/* trade analyzer verdict tiles: first row stands out */
+.nh #tr-sum .tile:nth-child(-n+3) { border-color: color-mix(in srgb, var(--fo-accent) 45%, var(--color-border-line)); background: color-mix(in srgb, var(--fo-accent) 4%, var(--color-panel)); }
+.nh #tr-sum .tile .v { font-size: 1.35rem; }
+
+/* charts, tooltip, explanations */
+.nh .tip { position: absolute; z-index: 40; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: 8px; box-shadow: var(--cds-shadow-popover); padding: 6px 10px; font-size: 0.78rem; opacity: 0; }
 .nh .rel { position: relative; }
 .nh .chart { min-height: 16rem; }
-.nh .def { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; }
-.nh .def p { margin: 0 0 var(--cds-gap-sm); }
+.nh .def { font-size: 0.85rem; color: var(--color-fg-muted); line-height: 1.55; }
+.nh .def p { margin: 0 0 10px; max-width: 78rem; }
+.nh .def b { color: var(--color-fg); font-weight: 600; }
+.nh .def h2 { margin-bottom: 10px; }
 .nh [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
 .nh [data-dash-source-state=empty] { color: transparent; }
+
+/* home layout: league card beside the 4 tiles (2 x 2) */
+.fo-leagues { grid-template-columns: minmax(min(100%, 22rem), 28rem) minmax(0, 1fr); }
+.fo-leagues > .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hk-stand { list-style: none; margin: 10px 0 0; padding: 10px 0 0; border-top: 1px solid var(--nf-rule); display: grid; gap: 1px; font-size: 0.82rem; }
+.hk-stand li { display: grid; grid-template-columns: 1.4rem 1fr auto 4.2rem; gap: 8px; padding: 4px 6px; border-radius: 6px; font-variant-numeric: tabular-nums; }
+.hk-stand li span:nth-child(1), .hk-stand li span:nth-child(4) { color: var(--color-fg-muted); }
+.hk-stand li span:nth-child(4) { text-align: right; }
+.hk-stand li.me { background: var(--hk-mine-bg); font-weight: 600; }
+.hk-upd-inline { display: none; font-size: 0.8rem; }
+@media (max-width: 1500px) { .fo-updated { display: none; } .hk-upd-inline { display: block; } }
+/* folded explanations */
+.nh .hk-how { margin: 0 0 12px; }
+.nh .hk-how > summary { display: inline-block; cursor: pointer; list-style: none; font-size: 0.8rem; color: var(--color-fg-muted); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 3px 11px; }
+.nh .hk-how > summary::-webkit-details-marker { display: none; }
+.nh .hk-how > summary::after { content: " +"; }
+.nh .hk-how[open] > summary::after { content: " \2212"; }
+.nh .hk-how > summary:hover { color: var(--color-fg); }
+.nh .hk-how .note { margin: 10px 0 0; }
+@media (max-width: 1100px) { .fo-leagues { grid-template-columns: 1fr; } }
+
+.nh .hide-n { }
+@media (max-width: 860px) {
+  .hub-wrap { padding: 0 12px 32px; }
+  .fo-bar { flex-wrap: wrap; gap: 8px 12px; padding-top: 8px; padding-bottom: 8px; }
+  .fo-nav { order: 3; flex-basis: 100%; }
+  .fo-bar-right { margin-left: auto; }
+  .fo-updated, .fo-league span { display: none; }
+  .fo-leagues { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .nh .hide-n { display: none; }
+  .nh .tile, .nh .card { padding: 14px; }
+  .nh .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .nh .tile .v { font-size: 1.45rem; }
+  .fo-league { display: none; }
+}
 </style>
 
 <div class="nh">
-  <h1 id="top">NHL player projections · Boat Crew 2</h1>
-  <p class="lede" id="takeaway">Week <span data-source="build_info" data-field="week" data-row="0">—</span>
-    (<span data-source="build_info" data-field="start" data-row="0">—</span> to <span data-source="build_info" data-field="end" data-row="0">—</span>).
-    I know puck is <span data-source="team_strength" data-field="record" data-where="team=I%20know%20puck">—</span> but projects as the
-    #<span data-source="team_strength" data-field="ros_rank" data-where="team=I%20know%20puck">—</span> team the rest of the way;
-    <span data-source="team_strength" data-field="team" data-where="ros_rank=1">—</span> projects best.</p>
+  <header class="fo-bar" id="top">
+    <a class="fo-brand" data-go="home" aria-label="Fantasy Oracle hockey home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="var(--fo-accent)"/><ellipse cx="15" cy="17.5" rx="8.5" ry="3.6" fill="#0b1626"/><rect x="6.5" y="12.4" width="17" height="5.1" fill="#0b1626"/><ellipse cx="15" cy="12.4" rx="8.5" ry="3.6" fill="#22324a"/><ellipse cx="15" cy="12.4" rx="5.4" ry="2" fill="none" stroke="#3b4f6d" stroke-width="0.9"/></svg>
+      <span>Fantasy Oracle</span></a>
+    <nav class="fo-nav" role="tablist" id="tabs" aria-label="Sections">
+      <button role="tab" data-tab="home" aria-selected="true">Home</button>
+      <button role="tab" data-tab="team" aria-selected="false">My team</button>
+      <button role="tab" data-tab="waivers" aria-selected="false">Waiver wire</button>
+      <button role="tab" data-tab="rankings" aria-selected="false">Rankings</button>
+      <button role="tab" data-tab="trade" aria-selected="false">Trades</button>
+      <button role="tab" data-tab="league" aria-selected="false">League</button>
+      <button role="tab" data-tab="accuracy" aria-selected="false">Accuracy</button>
+    </nav>
+    <div class="fo-bar-right">
+      <nav class="sport-switch" aria-label="Sport"><a href="../">Football</a><a href="./" aria-current="page">Hockey</a></nav>
+      <span class="fo-league" title="Yahoo league · your team: I know puck"><b>Boat Crew 2</b></span>
+      <span class="fo-updated" id="fo-updated"></span>
+    </div>
+  </header>
 
-  <div class="tiles" id="tiles">
-    <div class="tile"><div class="k">Your team, rest of this week</div>
-      <div class="v" id="t1v" data-source="team_strength" data-field="lineup_week_fp" data-where="team=I%20know%20puck">—</div>
-      <div class="s">rank <span id="t1r" data-source="league_ranks" data-field="week_rank" data-where="team=I%20know%20puck">—</span> of the league's 8 teams</div></div>
-    <div class="tile"><div class="k">Your team, rest of season</div>
-      <div class="v" id="t2v" data-source="team_strength" data-field="lineup_ros_fp" data-where="team=I%20know%20puck">—</div>
-      <div class="s">rank <span id="t2r" data-source="team_strength" data-field="ros_rank" data-where="team=I%20know%20puck">—</span> of 8; <span id="t2p" data-source="team_strength" data-field="points_for" data-where="team=I%20know%20puck">—</span> points scored so far</div></div>
-    <div class="tile"><div class="k">Best free agent (by value)</div>
-      <div class="v" id="t3v" data-source="projections" data-field="player">—</div>
-      <div class="s"><span id="t3p" data-source="projections" data-field="pos">—</span>, <span id="t3t" data-source="projections" data-field="nhl_team">—</span> ·
-        <span id="t3x" data-source="projections" data-field="ros_fp">—</span> pts rest of season · <span id="t3g" data-source="projections" data-field="proj_fp_pg">—</span> pts/game</div></div>
-    <div class="tile"><div class="k">Model accuracy, held-out 2025-26</div>
-      <div class="v" id="t4v" data-source="accuracy" data-field="r2" data-where="season=2025-26&amp;method=Model%20(history%20%2B%20this%20season)">—</div>
-      <div class="s">share of the spread in rest-of-season points per game the model explains (R²); this season's pace alone: <span id="t4c" data-source="accuracy" data-field="r2" data-where="season=2025-26&amp;method=This%20season's%20pace%20only">—</span></div></div>
-  </div>
-
-  <div class="tabs" role="tablist" id="tabs">
-    <button role="tab" data-tab="team" aria-selected="true">My team</button>
-    <button role="tab" data-tab="waivers" aria-selected="false">Waiver wire</button>
-    <button role="tab" data-tab="rankings" aria-selected="false">Rankings</button>
-    <button role="tab" data-tab="trade" aria-selected="false">Trade analyzer</button>
-    <button role="tab" data-tab="league" aria-selected="false">League</button>
-    <button role="tab" data-tab="accuracy" aria-selected="false">How accurate</button>
-  </div>
+  <section id="home">
+    <div class="fo-hello"><h1>At a glance</h1><p class="fo-sub hk-upd-inline" id="fo-updated-2"></p>
+      <p class="fo-sub" id="takeaway">Week <span data-source="build_info" data-field="week" data-row="0">—</span>
+      (<span data-source="build_info" data-field="start" data-row="0">—</span> to <span data-source="build_info" data-field="end" data-row="0">—</span>) · Boat Crew 2.
+      I know puck is <span data-source="team_strength" data-field="record" data-where="team=I%20know%20puck">—</span> and projects as the
+      #<span data-source="team_strength" data-field="ros_rank" data-where="team=I%20know%20puck">—</span> team the rest of the way;
+      <span data-source="team_strength" data-field="team" data-where="ros_rank=1">—</span> projects best.</p></div>
+    <div class="fo-leagues">
+      <div class="fo-lg" id="hk-lg">
+        <div class="fo-lg-name">Boat Crew 2</div>
+        <div class="fo-lg-team">I know puck</div>
+        <div class="fo-lg-rec" id="hk-lg-rec">—</div>
+        <div class="fo-lg-wk" id="hk-lg-wk">—</div>
+        <div class="fo-meter" id="hk-lg-meter" title="Rest-of-season strength vs the league's best team"><span style="width:0"></span></div>
+        <ol class="hk-stand" id="hk-stand" aria-label="Standings"></ol>
+      </div>
+      <div class="tiles" id="tiles">
+        <div class="tile"><div class="k">Your team, rest of this week</div>
+          <div class="v" id="t1v" data-source="team_strength" data-field="lineup_week_fp" data-where="team=I%20know%20puck">—</div>
+          <div class="s">rank <span id="t1r" data-source="league_ranks" data-field="week_rank" data-where="team=I%20know%20puck">—</span> of the league's 8 teams</div></div>
+        <div class="tile"><div class="k">Your team, rest of season</div>
+          <div class="v" id="t2v" data-source="team_strength" data-field="lineup_ros_fp" data-where="team=I%20know%20puck">—</div>
+          <div class="s">rank <span id="t2r" data-source="team_strength" data-field="ros_rank" data-where="team=I%20know%20puck">—</span> of 8; <span id="t2p" data-source="team_strength" data-field="points_for" data-where="team=I%20know%20puck">—</span> points scored so far</div></div>
+        <div class="tile"><div class="k">Best free agent (by value)</div>
+          <div class="v" id="t3v" data-source="projections" data-field="player">—</div>
+          <div class="s"><span id="t3p" data-source="projections" data-field="pos">—</span>, <span id="t3t" data-source="projections" data-field="nhl_team">—</span> ·
+            <span id="t3x" data-source="projections" data-field="ros_fp">—</span> pts rest of season · <span id="t3g" data-source="projections" data-field="proj_fp_pg">—</span> pts/game</div></div>
+        <div class="tile"><div class="k">Model accuracy, held-out 2025-26</div>
+          <div class="v" id="t4v" data-source="accuracy" data-field="r2" data-where="season=2025-26&amp;method=Model%20(history%20%2B%20this%20season)">—</div>
+          <div class="s">share of the spread in rest-of-season points per game the model explains (R²); this season's pace alone: <span id="t4c" data-source="accuracy" data-field="r2" data-where="season=2025-26&amp;method=This%20season's%20pace%20only">—</span></div></div>
+      </div>
+    </div>
+    <div class="fo-home-grid">
+      <div class="card" id="hk-home-upg">
+        <div class="fo-card-head"><h2>Lineup upgrades</h2><a class="fo-more" data-go="team">My team →</a></div>
+        <ul class="fo-list"></ul>
+      </div>
+      <div class="card" id="hk-home-fa">
+        <div class="fo-card-head"><h2>Best free agents</h2><a class="fo-more" data-go="waivers">Waiver wire →</a></div>
+        <ul class="fo-list"></ul>
+      </div>
+      <div class="card" id="hk-home-fits">
+        <div class="fo-card-head"><h2>Trade fits</h2><a class="fo-more" data-go="trade">Trade analyzer →</a></div>
+        <ul class="fo-list"></ul>
+      </div>
+      <div class="card" id="hk-home-inj">
+        <div class="fo-card-head"><h2>Injury watch · your roster</h2><a class="fo-more" data-go="team">My team →</a></div>
+        <ul class="fo-list"></ul>
+      </div>
+    </div>
+  </section>
 
   <section id="team" class="stack">
+    <div class="fo-hello"><h1>My team</h1><p class="fo-sub">This week and the rest of the season for any Boat Crew 2 roster, and the best free-agent upgrades.</p></div>
     <div class="card">
       <div class="chips"><label class="k" for="team-sel">Team</label><select id="team-sel" aria-label="Team to show"></select></div>
       <h2 id="team-h">I know puck: this week and rest of season</h2>
       <p class="note" id="team-need"></p>
-      <p class="note">Sorted by projected points for the rest of this week. Range is the 10th–90th percentile. Counted = the points that should land in your daily lineup, from simulating every remaining day (C×2, LW×2, RW×2, D×4, G×2, best players with a game start). Start % = share of his games he'd be in the lineup.</p>
+      <details class="hk-how"><summary>What the columns mean</summary><p class="note">Sorted by projected points for the rest of this week. Wk low / Wk high are the 10th–90th percentile range for this week. Counted = the points that should land in your daily lineup, from simulating every remaining day (C×2, LW×2, RW×2, D×4, G×2, best players with a game start). Start % = share of his games he'd be in the lineup.</p></details>
       <div class="tw"><table id="tbl-team" data-source="projections" data-row-key="nhl_id"></table></div>
     </div>
     <div class="card">
@@ -119,6 +299,7 @@
   </section>
 
   <section id="waivers" class="stack" hidden>
+    <div class="fo-hello"><h1>Waiver wire</h1><p class="fo-sub">The best players on no Boat Crew 2 team, by value.</p></div>
     <div class="card">
       <h2>Free agents</h2>
       <p class="note">Players on no team in Boat Crew 2, by value. Injured players carry an assumed absence (see How accurate).</p>
@@ -128,9 +309,10 @@
   </section>
 
   <section id="rankings" class="stack" hidden>
+    <div class="fo-hello"><h1>Rankings</h1><p class="fo-sub">Every NHL player, ranked by rest-of-season value.</p></div>
     <div class="card">
       <h2>Rest-of-season rankings</h2>
-      <p class="note">Every NHL player, ranked by value. <b>Value</b> (0–100, best player = 100) is the points a player should add over the best free agents at his position for the rest of the season, averaged over his range of outcomes. It's built for trades, so injuries only count lightly: regulars are assumed to play 95% of games, and past or current injury absences count just 25% against that. <b>If healthy</b> ignores injuries completely, so you can make the injury call yourself. Team totals, weekly points and lineup simulations still count injuries in full. <b>Market</b> is how the league likely sees him: his points per game this season blended with last season's (this season counts more as games pile up), ranked against everyone, and given the value of the player we rank at that same spot, so both scores share one 0–100 scale. <b>Market read</b>: Undervalued when our projection beats the market's level for him by 0.75+ point per game (buy low), Overvalued when it trails by 0.75+ (sell high), "No read yet" under 5 games. Pick a position to rank within it (anyone Yahoo lists there counts). Shading: <span class="swatch mine"></span>your players, <span class="swatch fa"></span>free agents (on no team, also tagged <span class="fab">FA</span>; pick "Free agents only" to see just them).</p>
+      <details class="hk-how"><summary>How to read this</summary><p class="note">Every NHL player, ranked by value. <b>Value</b> (0–100, best player = 100) is the points a player should add over the best free agents at his position for the rest of the season, averaged over his range of outcomes. It's built for trades, so injuries only count lightly: regulars are assumed to play 95% of games, and past or current injury absences count just 25% against that. <b>If healthy</b> ignores injuries completely, so you can make the injury call yourself. Team totals, weekly points and lineup simulations still count injuries in full. <b>Market</b> is how the league likely sees him: his points per game this season blended with last season's (this season counts more as games pile up), ranked against everyone, and given the value of the player we rank at that same spot, so both scores share one 0–100 scale. <b>Market read</b>: Undervalued when our projection beats the market's level for him by 0.75+ point per game (buy low), Overvalued when it trails by 0.75+ (sell high), "No read yet" under 5 games. Pick a position to rank within it (anyone Yahoo lists there counts). Shading: <span class="swatch mine"></span>your players, <span class="swatch fa"></span>free agents (on no team, also tagged <span class="fab">FA</span>; pick "Free agents only" to see just them).</p></details>
       <div class="chips" id="chips-l"></div>
       <div class="chips" id="chips-r"><input id="q" type="search" placeholder="Search players or teams" aria-label="Search"></div>
       <div class="tw"><table id="tbl-rank" data-source="projections" data-row-key="nhl_id"></table></div>
@@ -138,9 +320,10 @@
   </section>
 
   <section id="trade" class="stack" hidden>
+    <div class="fo-hello"><h1>Trades</h1><p class="fo-sub">Pick both sides of a trade; the verdicts weigh value, timing and your simulated daily lineups.</p></div>
     <div class="card">
       <h2>Trade analyzer</h2>
-      <p class="note">Pick your team and who you're trading with (or All other teams to browse every roster), then tick the players each side sends. Rosters are sorted by value; Market read flags players the league likely rates higher (Overvalued: sell high) or lower (Undervalued: buy low) than our projection, judging by this season's and last season's scoring. The verdicts weigh the trade on value, on timing, and on your simulated daily lineups.</p>
+      <details class="hk-how"><summary>How to read this</summary><p class="note">Pick your team and who you're trading with (or All other teams to browse every roster), then tick the players each side sends. Rosters are sorted by value; Market read flags players the league likely rates higher (Overvalued: sell high) or lower (Undervalued: buy low) than our projection, judging by this season's and last season's scoring. The verdicts weigh the trade on value, on timing, and on your simulated daily lineups.</p></details>
       <div class="grid">
         <div>
           <div class="chips"><label class="k" for="tr-a">Team</label><select id="tr-a" class="tr-sel" aria-label="First team"></select></div>
@@ -159,7 +342,7 @@
       <div class="tile"><div class="k" id="tr-vv-k">Value verdict</div><div class="v" id="tr-vv">—</div><div class="s" id="tr-vv-s">—</div></div>
       <div class="tile"><div class="k">Market read</div><div class="v" id="tr-read">—</div><div class="s" id="tr-read-s">—</div></div>
       <div class="tile"><div class="k">Lineup verdict</div><div class="v" id="tr-verdict">—</div><div class="s" id="tr-why">—</div></div>
-      <div class="tile"><div class="k" id="tr-a-k">Lineup points, rest of season</div><div class="v" id="tr-a">—</div><div class="s" id="tr-a-s">—</div></div>
+      <div class="tile"><div class="k" id="tr-a-k">Lineup points, rest of season</div><div class="v" id="tr-a-v">—</div><div class="s" id="tr-a-s">—</div></div>
       <div class="tile" id="tr-b-t"><div class="k" id="tr-b-k">Lineup points, rest of season</div><div class="v" id="tr-b-v">—</div><div class="s" id="tr-b-s">—</div></div>
       <div class="tile"><div class="k" id="tr-w-k">Lineup points, rest of this week</div><div class="v" id="tr-week">—</div><div class="s" id="tr-week-s">—</div></div>
       <div class="tile"><div class="k" id="tr-val-k">Value</div><div class="v" id="tr-val">—</div><div class="s" id="tr-val-s">—</div></div>
@@ -174,6 +357,7 @@
   </section>
 
   <section id="league" class="stack" hidden>
+    <div class="fo-hello"><h1>League</h1><p class="fo-sub">Team strength, where each team is weak, trade fits and the standings.</p></div>
     <div class="card">
       <h2>Team strength, rest of season</h2>
       <p class="note">Projected points each team's daily lineups should score from today to the end of the regular season, simulating every day: the best players with a game fill C×2, LW×2, RW×2, D×4, G×2. "If all played" adds up every rostered player's points; the gap is points stuck on the bench on crowded days.</p>
@@ -197,6 +381,7 @@
   </section>
 
   <section id="accuracy" class="stack" hidden>
+    <div class="fo-hello"><h1>Accuracy</h1><p class="fo-sub">How the projections did on past seasons, and how they work.</p></div>
     <div class="card">
       <h2>Rest-of-season accuracy, tested on past seasons</h2>
       <p class="note">Each season was projected about 2½ weeks in (the same point as now) using only data available then, and compared with what players actually scored per game the rest of the way. 2025-26 was never used to tune the model.</p>
@@ -237,7 +422,7 @@ const ME = 'I know puck';
 const N = (v) => (v === '' || v == null ? NaN : +v);
 const f1 = d3.format('.1f'), f0 = d3.format(',.0f'), f2 = d3.format('.2f'), fs = d3.format('+.1f');
 const fmt = (v, f) => (Number.isFinite(v) ? f(v) : '—');
-window.NH = { tab: 'team', pos: 'All', q: '' };
+window.NH = { tab: 'home', pos: 'All', q: '' };
 
 const rowsOf = (id) => { const s = dash.data(id); return s.status === 'ok' ? s.data : null; };
 
@@ -311,20 +496,23 @@ dash.calc('trade_fits', {
 const COLS = {
   team: [
     ['player', 'Player', 'l'], ['pos', 'Pos', 'l'], ['nhl_team', 'Team', 'l hide-n'], ['games_week', 'Games left this wk'], ['week_fp', 'This wk'],
-    ['week_low', 'Low', 'hide-n'], ['week_high', 'High', 'hide-n'], ['proj_fp_pg', 'Proj / game'], ['season_fp_pg', 'Season / game', 'hide-n'],
-    ['games_left', 'Games left', 'hide-n'], ['ros_fp', 'Rest of season'], ['counted_fp', 'Counted', 'hide-n'], ['start_share', 'Start %', 'hide-n'], ['value', 'Value'], ['value_label', 'Market read', 'l'], ['rank', 'Rank', 'hide-n']],
+    ['proj_fp_pg', 'Proj / game'], ['ros_fp', 'Rest of season'], ['value', 'Value'], ['value_label', 'Market read', 'l'],
+    ['week_low', 'Wk low', 'hide-n'], ['week_high', 'Wk high', 'hide-n'], ['season_fp_pg', 'Season / game', 'hide-n'],
+    ['games_left', 'Games left', 'hide-n'], ['counted_fp', 'Counted', 'hide-n'], ['start_share', 'Start %', 'hide-n'], ['rank', 'Rank', 'hide-n']],
   fa: [
-    ['player', 'Player', 'l'], ['pos', 'Pos', 'l'], ['nhl_team', 'Team', 'l hide-n'], ['gp', 'GP', 'hide-n'], ['season_fp_pg', 'Season / game'],
-    ['proj_fp_pg', 'Proj / game'], ['games_week', 'Games left this wk', 'hide-n'], ['week_fp', 'This wk'], ['next_week_fp', 'Next wk', 'hide-n'],
-    ['ros_fp', 'Rest of season'], ['value', 'Value'], ['value_label', 'Market read', 'l'], ['rank', 'Rank', 'hide-n']],
+    ['player', 'Player', 'l'], ['pos', 'Pos', 'l'], ['nhl_team', 'Team', 'l hide-n'], ['value', 'Value'], ['value_label', 'Market read', 'l'],
+    ['proj_fp_pg', 'Proj / game'], ['ros_fp', 'Rest of season'], ['week_fp', 'This wk'], ['games_week', 'Games left this wk', 'hide-n'], ['next_week_fp', 'Next wk', 'hide-n'],
+    ['season_fp_pg', 'Season / game'], ['gp', 'GP', 'hide-n'], ['rank', 'Rank', 'hide-n']],
   rank: [
     ['rank', 'Rank'], ['player', 'Player', 'l'], ['pos', 'Pos', 'l'], ['nhl_team', 'Team', 'l hide-n'], ['fantasy_team', 'Fantasy team', 'l hide-n'],
-    ['proj_fp_pg', 'Proj / game'], ['g_pg', 'G / gm', 'hide-n'], ['a_pg', 'A / gm', 'hide-n'], ['ppp_pg', 'PPP / gm', 'hide-n'], ['sog_pg', 'SOG / gm', 'hide-n'],
-    ['blk_pg', 'BLK / gm', 'hide-n'], ['games_left', 'Games left'], ['ros_fp', 'Rest of season'], ['ros_low', 'Low', 'hide-n'], ['ros_high', 'High', 'hide-n'], ['value', 'Value'], ['value_healthy', 'If healthy', 'hide-n'], ['market_value', 'Market', 'hide-n'], ['value_label', 'Market read', 'l']],
+    ['value', 'Value'], ['value_label', 'Market read', 'l'], ['proj_fp_pg', 'Proj / game'], ['ros_fp', 'Rest of season'], ['games_left', 'Games left'],
+    ['value_healthy', 'If healthy', 'hide-n'], ['market_value', 'Market', 'hide-n'], ['ros_low', 'Low', 'hide-n'], ['ros_high', 'High', 'hide-n'],
+    ['g_pg', 'G / gm', 'hide-n'], ['a_pg', 'A / gm', 'hide-n'], ['ppp_pg', 'PPP / gm', 'hide-n'], ['sog_pg', 'SOG / gm', 'hide-n'], ['blk_pg', 'BLK / gm', 'hide-n']],
 };
 const FMT = { games_week: f1, week_fp: f1, week_low: f1, week_high: f1, next_week_fp: f1, proj_fp_pg: f2, season_fp_pg: f2, games_left: f0,
   ros_fp: f0, value: f1, value_healthy: f1, right: d3.format('.0%'), avg_pace: f2, avg_model: f2, avg_actual: f2, players: d3.format('d'), market_value: f1, counted_fp: f0, start_share: d3.format('.0%'), all_players_ros: f0, ros_low: f0, ros_high: f0, ros_value: f0, rank: d3.format('d'), gp: d3.format('d'), g_pg: f2, a_pg: f2, ppp_pg: f2, sog_pg: f2, blk_pg: f2 };
 const sortState = {};
+const HK_POS = ['C', 'LW', 'RW', 'D', 'G'];
 
 function drawTable(id, cols, rows, key, sortKey, desc = true) {
   const t = document.getElementById(id);
@@ -346,6 +534,8 @@ function drawTable(id, cols, rows, key, sortKey, desc = true) {
   const tb = document.createElement('tbody');
   for (const r of sorted) {
     const row = document.createElement('tr'); row.dataset.key = r[key];
+    const p1 = String(r.pos || r.positions || '').split(',')[0];
+    if (HK_POS.includes(p1)) { row.dataset.pos = p1; row.style.setProperty('--hk-pc', `var(--hk-${p1})`); }
     if (id === 'tbl-rank' || id === 'tbl-get') { if (r.fantasy_team === ME) row.className = 'mine'; else if (r.fantasy_team === 'Free agent') row.className = 'fa'; }
     for (const [c, , cls] of cols) {
       const td = document.createElement('td'); td.className = (cls || '') + (c === 'player' ? ' pl' : '');
@@ -363,6 +553,9 @@ function drawTable(id, cols, rows, key, sortKey, desc = true) {
         if (r[c] === 'Undervalued') td.classList.add('pos'); else if (r[c] === 'Overvalued') td.style.color = 'var(--color-bad)'; else td.classList.add('neg');
       } else if (c === 'ros_value') {
         const v = N(r[c]); td.textContent = fmt(v, f0); td.classList.add(v > 0 ? 'pos' : 'neg');
+      } else if ((c === 'pos' || c === 'positions') && r[c]) {
+        for (const x of String(r[c]).split(',')) { const b = document.createElement('span'); b.className = 'hk-pos'; b.textContent = x;
+          if (HK_POS.includes(x)) b.style.setProperty('--hk-pc', `var(--hk-${x})`); td.append(b); }
       } else if (FMT[c]) td.textContent = fmt(N(r[c]), FMT[c]);
       else td.textContent = r[c] ?? '';
       row.appendChild(td);
@@ -522,6 +715,7 @@ function redraw() {
       P.filter((r) => posOk(r) && (!NH.lab || NH.lab === 'All' || (NH.lab === 'FA' ? r.fantasy_team === 'Free agent' : r.value_label === NH.lab)) && (!q || (r.player + ' ' + r.nhl_team + ' ' + r.fantasy_team).toLowerCase().includes(q)))
       .sort((a, b) => N(a[byPos ? pk : 'rank']) - N(b[byPos ? pk : 'rank'])).slice(0, 300), 'nhl_id', byPos ? pk : 'rank', false);
   }
+  if (NH.tab === 'home') drawHome(P, T);
   if (NH.tab === 'trade') trade(P);
   if (NH.tab === 'league' && T) {
     const tr = [...T].sort((a, b) => N(b.lineup_ros_fp) - N(a.lineup_ros_fp));
@@ -695,7 +889,7 @@ function trade(P) {
   set('tr-verdict', Math.abs(dA) <= 25 ? 'About even for ' + A : dA > 0 ? `Helps ${A}` : `Hurts ${A}`);
   set('tr-why', `${A} ${fs(dA)} lineup points over the rest of the season` + (single ? `; ${single} ${fs(dB)}` : '') +
     (single && dA > 0 && dB > 0 ? ' — both sides gain, so it could get accepted' : single && dA > 0 && dB < -25 ? ' — they lose, so expect pushback' : ''));
-  set('tr-a-k', `${A}'s lineup points, rest of season`); set('tr-a', fs(dA)); set('tr-a-s', `${f0(a0.ros)} → ${f0(a1.ros)}` + (aAfter.dropped.length ? `; drops ${aAfter.dropped.map((r) => r.player).join(', ')}` : ''));
+  set('tr-a-k', `${A}'s lineup points, rest of season`); set('tr-a-v', fs(dA)); set('tr-a-s', `${f0(a0.ros)} → ${f0(a1.ros)}` + (aAfter.dropped.length ? `; drops ${aAfter.dropped.map((r) => r.player).join(', ')}` : ''));
   document.getElementById('tr-b-t').hidden = !single;
   if (single) { set('tr-b-k', `${single}'s lineup points, rest of season`); set('tr-b-v', fs(dB)); set('tr-b-s', `${f0(b0.ros)} → ${f0(b1.ros)}` + (bAfter.dropped.length ? `; drops ${bAfter.dropped.map((r) => r.player).join(', ')}` : '')); }
   set('tr-w-k', `${A}'s lineup points, rest of this week`); set('tr-week', fs(dAw)); set('tr-week-s', `${f1(a0.week)} → ${f1(a1.week)}`);
@@ -732,6 +926,61 @@ function trade(P) {
   }
 }
 
+
+// ---------- home: at a glance ----------
+function hkList(id, items, empty) {
+  const ul = document.querySelector('#' + id + ' .fo-list');
+  const lis = items.length ? items.map((it) => {
+    const li = document.createElement('li');
+    const dot = document.createElement('span'); dot.className = 'fo-dot ' + (it.dot || '');
+    const main = document.createElement('div'); main.className = 'fo-main';
+    const b = document.createElement('b'); b.textContent = it.title; main.append(it.pre || '', b, it.post || '');
+    if (it.detail) { const d = document.createElement('span'); d.className = 'fo-detail'; d.textContent = it.detail; main.append(d); }
+    const v = document.createElement('span'); v.className = 'fo-val ' + (it.cls || ''); v.textContent = it.val || '';
+    li.append(dot, main, v); return li;
+  }) : [Object.assign(document.createElement('li'), { className: 'fo-empty', textContent: empty })];
+  ul.replaceChildren(...lis);
+}
+function drawHome(P, T) {
+  const me = T && T.find((r) => r.team === ME);
+  if (me && T) {
+    const ord = (k) => (k % 10 === 1 && k !== 11 ? k + 'st' : k % 10 === 2 && k !== 12 ? k + 'nd' : k % 10 === 3 && k !== 13 ? k + 'rd' : k + 'th');
+    const rec = document.getElementById('hk-lg-rec');
+    rec.replaceChildren(String(me.record || '—'), Object.assign(document.createElement('small'), { textContent: `${ord(+me.standing)} of ${T.length} · ${d3.format(',.1f')(N(me.points_for))} PF` }));
+    const wk = document.getElementById('hk-lg-wk');
+    const LR = rowsOf('league_ranks'), lr = LR && LR.find((r) => r.team === ME);
+    wk.replaceChildren('Projects ', Object.assign(document.createElement('b'), { textContent: ord(+me.ros_rank) }), ' of 8 the rest of the way · this week ',
+      Object.assign(document.createElement('b'), { textContent: f0(N(me.lineup_week_fp)) + ' pts' }), lr ? ` (${ord(lr.week_rank)} of 8)` : '');
+    const best = d3.max(T, (r) => N(r.lineup_ros_fp)) || 1, low = d3.min(T, (r) => N(r.lineup_ros_fp)) || 0;
+    const ol = document.getElementById('hk-stand');
+    ol.replaceChildren(...[...T].sort((a, b) => +a.standing - +b.standing).map((r) => {
+      const li = document.createElement('li'); if (r.team === ME) li.className = 'me';
+      li.append(Object.assign(document.createElement('span'), { textContent: r.standing }), Object.assign(document.createElement('span'), { textContent: r.team }),
+        Object.assign(document.createElement('span'), { textContent: r.record }), Object.assign(document.createElement('span'), { textContent: 'proj #' + r.ros_rank, title: 'Rest-of-season projection rank' }));
+      return li; }));
+    document.querySelector('#hk-lg-meter span').style.width = Math.round(100 * (N(me.lineup_ros_fp) - low * 0.9) / (best - low * 0.9)) + '%';
+  }
+  if (!P) return;
+  const S = rowsOf('swaps');
+  if (S) {
+    const seen = new Map();
+    for (const r of S.filter((r) => r.gain != null && r.gain > 0)) { const k = r.add + '|' + r.drop; if (seen.has(k)) seen.get(k).pos += '/' + r.pos; else seen.set(k, { ...r }); }
+    const up = [...seen.values()].sort((a, b) => b.gain - a.gain);
+    hkList('hk-home-upg', up.map((r) => ({ dot: 'ok', pre: 'Add ', title: r.add, post: ` for ${r.drop}`, detail: `${r.pos} · ${f0(r.add_value)} vs ${f0(r.drop_value)} points rest of season`, val: fs(r.gain), cls: 'good' })),
+      'No free agent outscores your weakest player at any position right now.');
+  }
+  const fa = P.filter((r) => r.fantasy_team === 'Free agent' && !['IR', 'IR-LT', 'IR-NR', 'NA'].includes(r.status)).sort((a, b) => N(b.value) - N(a.value)).slice(0, 5);
+  hkList('hk-home-fa', fa.map((r) => ({ dot: r.status ? 'warn' : 'acc', title: r.player, post: ` · ${r.positions || r.pos} ${r.nhl_team}`,
+    detail: `${f2(N(r.proj_fp_pg))} pts/game · ${f0(N(r.ros_fp))} rest of season${r.status ? ' · ' + r.status : ''}${r.value_label && r.value_label !== 'At value' && r.value_label !== 'No read yet' ? ' · ' + r.value_label : ''}`,
+    val: 'value ' + f1(N(r.value)) })), 'No healthy free agents.');
+  const TF = rowsOf('trade_fits');
+  if (TF) hkList('hk-home-fits', TF.slice(0, 4).map((r) => ({ dot: 'acc', pre: 'With ', title: r.team, detail: `You get a ${r.you_get}, you send a ${r.you_send}`, val: 'fit ' + f0(r.fit) })),
+    'No team lines up with your needs right now.');
+  const hurt = P.filter((r) => r.fantasy_team === ME && r.status).sort((a, b) => N(b.ros_fp) - N(a.ros_fp));
+  hkList('hk-home-inj', hurt.map((r) => ({ dot: ['IR', 'IR-LT', 'IR-NR', 'NA', 'O'].includes(r.status) ? 'bad' : 'warn', title: r.player, post: ` · ${r.pos} · ${r.slot === 'IR' ? 'IR slot' : r.slot === 'BN' ? 'bench' : 'in lineup'}`,
+    detail: `Yahoo: ${r.status}${r.injury ? ' · ' + r.injury : ''}`, val: f0(N(r.ros_fp)) + ' ROS' })), 'Nobody on your roster has an injury status.');
+}
+
 function show(tab) {
   NH.tab = tab;
   for (const b of document.querySelectorAll('#tabs button')) b.setAttribute('aria-selected', String(b.dataset.tab === tab));
@@ -746,7 +995,11 @@ for (const [lab, txt] of [['All', 'All players'], ['Undervalued', 'Undervalued (
 }
 dash.onData(redraw);
 const named = location.hash.slice(1);
-if (['team', 'waivers', 'rankings', 'trade', 'league', 'accuracy'].includes(named)) show(named);
+show(['home', 'team', 'waivers', 'rankings', 'trade', 'league', 'accuracy'].includes(named) ? named : 'home');
+document.addEventListener('click', (e) => { const a = e.target.closest('[data-go]'); if (!a) return; e.preventDefault(); show(a.dataset.go); window.scrollTo({ top: 0 }); });
+{ const src = document.getElementById('hub-updated'), dst = document.getElementById('fo-updated');
+  const dst2 = document.getElementById('fo-updated-2');
+  if (src && dst) { const cp = () => { dst.textContent = src.textContent; if (dst2) dst2.textContent = src.textContent; }; new MutationObserver(cp).observe(src, { childList: true, characterData: true, subtree: true }); cp(); } }
 </script>
 </div>
 </div>
