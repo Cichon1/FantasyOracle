@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T12:13:43+00:00",
+ "updated": "2026-12-01T03:03:38+00:00",
  "season": 2026,
  "projection_week": 12,
  "results_week": 12,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,ftn_charting,expected_points,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,ftn_charting,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
@@ -13,17 +13,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 0,
+   "seconds": 31,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 162,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 85,
+   "seconds": 93,
    "ok": true
   }
  ],
@@ -92,17 +92,17 @@
   ],
   "last_week": 17,
   "players": 452,
-  "out_this_week": 52,
+  "out_this_week": 53,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 372,
+  "next_game_rows": 373,
   "freshness": {
-   "checked": 398,
+   "checked": 399,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 8,
+   "manual_out_skipped": 3,
    "not_expected_next_game": [],
-   "out_last_row": 29,
+   "out_last_row": 30,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47935,
@@ -112,35 +112,35 @@
    "WR/TE": 52
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 84,
+  "seconds": 92,
   "model_cache": {
-   "hit": 9,
-   "miss": 27,
+   "hit": 27,
+   "miss": 9,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     91.5
+     85.5
     ],
     [
      "Josh Allen",
-     83.5
+     81.8
     ],
     [
      "Caleb Williams",
-     81.8
+     78.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     110.8
+     113.9
     ],
     [
      "Christian McCaffrey",
-     96.5
+     97.7
     ],
     [
      "Bijan Robinson",
@@ -150,29 +150,29 @@
    "TE": [
     [
      "George Kittle",
-     62.0
+     63.6
     ],
     [
      "Trey McBride",
-     51.7
+     52.2
     ],
     [
      "Harold Fannin Jr.",
-     51.1
+     51.6
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     101.7
+     103.7
     ],
     [
      "Ja'Marr Chase",
-     90.1
+     89.9
     ],
     [
      "Amon-Ra St. Brown",
-     86.2
+     89.0
     ]
    ]
   }
@@ -182,16 +182,16 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 220,
+  "espn_out": 140,
   "espn_unmatched": [
    "Dru Phillips (NYG)"
   ],
-  "hash": "912a58c50a70",
+  "hash": "dad0f2a7d268",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs"
   ],
-  "rows_added": 104,
+  "rows_added": 34,
   "values_updated": 1
  }
 }
