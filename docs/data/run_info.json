@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T20:51:56+00:00",
+ "updated": "2026-12-01T23:07:31+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 12,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,ftn_charting,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
@@ -13,17 +13,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 61,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 240,
+   "seconds": 199,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 72,
+   "seconds": 59,
    "ok": true
   }
  ],
@@ -68,8 +68,8 @@
    }
   },
   "inactive_rows": 0,
-  "players": 356,
-  "upcoming": 356,
+  "players": 355,
+  "upcoming": 355,
   "season_scoreboard": {
    "model": 0.4009,
    "experts": 0.4049,
@@ -91,12 +91,12 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 47,
+  "out_this_week": 48,
   "on_bye": 47,
   "this_week_source": "official",
   "next_game_rows": 47,
   "freshness": {
-   "checked": 403,
+   "checked": 402,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 10,
@@ -110,11 +110,11 @@
   "training_snapshots": 47935,
   "rounds": {
    "QB": 50,
-   "RB": 61,
-   "WR/TE": 59
+   "RB": 89,
+   "WR/TE": 62
   },
   "experts_ros_date": "2026-11-27 00:00:00",
-  "seconds": 71,
+  "seconds": 58,
   "model_cache": {
    "hit": 9,
    "miss": 18,
@@ -124,49 +124,49 @@
    "QB": [
     [
      "Joe Burrow",
-     95.4
+     96.2
     ],
     [
      "Josh Allen",
-     91.6
+     90.5
     ],
     [
      "Brock Purdy",
-     89.0
+     89.5
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     122.7
+     122.6
     ],
     [
      "Bijan Robinson",
-     102.9
+     103.2
     ],
     [
      "Christian McCaffrey",
-     96.5
+     96.2
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     63.0
+     62.8
     ],
     [
      "Trey McBride",
-     56.9
+     57.2
     ],
     [
      "Isaiah Likely",
-     56.2
+     56.9
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     112.7
+     113.1
     ],
     [
      "Ja'Marr Chase",
@@ -174,7 +174,7 @@
     ],
     [
      "Amon-Ra St. Brown",
-     86.1
+     92.1
     ]
    ]
   }
@@ -182,9 +182,9 @@
  "injuries_live": {
   "nfl_week": 12,
   "nfl_rows": 353,
-  "espn_out": 20,
+  "espn_out": 24,
   "espn_unmatched": [],
-  "hash": "e1eb9a5b72a1",
+  "hash": "d8067d6b3534",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -197,9 +197,10 @@
    "Malik Washington",
    "A.J. Brown",
    "Tyler Shough",
+   "Drew Lock",
    "George Holani"
   ],
-  "rows_added": 29,
+  "rows_added": 31,
   "values_updated": 0
  }
 }
