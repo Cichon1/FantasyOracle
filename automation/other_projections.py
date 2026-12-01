@@ -42,7 +42,10 @@ def fetch(url, headers=None, tries=3):
 
 
 # ---------------------------------------------------------------------------------------------------- Sleeper
-def sleeper(season, weeks, positions=POS):
+IDP_POS = ["DL", "LB", "DB", "DE", "DT", "CB", "S"]
+
+
+def sleeper(season, weeks, positions=POS, idp=False):
     rows = []
     for w in weeks:
         url = (f"https://api.sleeper.app/projections/nfl/{season}/{w}?season_type=regular"
@@ -54,6 +57,16 @@ def sleeper(season, weeks, positions=POS):
             continue
         for d in data or []:
             st, pl = d.get("stats") or {}, d.get("player") or {}
+            if idp:   # Dec 1, 2026: IDP stat lines (every idp_* stat Sleeper projects), scored later per league
+                ist = {k: v for k, v in st.items() if k.startswith("idp_") and v is not None}
+                if not ist:
+                    continue
+                rows.append({"season": season, "week": w, "source_id": str(d.get("player_id")),
+                             "player": f"{pl.get('first_name', '')} {pl.get('last_name', '')}".strip(),
+                             "pos": pl.get("position"), "fpos": ",".join(pl.get("fantasy_positions") or []),
+                             "team": d.get("team") or pl.get("team"),
+                             "proj_ppr": float(st.get("pts_idp", 0) or 0) or 0.01, "stats": json.dumps(ist)})
+                continue
             pts = st.get("pts_ppr")
             if pts is None:
                 continue
@@ -67,7 +80,7 @@ def sleeper(season, weeks, positions=POS):
 
 # ------------------------------------------------------------------------------------------------------- ESPN
 ESPN_POS = {1: "QB", 2: "RB", 3: "WR", 4: "TE", 5: "K", 16: "DEF"}
-ESPN_SLOTS = {"skill": [0, 2, 4, 6], "kdef": [17, 16]}
+ESPN_SLOTS = {"skill": [0, 2, 4, 6], "kdef": [17, 16], "idp": [11, 10, 14, 15, 8, 9, 12, 13]}
 
 
 def espn_points(s):
@@ -86,6 +99,8 @@ def espn(season, weeks, group="skill"):
         {"players": {"filterSlotIds": {"value": ESPN_SLOTS[group]}, "limit": 1000,
                      "sortPercOwned": {"sortAsc": False, "sortPriority": 1}}},
     ]
+    if group == "idp":   # IDP players are rarely owned, so filter to the IDP slots first
+        filters = filters[::-1]
     for w in weeks:
         data, err = None, None
         for flt in filters:
@@ -102,7 +117,11 @@ def espn(season, weeks, group="skill"):
         for p in data.get("players", []):
             pl = p.get("player") or {}
             pos = ESPN_POS.get(pl.get("defaultPositionId"))
-            if not pos or (group == "kdef") != (pos in ("K", "DEF")):
+            if group == "idp":
+                if pos:   # offense / K / DEF
+                    continue
+                pos = f"espn{pl.get('defaultPositionId')}"
+            elif not pos or (group == "kdef") != (pos in ("K", "DEF")):
                 continue
             for st in pl.get("stats") or []:
                 # statSourceId 1 = projection, statSplitTypeId 1 = single scoring period
@@ -111,8 +130,9 @@ def espn(season, weeks, group="skill"):
                     rows.append({"season": season, "week": w, "source_id": str(pl.get("id")),
                                  "player": pl.get("fullName"), "pos": pos, "team": pl.get("proTeamId"),
                                  "proj_ppr": round(espn_points(st.get("stats") or {}), 2) if group == "skill"
-                                 else st.get("appliedTotal"),
-                                 "espn_applied": st.get("appliedTotal")})
+                                 else (st.get("appliedTotal") or 0.01) if group == "idp" else st.get("appliedTotal"),
+                                 "espn_applied": st.get("appliedTotal"),
+                                 **({"stats": json.dumps(st.get("stats") or {})} if group == "idp" else {})})
                     break
         time.sleep(0.5)
     return rows
@@ -128,8 +148,11 @@ def main():
         weeks = list(range(1, 18 if S < 2026 else 19))
         for name, fn in [("sleeper", sleeper), ("espn", espn),
                          ("sleeper_kdef", lambda S_, w_: sleeper(S_, w_, ["K", "DEF"])),
-                         ("espn_kdef", lambda S_, w_: espn(S_, w_, "kdef"))]:
-            if only and name not in only and not (name.endswith("_kdef") and "kdef" in only):
+                         ("espn_kdef", lambda S_, w_: espn(S_, w_, "kdef")),
+                         ("sleeper_idp", lambda S_, w_: sleeper(S_, w_, IDP_POS, idp=True)),
+                         ("espn_idp", lambda S_, w_: espn(S_, w_, "idp"))]:
+            if only and name not in only and not (name.endswith("_kdef") and "kdef" in only) \
+                    and not (name.endswith("_idp") and "idp" in only):
                 continue
             try:
                 rows = fn(S, weeks)
