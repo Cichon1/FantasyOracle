@@ -2955,9 +2955,10 @@ window.taDraft = (() => {
       const game = (i, j, w) => (g(i, w) >= g(j, w) ? [i, j] : [j, i]);
       let champ = -1;
       if (PO === 6) {
-        // week 15: 3 v 6, 4 v 5 (1 and 2 have byes); week 16: 1 v lowest seed left, 2 v the other; week 17: final, 3rd place
+        // week 15: 3 v 6, 4 v 5 (1 and 2 have byes); week 16 (Yahoo setting "Playoff Reseeding: No", checked Dec 1, 2026):
+        // 1 v the 4/5 winner, 2 v the 3/6 winner; week 17: final, 3rd place
         const [w36, l36] = game(seed[2], seed[5], poW[0]), [w45, l45] = game(seed[3], seed[4], poW[0]);
-        const lo = seed.indexOf(w36) > seed.indexOf(w45) ? w36 : w45, hi = lo === w36 ? w45 : w36;
+        const lo = w45, hi = w36;
         const [f1, s1] = game(seed[0], lo, poW[1]), [f2, s2] = game(seed[1], hi, poW[1]);
         const fin = game(f1, f2, poW[2]), [third, fourth] = game(s1, s2, poW[2]), [fifth, sixth] = game(l36, l45, poW[2]);
         champ = fin[0]; const runner = fin[1];
