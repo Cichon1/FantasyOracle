@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T16:46:56+00:00",
+ "updated": "2026-12-03T18:49:47+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 12,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,ftn_charting,expected_points,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,fp_rankings,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 39,
+   "seconds": 38,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 235,
+   "seconds": 345,
    "ok": true
   },
   {
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.964,
+    "sleeper": 0.959,
     "espn": 0.995
    },
    "availability": {
     "designated": 0,
-    "news_unlikely": 1,
+    "news_unlikely": 2,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 353,
-  "upcoming": 353,
+  "players": 349,
+  "upcoming": 349,
   "season_scoreboard": {
    "model": 0.4009,
    "experts": 0.4049,
@@ -91,28 +91,28 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 49,
+  "out_this_week": 53,
   "on_bye": 47,
   "this_week_source": "official",
   "next_game_rows": 48,
   "freshness": {
-   "checked": 401,
+   "checked": 397,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 10,
+   "manual_out_skipped": 14,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
-   "out_last_row": 27,
+   "out_last_row": 32,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47944,
   "rounds": {
    "QB": 50,
-   "RB": 100,
-   "WR/TE": 56
+   "RB": 84,
+   "WR/TE": 59
   },
-  "experts_ros_date": "2026-11-27 00:00:00",
+  "experts_ros_date": "2026-12-03 00:00:00",
   "seconds": 71,
   "model_cache": {
    "hit": 9,
@@ -122,68 +122,68 @@
   "top": {
    "QB": [
     [
-     "Joe Burrow",
-     95.1
-    ],
-    [
      "Josh Allen",
-     90.6
+     94.7
     ],
     [
-     "Brock Purdy",
-     89.6
+     "Joe Burrow",
+     87.8
+    ],
+    [
+     "Jared Goff",
+     86.4
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     122.6
+     123.3
     ],
     [
      "Bijan Robinson",
-     103.0
+     93.5
     ],
     [
      "Christian McCaffrey",
-     96.6
+     93.2
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     63.1
+     62.8
     ],
     [
      "Trey McBride",
-     57.1
+     57.6
     ],
     [
      "Brock Bowers",
-     56.3
+     56.2
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     113.5
+     112.1
     ],
     [
      "Ja'Marr Chase",
-     96.1
+     97.4
     ],
     [
      "Amon-Ra St. Brown",
-     87.2
+     85.5
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 13,
-  "nfl_rows": 23,
-  "nfl_matched": 23,
+  "nfl_rows": 284,
+  "nfl_matched": 284,
   "nfl_unmatched": [],
-  "espn_out": 11,
+  "espn_out": 37,
   "espn_unmatched": [
    "Nnamdi Madubuike (BAL)",
    "Olaivavega Ioane (BAL)",
@@ -200,22 +200,27 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "5fd0761d41a9",
+  "hash": "ca4cf4bad082",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
    "Colston Loveland",
-   "Jonathon Brooks",
-   "Hayden Large",
+   "Xavier Legette",
    "Deshaun Watson",
+   "Jalen Royals",
    "Kimani Vidal",
    "Davis Allen",
+   "Jared Wayne",
    "Malik Washington",
    "A.J. Brown",
+   "TreVeyon Henderson",
    "Tyler Shough",
-   "Drew Lock"
+   "De'Zhaun Stribling",
+   "Drew Lock",
+   "Kenny Gainwell",
+   "Antonio Williams"
   ],
-  "rows_added": 17,
-  "values_updated": 0
+  "rows_added": 22,
+  "values_updated": 7
  }
 }
