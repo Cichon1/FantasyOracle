@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:10:02+00:00",
+ "updated": "2026-12-04T09:56:01+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
@@ -13,7 +13,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 30,
+   "seconds": 41,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 36,
+   "seconds": 49,
    "ok": true
   }
  ],
@@ -113,7 +113,7 @@
    "WR/TE": 51
   },
   "experts_ros_date": "2026-12-03 00:00:00",
-  "seconds": 35,
+  "seconds": 48,
   "model_cache": {
    "hit": 27,
    "miss": 0,
@@ -131,7 +131,7 @@
     ],
     [
      "Brock Purdy",
-     87.7
+     86.9
     ]
    ],
    "RB": [
@@ -151,7 +151,7 @@
    "TE": [
     [
      "George Kittle",
-     62.9
+     63.3
     ],
     [
      "Trey McBride",
