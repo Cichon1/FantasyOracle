@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-04T07:55:06+00:00",
+ "updated": "2026-12-04T08:10:02+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "schedule_and_lines",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 39,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 149,
+   "seconds": 30,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 59,
+   "seconds": 36,
    "ok": true
   }
  ],
@@ -113,10 +113,10 @@
    "WR/TE": 51
   },
   "experts_ros_date": "2026-12-03 00:00:00",
-  "seconds": 58,
+  "seconds": 35,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
