@@ -87,14 +87,26 @@ def main(out):
         N.append(f"{r['playerId']},{q(r['skaterFullName'])}"); BD.append(f"{r['playerId']},{r['birthDate']}")
     for r in report("goalie/bios", CUR, False, "playerId"):
         N.append(f"{r['playerId']},{q(r['goalieFullName'])}"); BD.append(f"{r['playerId']},{r['birthDate']}")
-    teams = {t["id"]: t["triCode"] for t in get(B + "team")["data"]}
-    gm = get(B + "game?cayenneExp=" + urllib.parse.quote(f"season={CUR}"))
-    if len(gm["data"]) != gm["total"]:
-        raise RuntimeError(f"game list incomplete {len(gm['data'])}/{gm['total']}")
-    SC = ["id,date,home,away,state"]
-    for r in sorted(gm["data"], key=lambda r: r["id"]):
-        SC.append(f"{r['id']},{r['gameDate']},{teams.get(r['homeTeamId'], '')},{teams.get(r['visitingTeamId'], '')},{r['gameStateId']}")
-    print("games:", len(gm["data"]), flush=True)
+    # Schedule. NHL.com's stats game list (stats/rest/en/game) began answering every request with 400 "Invalid filter"
+    # on Dec 2, 2026, so the schedule comes from api-web.nhle.com: each club's season schedule, merged by game id.
+    # Same rows as before (checked game by game against the last good bundle); its game states map onto the old ids
+    # (FUT 1, PRE 2, LIVE 3, CRIT 4, FINAL 6, OFF 7), so "played" is still state 6 or 7.
+    W = "https://api-web.nhle.com/v1/"
+    ST = {"FUT": 1, "PRE": 2, "LIVE": 3, "CRIT": 4, "FINAL": 6, "OFF": 7}
+    clubs = sorted({s["teamAbbrev"]["default"] for s in get(W + "standings/now")["standings"]})
+    if len(clubs) != 32:
+        raise RuntimeError(f"expected 32 NHL teams from standings, got {len(clubs)}")
+    games = {}
+    for c in clubs:
+        for r in get(f"{W}club-schedule-season/{c}/{CUR}")["games"]:
+            if r["gameType"] not in (1, 2):
+                continue
+            st = r["gameState"]
+            if st not in ST:
+                raise RuntimeError(f"unknown game state {st!r} for game {r['id']}")
+            games[r["id"]] = f"{r['id']},{r['gameDate']},{r['homeTeam']['abbrev']},{r['awayTeam']['abbrev']},{ST[st]}"
+    SC = ["id,date,home,away,state"] + [games[k] for k in sorted(games)]
+    print("games:", len(games), flush=True)
     GL = ["gameId,date,tm,id,gs"]
     for season in (LAST, CUR):
         for r in report("goalie/summary", season, True, "gameId"):
