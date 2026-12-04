@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T18:51:31+00:00",
+ "at": "2026-12-04T18:59:43+00:00",
  "week": 13,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
@@ -21,7 +21,7 @@
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
    "players": 25,
-   "nonzero": 0,
+   "nonzero": 3,
    "coverage": [
     "week"
    ],
@@ -45,7 +45,7 @@
     ],
     [
      "Rashee Rice",
-     0.0
+     7.2
     ]
    ]
   }
