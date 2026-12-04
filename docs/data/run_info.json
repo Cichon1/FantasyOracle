@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-03T18:49:47+00:00",
+ "updated": "2026-12-04T07:55:06+00:00",
  "season": 2026,
  "projection_week": 13,
- "results_week": 12,
- "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,fp_rankings,injury_news",
+ "results_week": 13,
+ "games_started": true,
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 345,
+   "seconds": 149,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 72,
+   "seconds": 59,
    "ok": true
   }
  ],
@@ -52,13 +52,13 @@
   "season": 2026,
   "week": 13,
   "inactives": {
-   "nflverse_roster": 0,
-   "total": 0
+   "nflverse_roster": 2,
+   "total": 2
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.959,
+    "sleeper": 0.952,
     "espn": 0.995
    },
    "availability": {
@@ -69,7 +69,7 @@
   },
   "inactive_rows": 0,
   "players": 349,
-  "upcoming": 349,
+  "upcoming": 324,
   "season_scoreboard": {
    "model": 0.4009,
    "experts": 0.4049,
@@ -91,71 +91,71 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 53,
+  "out_this_week": 54,
   "on_bye": 47,
   "this_week_source": "official",
-  "next_game_rows": 48,
+  "next_game_rows": 72,
   "freshness": {
-   "checked": 397,
+   "checked": 396,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 14,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
-   "out_last_row": 32,
+   "out_last_row": 31,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47944,
+  "training_snapshots": 47936,
   "rounds": {
    "QB": 50,
-   "RB": 84,
-   "WR/TE": 59
+   "RB": 97,
+   "WR/TE": 51
   },
   "experts_ros_date": "2026-12-03 00:00:00",
-  "seconds": 71,
+  "seconds": 58,
   "model_cache": {
-   "hit": 9,
-   "miss": 18,
+   "hit": 0,
+   "miss": 27,
    "on": true
   },
   "top": {
    "QB": [
     [
-     "Josh Allen",
-     94.7
-    ],
-    [
      "Joe Burrow",
-     87.8
+     94.9
     ],
     [
-     "Jared Goff",
-     86.4
+     "Josh Allen",
+     90.7
+    ],
+    [
+     "Brock Purdy",
+     87.7
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     123.3
+     123.0
     ],
     [
      "Bijan Robinson",
-     93.5
+     100.9
     ],
     [
      "Christian McCaffrey",
-     93.2
+     92.1
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     62.8
+     62.9
     ],
     [
      "Trey McBride",
-     57.6
+     56.8
     ],
     [
      "Brock Bowers",
@@ -165,25 +165,25 @@
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     112.1
+     110.6
     ],
     [
      "Ja'Marr Chase",
-     97.4
+     97.8
     ],
     [
      "Amon-Ra St. Brown",
-     85.5
+     85.4
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 13,
-  "nfl_rows": 284,
-  "nfl_matched": 284,
+  "nfl_rows": 319,
+  "nfl_matched": 319,
   "nfl_unmatched": [],
-  "espn_out": 37,
+  "espn_out": 47,
   "espn_unmatched": [
    "Nnamdi Madubuike (BAL)",
    "Olaivavega Ioane (BAL)",
@@ -200,16 +200,13 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "ca4cf4bad082",
+  "hash": "6e0b2cf2bd04",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
    "Colston Loveland",
    "Xavier Legette",
    "Deshaun Watson",
-   "Jalen Royals",
-   "Kimani Vidal",
-   "Davis Allen",
    "Jared Wayne",
    "Malik Washington",
    "A.J. Brown",
@@ -220,7 +217,7 @@
    "Kenny Gainwell",
    "Antonio Williams"
   ],
-  "rows_added": 22,
-  "values_updated": 7
+  "rows_added": 21,
+  "values_updated": 6
  }
 }
