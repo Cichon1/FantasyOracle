@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T01:41:49+00:00",
+ "updated": "2026-12-05T10:29:32+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
  "games_started": true,
- "reason": "schedule_and_lines,ftn_charting,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 37,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -99,7 +99,7 @@
    "checked": 379,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 16,
+   "manual_out_skipped": 14,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
@@ -130,8 +130,8 @@
      88.3
     ],
     [
-     "Jared Goff",
-     88.0
+     "Caleb Williams",
+     86.5
     ]
    ],
    "RB": [
@@ -141,11 +141,11 @@
     ],
     [
      "Bijan Robinson",
-     99.5
+     99.9
     ],
     [
      "Christian McCaffrey",
-     98.7
+     99.5
     ]
    ],
    "TE": [
@@ -155,17 +155,17 @@
     ],
     [
      "Trey McBride",
-     57.1
+     57.5
     ],
     [
-     "Brock Bowers",
+     "Isaiah Likely",
      56.2
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     109.4
+     109.0
     ],
     [
      "Ja'Marr Chase",
@@ -173,7 +173,7 @@
     ],
     [
      "Amon-Ra St. Brown",
-     84.9
+     89.0
     ]
    ]
   }
@@ -200,7 +200,7 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "6a020afb18ab",
+  "hash": "456d305630ef",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -213,7 +213,6 @@
    "TreVeyon Henderson",
    "Tyler Shough",
    "Jaxson Dart",
-   "LaJohntay Wester",
    "Jalen Hurts",
    "De'Zhaun Stribling",
    "Drew Lock",
@@ -222,7 +221,7 @@
    "Chimere Dike",
    "Antonio Williams"
   ],
-  "rows_added": 55,
-  "values_updated": 225
+  "rows_added": 25,
+  "values_updated": 2
  }
 }
