@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-04T18:58:19+00:00",
+ "updated": "2026-12-05T01:41:49+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,expected_points,expert_rankings,injury_news",
+ "reason": "schedule_and_lines,ftn_charting,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 42,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 166,
+   "seconds": 30,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 71,
+   "seconds": 35,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.952,
+    "sleeper": 0.98,
     "espn": 0.995
    },
    "availability": {
-    "designated": 0,
-    "news_unlikely": 2,
+    "designated": 21,
+    "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 348,
-  "upcoming": 323,
+  "players": 332,
+  "upcoming": 307,
   "season_scoreboard": {
    "model": 0.4009,
    "experts": 0.4049,
@@ -91,19 +91,19 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 55,
+  "out_this_week": 71,
   "on_bye": 47,
   "this_week_source": "official",
   "next_game_rows": 72,
   "freshness": {
-   "checked": 395,
+   "checked": 379,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 15,
+   "manual_out_skipped": 16,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
-   "out_last_row": 32,
+   "out_last_row": 47,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47936,
@@ -113,25 +113,25 @@
    "WR/TE": 51
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 70,
+  "seconds": 34,
   "model_cache": {
-   "hit": 9,
-   "miss": 18,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
-     "Joe Burrow",
-     94.9
-    ],
-    [
      "Josh Allen",
-     91.1
+     94.6
     ],
     [
      "Brock Purdy",
-     87.7
+     88.3
+    ],
+    [
+     "Jared Goff",
+     88.0
     ]
    ],
    "RB": [
@@ -141,49 +141,49 @@
     ],
     [
      "Bijan Robinson",
-     103.1
+     99.5
     ],
     [
      "Christian McCaffrey",
-     95.1
+     98.7
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     63.7
+     64.1
     ],
     [
      "Trey McBride",
-     56.8
+     57.1
     ],
     [
-     "Isaiah Likely",
-     56.7
+     "Brock Bowers",
+     56.2
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     105.0
+     109.4
     ],
     [
      "Ja'Marr Chase",
-     94.5
+     96.6
     ],
     [
      "Amon-Ra St. Brown",
-     85.8
+     84.9
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 13,
-  "nfl_rows": 335,
-  "nfl_matched": 335,
+  "nfl_rows": 348,
+  "nfl_matched": 348,
   "nfl_unmatched": [],
-  "espn_out": 63,
+  "espn_out": 98,
   "espn_unmatched": [
    "Nnamdi Madubuike (BAL)",
    "Olaivavega Ioane (BAL)",
@@ -200,24 +200,29 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "16eb34077ab6",
+  "hash": "6a020afb18ab",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
    "Colston Loveland",
    "Xavier Legette",
    "Deshaun Watson",
+   "Malik Davis",
    "Malik Washington",
    "A.J. Brown",
    "TreVeyon Henderson",
    "Tyler Shough",
+   "Jaxson Dart",
+   "LaJohntay Wester",
+   "Jalen Hurts",
    "De'Zhaun Stribling",
    "Drew Lock",
    "Kenny Gainwell",
+   "Carnell Tate",
    "Chimere Dike",
    "Antonio Williams"
   ],
-  "rows_added": 38,
-  "values_updated": 11
+  "rows_added": 55,
+  "values_updated": 225
  }
 }
