@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T18:55:47+00:00",
+ "updated": "2026-12-06T00:54:00+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,ftn_charting,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 41,
+   "seconds": 53,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 36,
+   "seconds": 37,
    "ok": true
   }
  ],
@@ -58,7 +58,7 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.975,
+    "sleeper": 0.98,
     "espn": 0.995
    },
    "availability": {
@@ -68,8 +68,8 @@
    }
   },
   "inactive_rows": 0,
-  "players": 332,
-  "upcoming": 307,
+  "players": 329,
+  "upcoming": 304,
   "season_scoreboard": {
    "model": 0.4009,
    "experts": 0.4049,
@@ -91,19 +91,19 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 71,
+  "out_this_week": 74,
   "on_bye": 47,
   "this_week_source": "official",
   "next_game_rows": 72,
   "freshness": {
-   "checked": 379,
+   "checked": 376,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 14,
+   "manual_out_skipped": 15,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
-   "out_last_row": 47,
+   "out_last_row": 50,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47936,
@@ -113,7 +113,7 @@
    "WR/TE": 51
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 35,
+  "seconds": 36,
   "model_cache": {
    "hit": 27,
    "miss": 0,
@@ -123,25 +123,25 @@
    "QB": [
     [
      "Josh Allen",
-     91.8
+     92.2
     ],
     [
      "Brock Purdy",
-     89.2
+     89.5
     ],
     [
      "Caleb Williams",
-     86.1
+     86.9
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     123.1
+     123.9
     ],
     [
      "Bijan Robinson",
-     99.9
+     100.3
     ],
     [
      "Christian McCaffrey",
@@ -151,7 +151,7 @@
    "TE": [
     [
      "George Kittle",
-     64.5
+     63.7
     ],
     [
      "Trey McBride",
@@ -159,7 +159,7 @@
     ],
     [
      "Brock Bowers",
-     56.2
+     55.9
     ]
    ],
    "WR": [
@@ -173,7 +173,7 @@
     ],
     [
      "Amon-Ra St. Brown",
-     84.9
+     85.4
     ]
    ]
   }
@@ -183,7 +183,7 @@
   "nfl_rows": 348,
   "nfl_matched": 348,
   "nfl_unmatched": [],
-  "espn_out": 98,
+  "espn_out": 103,
   "espn_unmatched": [
    "Nnamdi Madubuike (BAL)",
    "Olaivavega Ioane (BAL)",
@@ -200,7 +200,7 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "456d305630ef",
+  "hash": "1e891e709f41",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
@@ -208,6 +208,7 @@
    "Xavier Legette",
    "Deshaun Watson",
    "Malik Davis",
+   "Brenen Thompson",
    "Malik Washington",
    "A.J. Brown",
    "TreVeyon Henderson",
@@ -215,13 +216,14 @@
    "Jaxson Dart",
    "Jalen Hurts",
    "De'Zhaun Stribling",
+   "Jadarian Price",
    "Drew Lock",
    "Kenny Gainwell",
-   "Carnell Tate",
    "Chimere Dike",
+   "Carnell Tate",
    "Antonio Williams"
   ],
   "rows_added": 25,
-  "values_updated": 2
+  "values_updated": 22
  }
 }
