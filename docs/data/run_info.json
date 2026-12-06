@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06T00:54:00+00:00",
+ "updated": "2026-12-06T08:47:24+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
  "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 53,
+   "seconds": 37,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 31,
+   "seconds": 234,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 37,
+   "seconds": 89,
    "ok": true
   }
  ],
@@ -58,11 +58,11 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.98,
+    "sleeper": 0.975,
     "espn": 0.995
    },
    "availability": {
-    "designated": 21,
+    "designated": 20,
     "news_unlikely": 1,
     "unlikely_play": 0.15
    }
@@ -106,17 +106,17 @@
    "out_last_row": 50,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47936,
+  "training_snapshots": 47935,
   "rounds": {
    "QB": 50,
-   "RB": 97,
-   "WR/TE": 51
+   "RB": 72,
+   "WR/TE": 50
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 36,
+  "seconds": 88,
   "model_cache": {
-   "hit": 27,
-   "miss": 0,
+   "hit": 0,
+   "miss": 27,
    "on": true
   },
   "top": {
@@ -127,49 +127,49 @@
     ],
     [
      "Brock Purdy",
-     89.5
+     92.0
     ],
     [
      "Caleb Williams",
-     86.9
+     87.0
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     123.9
-    ],
-    [
-     "Bijan Robinson",
-     100.3
+     123.5
     ],
     [
      "Christian McCaffrey",
-     99.5
+     99.9
+    ],
+    [
+     "Bijan Robinson",
+     97.8
     ]
    ],
    "TE": [
     [
      "George Kittle",
-     63.7
+     63.8
     ],
     [
      "Trey McBride",
-     57.5
+     58.3
     ],
     [
-     "Brock Bowers",
-     55.9
+     "Isaiah Likely",
+     55.7
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     109.0
+     109.1
     ],
     [
      "Ja'Marr Chase",
-     95.4
+     94.7
     ],
     [
      "Amon-Ra St. Brown",
@@ -224,6 +224,6 @@
    "Antonio Williams"
   ],
   "rows_added": 25,
-  "values_updated": 22
+  "values_updated": 2
  }
 }
