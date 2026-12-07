@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:49:55+00:00",
+ "updated": "2026-12-07T00:07:10+00:00",
  "season": 2026,
  "projection_week": 13,
  "results_week": 13,
@@ -8,7 +8,7 @@
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 40,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 145,
+   "seconds": 165,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 69,
+   "seconds": 65,
    "ok": true
   }
  ],
@@ -54,35 +54,35 @@
   "inactives": {
    "nflverse_roster": 2,
    "file": "ref/inactives_2026_wk13.csv",
-   "matched": 26,
+   "matched": 43,
    "unmatched": [],
-   "total": 28
+   "total": 45
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.975,
-    "espn": 0.995
+    "sleeper": 0.977,
+    "espn": 0.989
    },
    "availability": {
-    "designated": 20,
+    "designated": 6,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
-  "inactive_rows": 3,
+  "inactive_rows": 0,
   "players": 330,
-  "upcoming": 302,
+  "upcoming": 137,
   "season_scoreboard": {
-   "model": 0.4009,
-   "experts": 0.4049,
-   "official": 0.4116
+   "model": 0.4163,
+   "experts": 0.4163,
+   "official": 0.4277
   },
   "latest_week_scoreboard": {
-   "week": 12,
-   "model": 0.3895,
-   "experts": 0.2928,
-   "official": 0.3865
+   "week": 13,
+   "model": 0.6015,
+   "experts": 0.5536,
+   "official": 0.621
   }
  },
  "ros_info": {
@@ -94,29 +94,29 @@
   ],
   "last_week": 17,
   "players": 450,
-  "out_this_week": 76,
+  "out_this_week": 68,
   "on_bye": 47,
   "this_week_source": "official",
-  "next_game_rows": 72,
+  "next_game_rows": 247,
   "freshness": {
-   "checked": 374,
+   "checked": 381,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 15,
+   "manual_out_skipped": 16,
    "not_expected_next_game": [
     "Cade Klubnik"
    ],
-   "out_last_row": 50,
+   "out_last_row": 41,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47935,
   "rounds": {
    "QB": 50,
-   "RB": 101,
+   "RB": 110,
    "WR/TE": 56
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 68,
+  "seconds": 64,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -126,57 +126,57 @@
    "QB": [
     [
      "Josh Allen",
-     91.5
+     90.6
     ],
     [
      "Brock Purdy",
-     90.7
+     77.2
     ],
     [
      "Jared Goff",
-     90.3
+     75.5
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     124.4
+     98.5
     ],
     [
-     "Bijan Robinson",
-     99.8
+     "James Cook",
+     85.2
     ],
     [
      "Christian McCaffrey",
-     98.6
+     76.1
     ]
    ],
    "TE": [
     [
-     "George Kittle",
-     64.1
-    ],
-    [
      "Trey McBride",
-     57.7
+     56.9
     ],
     [
-     "Isaiah Likely",
-     56.9
+     "Brock Bowers",
+     49.9
+    ],
+    [
+     "George Kittle",
+     48.7
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     109.0
+     109.4
     ],
     [
      "Ja'Marr Chase",
-     95.4
+     77.0
     ],
     [
      "Amon-Ra St. Brown",
-     90.1
+     74.6
     ]
    ]
   }
@@ -186,7 +186,7 @@
   "nfl_rows": 348,
   "nfl_matched": 348,
   "nfl_unmatched": [],
-  "espn_out": 166,
+  "espn_out": 206,
   "espn_unmatched": [
    "Nnamdi Madubuike (BAL)",
    "Olaivavega Ioane (BAL)",
@@ -203,30 +203,21 @@
    "Brock Bowers (LV)",
    "Omar Cooper Jr. (NYJ)"
   ],
-  "hash": "0a7ce7c3c477",
+  "hash": "6e6f4d1adddd",
   "manual_out": [
    "Drake Maye",
    "Josh Jacobs",
    "Colston Loveland",
    "Xavier Legette",
-   "Taylen Green",
-   "Deshaun Watson",
    "Malik Davis",
-   "Brenen Thompson",
    "Malik Washington",
    "A.J. Brown",
    "TreVeyon Henderson",
-   "Tyler Shough",
-   "Jaxson Dart",
    "Jalen Hurts",
-   "De'Zhaun Stribling",
    "Jadarian Price",
-   "Drew Lock",
-   "Kenny Gainwell",
-   "Chimere Dike",
-   "Antonio Williams"
+   "Drew Lock"
   ],
-  "rows_added": 70,
+  "rows_added": 99,
   "values_updated": 1
  }
 }
