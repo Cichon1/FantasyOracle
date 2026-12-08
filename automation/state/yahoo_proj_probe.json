@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T07:40:24+00:00",
- "week": 13,
+ "at": "2026-12-08T19:34:22+00:00",
+ "week": 14,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
    "ok": false,
@@ -21,7 +21,7 @@
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
    "players": 25,
-   "nonzero": 20,
+   "nonzero": 0,
    "coverage": [
     "week"
    ],
@@ -29,23 +29,23 @@
    "example": [
     [
      "Baker Mayfield",
-     20.36
+     0.0
     ],
     [
      "Travis Etienne Jr.",
-     12.9
+     0.0
     ],
     [
      "Rhamondre Stevenson",
-     13.6
+     0.0
     ],
     [
      "Emeka Egbuka",
-     8.2
+     0.0
     ],
     [
      "Rashee Rice",
-     7.2
+     0.0
     ]
    ]
   }
