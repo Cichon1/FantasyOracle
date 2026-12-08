@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-07T21:05:07+00:00",
+ "updated": "2026-12-08T07:07:19+00:00",
  "season": 2026,
- "projection_week": 13,
+ "projection_week": 14,
  "results_week": 13,
- "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,ftn_charting,expected_points,injury_news",
+ "games_started": false,
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -38,143 +38,140 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 227,
+   "seconds": 191,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 117,
+   "seconds": 56,
    "ok": true
   }
  ],
  "run_info": {
   "mode": "project",
   "season": 2026,
-  "week": 13,
+  "week": 14,
   "inactives": {
-   "nflverse_roster": 50,
-   "file": "ref/inactives_2026_wk13.csv",
-   "matched": 48,
-   "unmatched": [],
-   "total": 50
+   "nflverse_roster": 0,
+   "total": 0
   },
   "weekly_blend": {
-   "blend": "model+FantasyPros",
-   "reason": "site files: Invalid value '<ArrowStringArray>\n[]\nLength: 0, dtype: str' for dtype 'float64'",
+   "blend": "model+Sleeper+ESPN",
+   "coverage": {
+    "sleeper": 0.963,
+    "espn": 0.996
+   },
    "availability": {
     "designated": 0,
-    "news_unlikely": 0,
+    "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 330,
-  "upcoming": 19,
+  "players": 392,
+  "upcoming": 392,
   "season_scoreboard": {
-   "model": 0.4069,
-   "experts": 0.4029,
-   "official": 0.4171
+   "model": 0.4025,
+   "experts": 0.3985,
+   "official": 0.4137
   },
   "latest_week_scoreboard": {
    "week": 13,
-   "model": 0.4791,
-   "experts": 0.3792,
-   "official": 0.4827
+   "model": 0.421,
+   "experts": 0.3224,
+   "official": 0.4392
   }
  },
  "ros_info": {
   "mode": "ros",
   "season": 2026,
-  "week": 13,
+  "week": 14,
   "next_frames": [
-   14,
    15
   ],
   "last_week": 17,
-  "players": 451,
-  "out_this_week": 58,
-  "on_bye": 47,
+  "players": 460,
+  "out_this_week": 46,
+  "on_bye": 20,
   "this_week_source": "official",
-  "next_game_rows": 372,
+  "next_game_rows": 22,
   "freshness": {
-   "checked": 391,
+   "checked": 414,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 17,
-   "not_expected_next_game": [
-    "Cade Klubnik"
-   ],
-   "out_last_row": 34,
+   "manual_out_skipped": 12,
+   "not_expected_next_game": [],
+   "out_last_row": 26,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47935,
+  "training_snapshots": 47944,
   "rounds": {
    "QB": 50,
-   "RB": 69,
-   "WR/TE": 68
+   "RB": 89,
+   "WR/TE": 55
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 115,
+  "seconds": 55,
   "model_cache": {
    "hit": 9,
-   "miss": 27,
+   "miss": 18,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     70.7
+     74.8
+    ],
+    [
+     "Joe Burrow",
+     73.2
     ],
     [
      "Brock Purdy",
-     70.6
-    ],
-    [
-     "Jared Goff",
-     68.8
+     72.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     95.7
+     105.6
     ],
     [
      "Christian McCaffrey",
-     76.3
+     80.9
     ],
     [
-     "Kenneth Walker III",
-     69.1
+     "Bijan Robinson",
+     77.9
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     48.9
+     60.3
     ],
     [
      "George Kittle",
-     48.2
+     50.5
     ],
     [
-     "Travis Kelce",
-     43.0
+     "Trey McBride",
+     45.3
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     94.3
+     82.4
     ],
     [
      "Ja'Marr Chase",
-     77.3
+     77.0
     ],
     [
      "Amon-Ra St. Brown",
-     76.4
+     72.9
     ]
    ]
   }
@@ -182,36 +179,31 @@
  "injuries_live": {
   "nfl_week": 13,
   "nfl_rows": 348,
-  "nfl_matched": 348,
-  "nfl_unmatched": [],
-  "espn_out": 128,
-  "espn_unmatched": [
-   "Nnamdi Madubuike (BAL)",
-   "Olaivavega Ioane (BAL)",
-   "Jaylinn Hawkins (BAL)",
-   "Alec Pierce (IND)",
-   "Jerry Tillery (IND)",
-   "Jalen Travis (IND)",
-   "Charvarius Ward (IND)",
-   "Will Mallory (IND)",
-   "Seth McGowan (IND)",
-   "Darrell Luter Jr. (LV)",
-   "JJ Pegues (LV)",
-   "Tonka Hemingway (LV)",
-   "Adam Butler (LV)",
-   "Brock Bowers (LV)",
-   "Omar Cooper Jr. (NYJ)"
-  ],
-  "hash": "50878ac9500c",
+  "espn_out": 0,
+  "espn_unmatched": [],
+  "hash": null,
   "manual_out": [
    "Drake Maye",
-   "Josh Jacobs",
    "Colston Loveland",
-   "Malik Davis",
+   "Lamar Jackson",
+   "Xavier Legette",
+   "Caleb Williams",
+   "Deshaun Watson",
+   "Alec Pierce",
+   "Tyquan Thornton",
+   "Jalen Royals",
+   "Brenen Thompson",
+   "A.J. Brown",
+   "Tyler Shough",
+   "Jaxson Dart",
+   "Jalen Hurts",
+   "De'Zhaun Stribling",
    "Jadarian Price",
-   "Drew Lock"
+   "Drew Lock",
+   "Kenny Gainwell",
+   "Chimere Dike"
   ],
-  "rows_added": 26,
-  "values_updated": 1
+  "rows_added": 19,
+  "values_updated": 0
  }
 }
