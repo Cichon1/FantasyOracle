@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#e93a2b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="theme.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="dash-shim.js"></script>
@@ -394,6 +394,7 @@ html, body { overflow-x: clip; }
   .fo-league select { max-width: 180px; }
 }
 </style>
+<link rel="stylesheet" href="unslop.css">
 
 <div class="nf-page">
   <header class="fo-bar" id="top">
@@ -432,7 +433,7 @@ html, body { overflow-x: clip; }
         <ul class="fo-list"></ul>
       </div>
       <div class="nf-card fo-glance" id="fo-home-waivers">
-        <div class="fo-card-head"><h2>Best free agents for you</h2><a class="fo-more" data-go="team">Waiver wire →</a></div>
+        <div class="fo-card-head"><h2>Best free agents</h2><a class="fo-more" data-go="team">Waiver wire →</a></div>
         <ul class="fo-list"></ul>
       </div>
       <div class="nf-card fo-glance" id="fo-home-trades">
@@ -2254,7 +2255,7 @@ window.foIdp = (() => {
   const sellFull = (on) => {
     const c = document.getElementById('team-sell-card'), b = document.getElementById('sell-full');
     c.classList.toggle('fo-full', on); document.body.classList.toggle('fo-noscroll', on);
-    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '✕ Close full screen' : '⤢ Full screen';
+    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Close full screen' : 'Full screen';
   };
   document.getElementById('sell-full').addEventListener('click', () => sellFull(!document.getElementById('team-sell-card').classList.contains('fo-full')));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.getElementById('team-sell-card').classList.contains('fo-full')) sellFull(false); });
@@ -4142,7 +4143,7 @@ dash.calc('league_players', {
     s.title = tip.join('\n');
     c.appendChild(s);
     const note = document.createElement('span'); note.className = 'nf-val-note';
-    if (p.value && p.valueT) note.textContent = p.value === p.valueT ? (main === 'At value' ? 'both agree' : '★ both agree') : 'experts: ' + p.value.toLowerCase();
+    if (p.value && p.valueT) note.textContent = p.value === p.valueT ? (main === 'At value' ? 'both agree' : 'both agree') : 'experts: ' + p.value.toLowerCase();
     else if (p.value && !p.valueT) note.textContent = 'experts only';
     if (note.textContent) { c.appendChild(document.createTextNode(' ')); c.appendChild(note); }
     return c;
@@ -4738,7 +4739,7 @@ dash.calc('league_players', {
     const tv = drawTeamValue(ctx, res, ss, name);
     if (res.active && tv) {
       const sub = document.getElementById('ta-headline-sub');
-      if (tv.holds.length) sub.textContent = '⚠ Hold check: ' + tv.holds.map((h) => h.p.name + ' is projected back by Week ' + h.back).join('; ') + ' — see Value to your team. ' + sub.textContent;
+      if (tv.holds.length) sub.textContent = 'Hold check: ' + tv.holds.map((h) => h.p.name + ' is projected back by Week ' + h.back).join('; ') + ' — see Value to your team. ' + sub.textContent;
       if (tv.nY != null) sub.textContent += ' To your team (your own weeks): ' + sg0(tv.nY) + '.';
     }
 
@@ -5032,7 +5033,7 @@ dash.calc('league_players', {
       td(tr, (r && r.status) || '', 'nf-l nf-muted');
       const mv = td(tr, '');
       if (!lock) [['▲', -1], ['▼', 1]].forEach(([t, d]) => { const b = document.createElement('button'); b.className = 'mr-mv'; b.textContent = t; b.setAttribute('aria-label', d < 0 ? 'Move up' : 'Move down'); b.addEventListener('click', () => move(k, st.order.indexOf(k) + d)); mv.appendChild(b); });
-      else mv.textContent = '🔒';
+      else { mv.textContent = 'Locked'; mv.classList.add('nf-muted'); }
       td(tr, expR.get(k) && !isNaN(num(r?.expert_rank)) ? String(expR.get(k)) : '—', 'mr-peek');
       td(tr, String(modR.get(k) || '—'), 'mr-peek');
       td(tr, suited(r) ? f1(num(r.act_ppr)) : (r && /Inactive|Did not play/.test(r.status) ? 'DNP' : '—'), suited(r) ? '' : 'nf-muted');
