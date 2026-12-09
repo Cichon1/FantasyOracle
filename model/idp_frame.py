@@ -115,7 +115,10 @@ def build(data, years=range(2012, 2027), pbp_years=None, upcoming=None, inj_over
         S, W = upcoming[0], upcoming[1]
         WS = list(W) if isinstance(W, (list, tuple, range)) else [W]
         r = ro[ro.season == S]
-        r = r[r.week == r.week.max()]
+        # each player's latest row from the last two roster weeks (Dec 9: nflverse's newest weekly roster can be
+        # missing players - e.g. Budda Baker in Week 14 - who are still on their team; a cut / release shows up as
+        # their latest row and drops them)
+        r = r[r.week >= r.week.max() - 1].sort_values("week").drop_duplicates("gsis_id", keep="last")
         r = r[r.status.isin(ROSTER_OK) & (r.position.isin(DEFPOS) | r.depth_chart_position.isin(DEFPOS))]
         up = pd.DataFrame({"player_id": r.gsis_id, "team": r.team, "ro_pos": r.position, "pos_raw": r.position,
                            "player_display_name": r.full_name, "roster_status": r.status, "yahoo_id": r.yahoo_id})

@@ -192,6 +192,38 @@ def main():
     left = LAST_WEEK - W + 1
     ros["ros_ppw"] = ros.ros_pts / left
     ros = ros.merge(po, on="player_id", how="left").merge(by.reset_index(), on="player_id", how="left")
+    # Dec 9: the same fields the site's skill-player rest-of-season rows carry, so the trade analyzer, power rankings,
+    # Rest of season and Playoffs pages treat defenders like everyone else (pts_when_playing, play_now, play_curve,
+    # bye_week, games_left, ros_low / ros_high), plus the playoff weeks' opponents and matchup ratio
+    def extra(x):
+        x = x.sort_values("week")
+        g = x[x.proj > 0]
+        pw = float((g.proj * g.p_play).sum() / g.p_play.sum()) if g.p_play.sum() > 0 else float(g.proj.mean() if len(g) else 0)
+        allw = set(range(W, LAST_WEEK + 1))
+        bye = sorted(allw - set(x.week))
+        # weekly spread from the 10th-90th range at each projection; weeks are positively correlated (role, health),
+        # so the season total spreads ~35% more than independent weeks would
+        sw = [(lambda lh: (lh[1] - lh[0]) / 2.5631)(lohi(rg, pg, v)) for pg, v in zip(g.pgroup, g.proj)]
+        sd = float(np.sqrt(np.nansum((g.p_play.values * np.array(sw)) ** 2))) * 1.35
+        d = {"pts_when_playing": pw, "games_left": len(g), "bye_week": bye[0] if bye else "",
+             "play_now": float(x.p_play.iloc[0]) if int(x.week.iloc[0]) == W else 0.0,
+             "play_curve": ";".join(f"{v:.3f}" for v in g[g.week > W].p_play),
+             "play_rate": float(g.p_play.mean()) if len(g) else 0.0,
+             "ros_low": max(0.0, x.exp.sum() - 1.2816 * sd), "ros_high": x.exp.sum() + 1.2816 * sd}
+        mean_p = float(g.proj.mean()) if len(g) else 0.0
+        for w in PLAYOFFS:
+            r = x[x.week == w]
+            if len(r):
+                d[f"opp_w{w}"] = r.opp.iloc[0]
+                d[f"home_w{w}"] = int(r.is_home.iloc[0])
+                d[f"proj_w{w}"] = float(r.proj.iloc[0])
+                d[f"exp_w{w}"] = float(r.exp.iloc[0])
+                d[f"ratio_w{w}"] = float(r.proj.iloc[0]) / mean_p if mean_p > 0 else 1.0
+            else:
+                d[f"opp_w{w}"], d[f"home_w{w}"], d[f"proj_w{w}"], d[f"exp_w{w}"], d[f"ratio_w{w}"] = "BYE", "", 0.0, 0.0, ""
+        return pd.Series(d)
+    ex = up.groupby("player_id").apply(extra, include_groups=False).reset_index()
+    ros = ros.merge(ex, on="player_id", how="left")
 
     # this week's rows (players on bye: a Bye row with zero points this week and their rest of season)
     first = up.sort_values("week").drop_duplicates("player_id")   # again: now with p_play / exp
@@ -228,7 +260,9 @@ def main():
         set(g.away_team[ko <= pd.Timestamp.now(tz="America/New_York")])
     keep_cols = ["season", "week", "player_id", "yahoo_id", "player", "pos", "pgroup", "team", "opp", "home", "injury",
                  "p_play", "proj", "exp", "low", "high", "start_pct", "tkl", "sack", "tfl", "pd", "int", "ff", "fr",
-                 "ros_pts", "ros_ppw", "ros_games", "playoff_pts", "ros_by_week"]
+                 "ros_pts", "ros_ppw", "ros_games", "playoff_pts", "ros_by_week", "pts_when_playing", "games_left",
+                 "bye_week", "play_now", "play_curve", "play_rate", "ros_low", "ros_high"] + \
+                [f"{c}_w{w}" for w in PLAYOFFS for c in ("opp", "home", "proj", "exp", "ratio")]
     cur = cur.rename(columns={"is_home": "home"})
     for c in ["tkl", "sack", "tfl", "pd", "int", "ff", "fr"]:
         cur[c] = cur["c_" + c]
