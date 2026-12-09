@@ -9,10 +9,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/icon-180-solid.png?v=2">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#e93a2b">
+<meta name="theme-color" content="#0b0d12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&display=swap">
 <link rel="stylesheet" href="theme.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="dash-shim.js"></script>
@@ -394,7 +394,7 @@ html, body { overflow-x: clip; }
   .fo-league select { max-width: 180px; }
 }
 </style>
-<link rel="stylesheet" href="unslop.css">
+<link rel="stylesheet" href="v2.css?v=1">
 
 <div class="nf-page">
   <header class="fo-bar" id="top">
@@ -416,6 +416,7 @@ html, body { overflow-x: clip; }
     <button class="nf-tab" role="tab" data-tab="finder" aria-selected="false">Find trades</button>
     <button class="nf-tab" role="tab" data-tab="myranks" aria-selected="false">My rankings</button>
     <span class="nf-tab-sep" aria-hidden="true">More</span>
+    <button class="nf-tab nf-tab-minor" role="tab" data-tab="charts" aria-selected="false">Charts</button>
     <button class="nf-tab nf-tab-minor" role="tab" data-tab="matchups" aria-selected="false">Matchups</button>
     <button class="nf-tab nf-tab-minor" role="tab" data-tab="style" aria-selected="false">Run game &amp; style</button>
     <button class="nf-tab nf-tab-minor" role="tab" data-tab="weather" aria-selected="false">Weather</button>
@@ -425,7 +426,7 @@ html, body { overflow-x: clip; }
 
   <!-- ============================== HOME (Nov 18): at a glance -->
   <section class="nf-panel" id="home" role="tabpanel">
-    <div class="fo-hello"><h1 id="fo-home-title">At a glance</h1><p class="fo-sub" id="fo-home-sub"></p></div>
+    <div class="fo-hello"><span class="v2-kicker" id="v2-kicker">Your leagues</span><h1 id="fo-home-title">At a glance</h1><p class="fo-sub" id="fo-home-sub"></p></div>
     <div class="fo-leagues" id="fo-home-leagues"></div>
     <div class="fo-home-grid">
       <div class="nf-card fo-glance" id="fo-home-lineup">
@@ -1115,6 +1116,69 @@ html, body { overflow-x: clip; }
           <tbody></tbody>
         </table>
       </div>
+    </div>
+  </section>
+
+    <!-- ============================== RESEARCH › CHARTS (v2 Broadcast preview) -->
+  <section class="nf-panel" id="charts" role="tabpanel" hidden>
+    <div class="fo-hello"><span class="v2-kicker">Research</span><h1>Charts</h1><p class="fo-sub">Hover any dot for the numbers, click to pin it. Your players in the selected league are ringed in red.</p></div>
+
+    <div class="v2-charts">
+      <article class="nf-card v2-chart v2-wide" id="ch-defense">
+        <header class="v2-ch-head"><div><h2>Defense map</h2><p>How each defense plays this week. Pick the axes; click a defense to see which of your players face it.</p></div>
+          <div class="v2-ctl"><label>Across <select data-axis="x"></select></label><label>Up <select data-axis="y"></select></label></div></header>
+        <div class="v2-ch-body"><div class="v2-plot" data-h="420"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart v2-wide" id="ch-receivers">
+        <header class="v2-ch-head"><div><h2>Receiver quadrant</h2><p>Targets per route run against average target depth. Big dots run the most routes. Top right is volume and depth together.</p></div>
+          <div class="v2-ctl"><span class="v2-seg" data-name="pos"><button aria-pressed="true" data-v="all">All</button><button data-v="WR">WR</button><button data-v="TE">TE</button><button data-v="RB">RB</button></span>
+          <span class="v2-seg" data-name="color"><button aria-pressed="true" data-v="pos">Position</button><button data-v="luck">TD luck</button></span></div></header>
+        <div class="v2-ch-body"><div class="v2-plot" data-h="440"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart v2-wide" id="ch-river">
+        <header class="v2-ch-head"><div><h2>Rank river</h2><p>Rest-of-season rank at the position, week by week. Climbers rise, fallers sink. Click a line to follow it.</p></div>
+          <div class="v2-ctl"><span class="v2-seg" data-name="pos"><button aria-pressed="true" data-v="RB">RB</button><button data-v="WR">WR</button><button data-v="QB">QB</button><button data-v="TE">TE</button></span>
+          <span class="v2-seg" data-name="top"><button data-v="12">Top 12</button><button aria-pressed="true" data-v="24">Top 24</button><button data-v="36">Top 36</button></span>
+          <input class="nf-search v2-find" type="search" placeholder="Find a player" aria-label="Find a player"></div></header>
+        <div class="v2-ch-body"><div class="v2-plot" data-h="460"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-vegas">
+        <header class="v2-ch-head"><div><h2>Model vs Vegas</h2><p>Every saved yardage prop since Week 7: the sportsbook line across, our projection up. Far from the diagonal is where the model disagrees.</p></div>
+          <div class="v2-ctl"><span class="v2-seg" data-name="market"><button aria-pressed="true" data-v="rec_yds">Receiving</button><button data-v="rush_yds">Rushing</button><button data-v="pass_yds">Passing</button></span>
+          <label>Week <select data-name="week"></select></label></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-plot" data-h="360"></div><aside class="v2-side v2-score" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-hype">
+        <header class="v2-ch-head"><div><h2>Hype vs value</h2><p>Sleeper adds in the last 24 hours against rest-of-season points per game. Top left: the model likes him and nobody's adding him.</p></div>
+          <div class="v2-ctl"><span class="v2-seg" data-name="pos"><button aria-pressed="true" data-v="all">All</button><button data-v="QB">QB</button><button data-v="RB">RB</button><button data-v="WR">WR</button><button data-v="TE">TE</button></span></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-plot" data-h="360"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-coach">
+        <header class="v2-ch-head"><div><h2>Coach tendencies</h2><p>Pass rate over expected against plays per game. Fast and pass-happy, top right, is where fantasy points pile up.</p></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-plot" data-h="360"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-run">
+        <header class="v2-ch-head"><div><h2>Run game</h2><p>Each back's stuff rate against his explosive-run rate this season. Under it: what one more defender in the box does to every run in the league.</p></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-plot" data-h="300"></div><div class="v2-plot v2-box" data-h="150"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-weather">
+        <header class="v2-ch-head"><div><h2>Weather</h2><p>Slide to a condition and see how each position scores against what the model expected without weather. Bars show 95% ranges.</p></div>
+          <div class="v2-ctl"><span class="v2-seg" data-name="type"><button aria-pressed="true" data-v="Wind">Wind</button><button data-v="Temperature">Temperature</button><button data-v="Precipitation">Rain &amp; snow</button></span></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-slider"><input type="range" min="0" max="3" step="1" value="0" aria-label="Condition"><div class="v2-ticks"></div></div><div class="v2-plot" data-h="260"></div></div>
+      </article>
+
+      <article class="nf-card v2-chart" id="ch-luck">
+        <header class="v2-ch-head"><div><h2>League luck</h2><p>Your record against the record you'd have if you played every team every week. Above the line got lucky, below got robbed.</p></div>
+          <div class="v2-ctl"><select data-name="league" aria-label="League"></select></div></header>
+        <div class="v2-ch-body v2-stack"><div class="v2-plot" data-h="360"></div><aside class="v2-side" aria-live="polite"></aside></div>
+      </article>
     </div>
   </section>
 
@@ -5128,7 +5192,7 @@ dash.calc('league_players', {
     { label: 'My Team', pages: [['team', 'Start / sit & waivers']] },
     { label: 'Rankings', pages: [['projections', 'This week'], ['ros', 'Rest of season'], ['playoffs', 'Playoffs (Wk 15–17)'], ['myranks', 'My rankings']] },
     { label: 'Trades', pages: [['trade', 'Trade analyzer'], ['finder', 'Find trades & partners']] },
-    { label: 'Research', pages: [['matchups', 'Defenses, coaches & usage'], ['style', 'Run game & style'], ['weather', 'Weather']] },
+    { label: 'Research', pages: [['charts', 'Charts'], ['matchups', 'Defenses, coaches & usage'], ['style', 'Run game & style'], ['weather', 'Weather']] },
     { label: 'Model', pages: [['experts', 'Model vs experts'], ['model', 'Accuracy & method']] },
   ];
   const groupOf = (id) => GROUPS.find((g) => g.pages.some((p) => p[0] === id)) || GROUPS[0];
@@ -5226,7 +5290,7 @@ dash.calc('league_players', {
     const wk = window.nfWeek ? window.nfWeek() : d3.max(P.data, (r) => +r.week);
     const lid = (window.foLeagueSel && window.foLeagueSel.get()) || String(L.data[0].league_id);
     const lg = L.data.find((l) => String(l.league_id) === lid) || L.data[0];
-    document.getElementById('fo-home-sub').textContent = 'Week ' + wk + ' · ' + lg.league + ' · ' + lg.my_team_name;
+    document.getElementById('fo-home-title').textContent = 'Week ' + wk; document.getElementById('fo-home-sub').textContent = lg.league + ' · ' + lg.my_team_name;
     // ---- league strip
     const strip = document.getElementById('fo-home-leagues'); strip.replaceChildren();
     L.data.forEach((l) => {
@@ -5241,6 +5305,7 @@ dash.calc('league_players', {
         const mine1 = String(m.team1) === String(l.my_team), opp = mine1 ? m.team2 : m.team1;
         const oppName = (st.find((r) => String(r.team_id) === String(opp)) || {}).team || 'Team ' + opp;
         const live = m.status !== 'upcoming', a = num(mine1 ? (live ? m.points1 : m.proj1) : (live ? m.points2 : m.proj2)), o = num(mine1 ? (live ? m.points2 : m.proj2) : (live ? m.points1 : m.proj1));
+        b._sb = { opp, oppName, a, o, live };
         wkTxt = 'Week ' + wk + ' vs <b>' + esc(oppName) + '</b> · ' + (live ? '' : 'Yahoo proj. ') + f1(a) + '–' + f1(o);
         if (!isNaN(a) && !isNaN(o) && a + o > 0) share = a / (a + o);
         // Win chance: final games are settled; otherwise Yahoo's (live-updated) projections with ~22 pts of weekly noise per team.
@@ -5249,16 +5314,29 @@ dash.calc('league_players', {
         else if (!isNaN(pa) && !isNaN(po)) { const z = (pa - po) / (m.status === 'upcoming' ? 31 : 22); wp = 1 / (1 + Math.exp(-1.702 * z)); }
         if (wp != null) wkTxt += ' · <b class="fo-wp">' + (m.status === 'final' ? (wp === 1 ? 'Won' : wp === 0 ? 'Lost' : 'Tied') : Math.round(wp * 100) + '% to win') + '</b>';
       }
-      b.innerHTML = '<span class="fo-lg-name"></span><span class="fo-lg-team"></span><span class="fo-lg-rec"></span><span class="fo-lg-wk"></span>' + (wp != null ? '<span class="fo-bar-meter" title="Chance to win this week"><span></span></span>' : '');
-      b.children[0].textContent = l.league;
-      b.children[1].textContent = l.my_team_name;
-      b.children[2].innerHTML = me ? esc(me.wins + '-' + me.losses + (+me.ties ? '-' + me.ties : '')) + '<small>' + ord(mi + 1) + ' of ' + st.length + ' · ' + f1(num(me.points_for)) + ' PF</small>' : '—';
-      b.children[3].innerHTML = wkTxt;
-      if (wp != null) {
-        const mt = b.querySelector('.fo-bar-meter'), tone = wp >= 0.55 ? 'good' : wp <= 0.45 ? 'bad' : 'even';
-        mt.classList.add('fo-wp-' + tone); b.querySelector('.fo-wp').classList.add('fo-wp-' + tone);
-        mt.firstChild.style.width = Math.max(3, Math.round(wp * 100)) + '%';
-      }
+      // Broadcast scoreboard (v2): you | score | win chance | score | them
+      b.classList.add('sb');
+      const sb = b._sb || {}, oppRow = sb.opp != null ? st.find((r) => String(r.team_id) === String(sb.opp)) : null;
+      const recOf = (r) => (r ? r.wins + '-' + r.losses + (+r.ties ? '-' + r.ties : '') : '');
+      const tone = wp == null ? 'even' : wp >= 0.55 ? 'good' : wp <= 0.45 ? 'bad' : 'even';
+      const state = !m ? 'No game this week' : m.status === 'final' ? 'Final' : m.status === 'upcoming' ? 'Week ' + wk + ' · Yahoo projection' : 'Live';
+      b.dataset.tone = tone; if (m && m.status !== 'upcoming' && m.status !== 'final') b.dataset.live = '1';
+      b.innerHTML = '<span class="sb-league"></span>'
+        + '<span class="sb-team sb-me"><span class="sb-name"></span><span class="sb-rec"></span></span>'
+        + '<span class="sb-score sb-me"></span>'
+        + '<span class="sb-mid"><span class="sb-state"></span><span class="sb-wp"></span><span class="sb-meter" title="Chance to win this week"><i></i><b></b></span></span>'
+        + '<span class="sb-score sb-them"></span>'
+        + '<span class="sb-team sb-them"><span class="sb-name"></span><span class="sb-rec"></span></span>';
+      const q = (c) => b.querySelector(c);
+      q('.sb-league').textContent = l.league + (me ? ' · ' + ord(mi + 1) + ' of ' + st.length + ' · ' + f1(num(me.points_for)) + ' PF' : '');
+      q('.sb-me .sb-name').textContent = l.my_team_name; q('.sb-me .sb-rec').textContent = recOf(me);
+      q('.sb-them .sb-name').textContent = sb.oppName || '—'; q('.sb-them .sb-rec').textContent = recOf(oppRow);
+      q('.sb-score.sb-me').textContent = isNaN(sb.a) || sb.a == null ? '—' : f1(sb.a);
+      q('.sb-score.sb-them').textContent = isNaN(sb.o) || sb.o == null ? '—' : f1(sb.o);
+      q('.sb-state').textContent = state;
+      q('.sb-wp').textContent = wp == null ? '' : m.status === 'final' ? (wp === 1 ? 'Won' : wp === 0 ? 'Lost' : 'Tied') : Math.round(wp * 100) + '% to win';
+      if (wp != null) q('.sb-meter i').style.width = Math.max(2, Math.round(wp * 100)) + '%';
+      else q('.sb-meter').remove();
       b.addEventListener('click', () => { if (window.foLeagueSel) window.foLeagueSel.set(id); });
       strip.appendChild(b);
     });
@@ -5524,5 +5602,8 @@ fetch('data/datasets.json', {cache: 'no-store'}).then((r) => r.json()).then((c) 
   window.foFitTables = () => document.querySelectorAll('table.nf-table').forEach(fit);
 })();
 </script>
+<div class="v2-ticker" id="v2-ticker" aria-label="Trending adds and injury news"><span class="v2-ticker-lab">Wire</span><div class="v2-ticker-win"><div class="v2-ticker-track" id="v2-ticker-track"></div></div></div>
+<script src="v2.js?v=1"></script>
+<script src="v2-charts.js?v=1"></script>
 </body>
 </html>

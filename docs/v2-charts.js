@@ -9,7 +9,7 @@
   const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const visible = () => !root.hidden && root.offsetWidth > 0;
   const extra = {};                                     // files that are not in datasets.json
-  const loadExtra = (file) => extra[file] || (extra[file] = d3.csv('../data/' + file + '?v=' + Date.now()).then((rows) => { extra[file].rows = rows; draw(); return rows; }).catch(() => []));
+  const loadExtra = (file) => extra[file] || (extra[file] = d3.csv('data/' + file + '?v=' + Date.now()).then((rows) => { extra[file].rows = rows; draw(); return rows; }).catch(() => []));
 
   // ---------- shared state
   const leagueId = () => (window.foLeagueSel && window.foLeagueSel.get()) || (document.getElementById('fo-league') || {}).value || '';
