@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-10T07:56:00+00:00",
+ "updated": "2026-12-11T01:28:08+00:00",
  "season": 2026,
  "projection_week": 14,
  "results_week": 13,
- "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,ftn_charting,injury_news",
+ "games_started": true,
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 43,
+   "seconds": 41,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 155,
+   "seconds": 223,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 56,
+   "seconds": 71,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.974,
+    "sleeper": 0.966,
     "espn": 0.996
    },
    "availability": {
     "designated": 0,
-    "news_unlikely": 1,
+    "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 385,
-  "upcoming": 385,
+  "players": 384,
+  "upcoming": 384,
   "season_scoreboard": {
    "model": 0.4025,
    "experts": 0.3985,
@@ -91,27 +91,27 @@
   ],
   "last_week": 17,
   "players": 462,
-  "out_this_week": 53,
+  "out_this_week": 55,
   "on_bye": 20,
   "this_week_source": "official",
   "next_game_rows": 24,
   "freshness": {
-   "checked": 409,
+   "checked": 407,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 8,
+   "manual_out_skipped": 10,
    "not_expected_next_game": [],
-   "out_last_row": 31,
+   "out_last_row": 33,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47935,
+  "training_snapshots": 47938,
   "rounds": {
    "QB": 50,
-   "RB": 89,
-   "WR/TE": 60
+   "RB": 72,
+   "WR/TE": 68
   },
   "experts_ros_date": "2026-12-04 00:00:00",
-  "seconds": 55,
+  "seconds": 70,
   "model_cache": {
    "hit": 9,
    "miss": 18,
@@ -121,67 +121,67 @@
    "QB": [
     [
      "Josh Allen",
-     74.8
+     74.3
     ],
     [
      "Brock Purdy",
-     72.2
+     72.5
     ],
     [
-     "Caleb Williams",
-     72.2
+     "Joe Burrow",
+     71.9
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     93.1
+     89.0
     ],
     [
      "Christian McCaffrey",
      80.8
     ],
     [
-     "Bijan Robinson",
-     77.9
+     "Kenneth Walker III",
+     74.2
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     58.8
+     58.4
     ],
     [
      "George Kittle",
-     50.5
+     48.3
     ],
     [
-     "Trey McBride",
-     44.7
+     "Travis Kelce",
+     43.9
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     79.0
+     78.6
     ],
     [
      "Jaxon Smith-Njigba",
-     76.2
+     76.3
     ],
     [
      "Amon-Ra St. Brown",
-     71.6
+     65.9
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 14,
-  "nfl_rows": 221,
-  "nfl_matched": 221,
+  "nfl_rows": 305,
+  "nfl_matched": 305,
   "nfl_unmatched": [],
-  "espn_out": 37,
+  "espn_out": 50,
   "espn_unmatched": [
    "Eku Leota (ARI)",
    "Max Melton (ARI)",
@@ -192,7 +192,7 @@
    "Jonathan Mingo (DAL)",
    "Jake Ferguson (DAL)"
   ],
-  "hash": "e13d15648cf8",
+  "hash": "0d13b536b53f",
   "manual_out": [
    "Drake Maye",
    "Colston Loveland",
@@ -205,14 +205,15 @@
    "Brenen Thompson",
    "Seydou Traore",
    "Tyler Shough",
-   "Jaxson Dart",
    "Jalen Hurts",
+   "Mike Evans",
+   "De'Zhaun Stribling",
    "Jadarian Price",
    "Drew Lock",
    "Kenny Gainwell",
    "Chimere Dike"
   ],
-  "rows_added": 27,
-  "values_updated": 2
+  "rows_added": 120,
+  "values_updated": 57
  }
 }
