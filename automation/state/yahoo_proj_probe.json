@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T07:57:33+00:00",
+ "at": "2026-12-11T17:09:20+00:00",
  "week": 14,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
@@ -21,7 +21,7 @@
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
    "players": 25,
-   "nonzero": 0,
+   "nonzero": 2,
    "coverage": [
     "week"
    ],
@@ -37,7 +37,7 @@
     ],
     [
      "Rhamondre Stevenson",
-     0.0
+     5.5
     ],
     [
      "Emeka Egbuka",
