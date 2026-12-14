@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-14T05:20:39+00:00",
+ "updated": "2026-12-14T23:19:02+00:00",
  "season": 2026,
  "projection_week": 14,
  "results_week": 14,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news,inactives",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,ftn_charting,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 37,
+   "seconds": 43,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 135,
+   "seconds": 214,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 55,
+   "seconds": 87,
    "ok": true
   }
  ],
@@ -52,7 +52,7 @@
   "season": 2026,
   "week": 14,
   "inactives": {
-   "nflverse_roster": 43,
+   "nflverse_roster": 60,
    "file": "ref/inactives_2026_wk14.csv",
    "matched": 55,
    "unmatched": [],
@@ -62,24 +62,24 @@
    "blend": "model+FantasyPros",
    "reason": "site files: Invalid value '<ArrowStringArray>\n[]\nLength: 0, dtype: str' for dtype 'float64'",
    "availability": {
-    "designated": 3,
+    "designated": 2,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
   "players": 378,
-  "upcoming": 52,
+  "upcoming": 25,
   "season_scoreboard": {
-   "model": 0.3954,
-   "experts": 0.3906,
-   "official": 0.4065
+   "model": 0.3987,
+   "experts": 0.3954,
+   "official": 0.4102
   },
   "latest_week_scoreboard": {
    "week": 14,
-   "model": 0.3036,
-   "experts": 0.2874,
-   "official": 0.3121
+   "model": 0.3497,
+   "experts": 0.3554,
+   "official": 0.365
   }
  },
  "ros_info": {
@@ -90,30 +90,28 @@
    15
   ],
   "last_week": 17,
-  "players": 459,
-  "out_this_week": 57,
+  "players": 458,
+  "out_this_week": 59,
   "on_bye": 20,
   "this_week_source": "official",
-  "next_game_rows": 377,
+  "next_game_rows": 374,
   "freshness": {
-   "checked": 402,
+   "checked": 399,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 11,
-   "not_expected_next_game": [
-    "Keon Coleman"
-   ],
-   "out_last_row": 34,
+   "manual_out_skipped": 14,
+   "not_expected_next_game": [],
+   "out_last_row": 37,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47938,
+  "training_snapshots": 47939,
   "rounds": {
    "QB": 50,
-   "RB": 97,
-   "WR/TE": 51
+   "RB": 73,
+   "WR/TE": 64
   },
   "experts_ros_date": "2026-12-11 00:00:00",
-  "seconds": 54,
+  "seconds": 86,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -123,57 +121,57 @@
    "QB": [
     [
      "Josh Allen",
-     57.7
+     63.4
     ],
     [
-     "Jordan Love",
-     55.9
+     "Joe Burrow",
+     59.9
     ],
     [
-     "Caleb Williams",
-     54.6
+     "Brock Purdy",
+     56.5
     ]
    ],
    "RB": [
     [
      "Christian McCaffrey",
-     61.0
-    ],
-    [
-     "Kenneth Walker III",
-     51.5
+     64.6
     ],
     [
      "Bijan Robinson",
-     51.3
+     51.6
+    ],
+    [
+     "James Cook",
+     51.4
     ]
    ],
    "TE": [
     [
      "Trey McBride",
-     41.3
+     40.1
     ],
     [
      "George Kittle",
-     37.6
+     37.4
     ],
     [
      "Brock Bowers",
-     34.9
+     36.4
     ]
    ],
    "WR": [
     [
-     "Jaxon Smith-Njigba",
-     57.6
-    ],
-    [
      "Ja'Marr Chase",
-     57.1
+     60.5
     ],
     [
-     "Amon-Ra St. Brown",
-     53.3
+     "Jaxon Smith-Njigba",
+     58.8
+    ],
+    [
+     "CeeDee Lamb",
+     54.3
     ]
    ]
   }
@@ -183,7 +181,7 @@
   "nfl_rows": 329,
   "nfl_matched": 329,
   "nfl_unmatched": [],
-  "espn_out": 214,
+  "espn_out": 116,
   "espn_unmatched": [
    "Eku Leota (ARI)",
    "Max Melton (ARI)",
@@ -191,16 +189,15 @@
    "Jon Gaines II (ARI)",
    "Carson Beck (ARI)",
    "KaVontae Turpin (DAL)",
-   "Jonathan Mingo (DAL)",
    "Jake Ferguson (DAL)",
-   "CJ Okoye (NYG)"
+   "Jonathan Mingo (DAL)"
   ],
-  "hash": "ea4973432489",
+  "hash": "4dbf65f4430a",
   "manual_out": [
    "Drake Maye",
    "Colston Loveland"
   ],
-  "rows_added": 129,
+  "rows_added": 36,
   "values_updated": 0
  }
 }

@@ -1407,3 +1407,22 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 13,Sam Darnold (SEA),Sam Darnold,QB,SEA,DAL@SEA,rush_yds,6.5,0.5,6,12.0,8.0,2026-12-08T01:15:00Z
 13,Woody Marks (HOU),Woody Marks,RB,HOU,HOU@PIT,rush_yds,24.5,0.5405,6,34.0,45.0,2026-12-07T01:20:00Z
 13,Zach Charbonnet (SEA),Zach Charbonnet,RB,SEA,DAL@SEA,rush_yds,79.5,0.5398,6,63.0,111.0,2026-12-08T01:15:00Z
+14,Mason Rudolph (PIT),Mason Rudolph,QB,PIT,PIT@JAX,pass_yds,180.5,0.5295,6,173.0,,2026-12-15T01:15:00Z
+14,Trevor Lawrence (JAX),Trevor Lawrence,QB,JAX,PIT@JAX,pass_yds,226.5,0.5281,6,205.0,,2026-12-15T01:15:00Z
+14,Brenton Strange (JAX),Brenton Strange,TE,JAX,PIT@JAX,rec_yds,33.5,0.5247,6,30.0,,2026-12-15T01:15:00Z
+14,Brian Thomas Jr. (JAX),Brian Thomas Jr.,WR,JAX,PIT@JAX,rec_yds,15.5,0.4998,6,20.0,,2026-12-15T01:15:00Z
+14,DK Metcalf (PIT),DK Metcalf,WR,PIT,PIT@JAX,rec_yds,41.5,0.5212,6,45.0,,2026-12-15T01:15:00Z
+14,Darnell Washington (PIT),Darnell Washington,TE,PIT,PIT@JAX,rec_yds,12.5,0.502,6,22.0,,2026-12-15T01:15:00Z
+14,Germie Bernard (PIT),Germie Bernard,WR,PIT,PIT@JAX,rec_yds,19.5,0.5009,6,36.0,,2026-12-15T01:15:00Z
+14,Jakobi Meyers (JAX),Jakobi Meyers,WR,JAX,PIT@JAX,rec_yds,53.5,0.5197,6,52.0,,2026-12-15T01:15:00Z
+14,Jaylen Warren (PIT),Jaylen Warren,RB,PIT,PIT@JAX,rec_yds,18.5,0.4954,6,20.0,,2026-12-15T01:15:00Z
+14,Josh Cameron (JAX),Josh Cameron,WR,JAX,PIT@JAX,rec_yds,36.5,0.5271,6,32.0,,2026-12-15T01:15:00Z
+14,Michael Pittman (PIT),Michael Pittman,WR,PIT,PIT@JAX,rec_yds,12.5,0.5012,6,20.0,,2026-12-15T01:15:00Z
+14,Nate Boerkircher (JAX),Nate Boerkircher,TE,JAX,PIT@JAX,rec_yds,10.5,0.499,5,17.0,,2026-12-15T01:15:00Z
+14,Pat Freiermuth (PIT),Pat Freiermuth,TE,PIT,PIT@JAX,rec_yds,20.5,0.503,6,30.0,,2026-12-15T01:15:00Z
+14,Rico Dowdle (PIT),Rico Dowdle,RB,PIT,PIT@JAX,rec_yds,7.5,0.503,6,5.0,,2026-12-15T01:15:00Z
+14,Bhayshul Tuten (JAX),Bhayshul Tuten,RB,JAX,PIT@JAX,rush_yds,48.5,0.5478,3,37.0,,2026-12-15T01:15:00Z
+14,Jaylen Warren (PIT),Jaylen Warren,RB,PIT,PIT@JAX,rush_yds,54.0,0.5231,6,54.0,,2026-12-15T01:15:00Z
+14,Mason Rudolph (PIT),Mason Rudolph,QB,PIT,PIT@JAX,rush_yds,4.5,0.4977,4,5.0,,2026-12-15T01:15:00Z
+14,Rico Dowdle (PIT),Rico Dowdle,RB,PIT,PIT@JAX,rush_yds,30.5,0.5335,6,14.0,,2026-12-15T01:15:00Z
+14,Trevor Lawrence (JAX),Trevor Lawrence,QB,JAX,PIT@JAX,rush_yds,9.5,0.5078,5,15.0,,2026-12-15T01:15:00Z
