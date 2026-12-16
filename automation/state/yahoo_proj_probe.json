@@ -1,10 +1,10 @@
 {
- "at": "2026-12-15T17:05:24+00:00",
+ "at": "2026-12-16T18:50:19+00:00",
  "week": 15,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
    "ok": false,
-   "error": "HTTP 400 b'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<error xml:lang=\"en-us\" yahoo:uri=\"http://fantasysports.yahooapis.com/fantasy/v2/league/470.l.126912/players;player_keys=470.p.32676,470.p.33413,470.p.33508,470.p.41804,470.p.40084,470.p.40048,470.p.30972,470.p.30971,470.p.33394,470.p.40097,470.p.41795,470.p.41'"
+   "error": "HTTP 400 b'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<error xml:lang=\"en-us\" yahoo:uri=\"http://fantasysports.yahooapis.com/fantasy/v2/league/470.l.126912/players;player_keys=470.p.32676,470.p.33413,470.p.33508,470.p.41804,470.p.40084,470.p.40048,470.p.30972,470.p.30971,470.p.33394,470.p.40097,470.p.41795,470.p.32'"
   },
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
    "ok": false,
@@ -16,7 +16,7 @@
   },
   "api|league/{lk}/players;player_keys={keys}/stats;type=projected_week;week={w}": {
    "ok": false,
-   "error": "HTTP 400 b'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<error xml:lang=\"en-us\" yahoo:uri=\"http://fantasysports.yahooapis.com/fantasy/v2/league/470.l.126912/players;player_keys=470.p.32676,470.p.33413,470.p.33508,470.p.41804,470.p.40084,470.p.40048,470.p.30972,470.p.30971,470.p.33394,470.p.40097,470.p.41795,470.p.41'"
+   "error": "HTTP 400 b'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<error xml:lang=\"en-us\" yahoo:uri=\"http://fantasysports.yahooapis.com/fantasy/v2/league/470.l.126912/players;player_keys=470.p.32676,470.p.33413,470.p.33508,470.p.41804,470.p.40084,470.p.40048,470.p.30972,470.p.30971,470.p.33394,470.p.40097,470.p.41795,470.p.32'"
   },
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
