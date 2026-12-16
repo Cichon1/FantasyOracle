@@ -1,468 +1,467 @@
 key,player,pos,team,status,ros_ppr,games_left,val_10_1qb,rep_10_1qb,wav_10_1qb,val_12_1qb,rep_12_1qb,wav_12_1qb,val_14_1qb,rep_14_1qb,wav_14_1qb,val_10_sf,rep_10_sf,wav_10_sf,val_12_sf,rep_12_sf,wav_12_sf,val_14_sf,rep_14_sf,wav_14_sf
-Kenneth Walker III (KC),Kenneth Walker III,RB,KC,Plays this week,60.5,3,30.5,11.63,5.11,35.1,10.39,3.15,37.7,9.36,2.4,29.4,11.63,5.84,33.3,10.39,4.36,37.0,9.36,2.81
-Christian McCaffrey (SF),Christian McCaffrey,RB,SF,Plays this week,63.5,3,30.6,11.63,5.11,34.9,10.39,3.15,37.3,9.36,2.4,29.6,11.63,5.84,33.2,10.39,4.36,36.7,9.36,2.81
-Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,Plays this week,61.3,3,29.8,11.63,5.11,34.2,10.39,3.15,36.7,9.36,2.4,28.8,11.63,5.84,32.5,10.39,4.36,36.1,9.36,2.81
-Chuba Hubbard (CAR),Chuba Hubbard,RB,CAR,Plays this week,54.6,3,28.4,11.63,5.11,33.1,10.39,3.15,35.7,9.36,2.4,27.3,11.63,5.84,31.3,10.39,4.36,35.1,9.36,2.81
-Blake Corum (LA),Blake Corum,RB,LA,Plays this week,52.0,3,26.9,11.63,5.11,31.6,10.39,3.15,34.2,9.36,2.4,25.8,11.63,5.84,29.8,10.39,4.36,33.6,9.36,2.81
-Bucky Irving (TB),Bucky Irving,RB,TB,Plays this week,56.9,3,26.9,11.63,5.11,31.5,10.39,3.15,34.1,9.36,2.4,25.8,11.63,5.84,29.7,10.39,4.36,33.5,9.36,2.81
-Ja'Marr Chase (CIN),Ja'Marr Chase,WR,CIN,Plays this week,63.1,3,28.4,11.67,7.78,31.3,10.38,6.97,33.9,9.43,6.1,27.5,11.67,8.43,30.5,10.38,7.56,33.0,9.43,6.74
-Jonathan Taylor (IND),Jonathan Taylor,RB,IND,Plays this week,52.1,3,25.4,11.63,5.11,29.9,10.39,3.15,32.4,9.36,2.4,24.4,11.63,5.84,28.1,10.39,4.36,31.8,9.36,2.81
-Jaxon Smith-Njigba (SEA),Jaxon Smith-Njigba,WR,SEA,Plays this week,57.2,3,25.5,11.67,7.78,28.4,10.38,6.97,31.0,9.43,6.1,24.6,11.67,8.43,27.6,10.38,7.56,30.1,9.43,6.74
-Bijan Robinson (ATL),Bijan Robinson,RB,ATL,Plays this week,55.3,3,23.9,11.63,5.11,28.1,10.39,3.15,30.4,9.36,2.4,22.9,11.63,5.84,26.4,10.39,4.36,29.8,9.36,2.81
-James Cook (BUF),James Cook,RB,BUF,Plays this week,53.6,3,23.6,11.63,5.11,28.0,10.39,3.15,30.4,9.36,2.4,22.6,11.63,5.84,26.2,10.39,4.36,29.8,9.36,2.81
-Justin Jefferson (MIN),Justin Jefferson,WR,MIN,Plays this week,53.4,3,23.2,11.67,7.78,26.2,10.38,6.97,28.9,9.43,6.1,22.3,11.67,8.43,25.3,10.38,7.56,27.9,9.43,6.74
-Jonah Coleman (DEN),Jonah Coleman,RB,DEN,Plays this week,47.6,3,20.9,11.63,5.11,25.4,10.39,3.15,27.9,9.36,2.4,19.8,11.63,5.84,23.6,10.39,4.36,27.2,9.36,2.81
-CeeDee Lamb (DAL),CeeDee Lamb,WR,DAL,Plays this week,55.5,3,22.3,11.67,7.78,25.1,10.38,6.97,27.6,9.43,6.1,21.4,11.67,8.43,24.2,10.38,7.56,26.7,9.43,6.74
-Javonte Williams (DAL),Javonte Williams,RB,DAL,Plays this week,45.7,3,19.7,11.63,5.11,24.0,10.39,3.15,26.5,9.36,2.4,18.6,11.63,5.84,22.3,10.39,4.36,25.9,9.36,2.81
-Tony Pollard (TEN),Tony Pollard,RB,TEN,Plays this week,44.8,3,19.2,11.63,5.11,23.6,10.39,3.15,26.1,9.36,2.4,18.1,11.63,5.84,21.8,10.39,4.36,25.5,9.36,2.81
-Zach Charbonnet (SEA),Zach Charbonnet,RB,SEA,Plays this week,43.8,3,18.1,11.63,5.11,22.6,10.39,3.15,25.1,9.36,2.4,17.0,11.63,5.84,20.7,10.39,4.36,24.4,9.36,2.81
-Amon-Ra St. Brown (DET),Amon-Ra St. Brown,WR,DET,Plays this week,52.4,3,19.6,11.67,7.78,22.3,10.38,6.97,24.7,9.43,6.1,18.7,11.67,8.43,21.4,10.38,7.56,23.8,9.43,6.74
-Bhayshul Tuten (JAX),Bhayshul Tuten,RB,JAX,Plays this week,40.6,3,16.4,11.63,5.11,20.7,10.39,3.15,23.1,9.36,2.4,15.4,11.63,5.84,18.9,10.39,4.36,22.5,9.36,2.81
-D'Andre Swift (CHI),D'Andre Swift,RB,CHI,Plays this week,42.2,3,16.6,11.63,5.11,20.7,10.39,3.15,23.0,9.36,2.4,15.5,11.63,5.84,19.0,10.39,4.36,22.4,9.36,2.81
-Josh Jacobs (GB),Josh Jacobs,RB,GB,Plays this week,42.1,3,16.1,11.63,5.11,20.2,10.39,3.15,22.5,9.36,2.4,15.1,11.63,5.84,18.5,10.39,4.36,21.9,9.36,2.81
-Matthew Golden (GB),Matthew Golden,WR,GB,Plays this week,48.1,3,17.4,11.67,7.78,20.2,10.38,6.97,22.7,9.43,6.1,16.5,11.67,8.43,19.3,10.38,7.56,21.8,9.43,6.74
-Christian Watson (GB),Christian Watson,WR,GB,Plays this week,48.1,3,16.6,11.67,7.78,19.3,10.38,6.97,21.8,9.43,6.1,15.7,11.67,8.43,18.5,10.38,7.56,20.9,9.43,6.74
-Trey McBride (ARI),Trey McBride,TE,ARI,Plays this week,41.7,3,17.6,8.78,7.67,19.1,8.0,7.4,19.9,7.94,6.9,17.6,8.78,7.67,19.1,8.0,7.4,19.9,7.94,6.9
-Ashton Jeanty (LV),Ashton Jeanty,RB,LV,Plays this week,41.4,3,15.1,11.63,5.11,18.9,10.39,3.15,21.0,9.36,2.4,14.1,11.63,5.84,17.2,10.39,4.36,20.4,9.36,2.81
-Tee Higgins (CIN),Tee Higgins,WR,CIN,Plays this week,46.5,3,16.0,11.67,7.78,18.7,10.38,6.97,21.1,9.43,6.1,15.1,11.67,8.43,17.8,10.38,7.56,20.2,9.43,6.74
-Derrick Henry (BAL),Derrick Henry,RB,BAL,Plays this week,38.4,3,14.7,11.63,5.11,18.6,10.39,3.15,20.7,9.36,2.4,13.8,11.63,5.84,16.9,10.39,4.36,20.1,9.36,2.81
-Chase Brown (CIN),Chase Brown,RB,CIN,Plays this week,38.8,3,13.9,11.63,5.11,17.8,10.39,3.15,19.9,9.36,2.4,13.0,11.63,5.84,16.1,10.39,4.36,19.3,9.36,2.81
-Rhamondre Stevenson (NE),Rhamondre Stevenson,RB,NE,Plays this week,37.2,3,13.4,11.63,5.11,17.5,10.39,3.15,19.7,9.36,2.4,12.3,11.63,5.84,15.7,10.39,4.36,19.1,9.36,2.81
-Josh Allen (BUF),Josh Allen,QB,BUF,Plays this week,65.4,3,14.6,16.54,14.36,17.4,15.87,12.6,20.2,15.71,10.49,19.4,14.36,12.34,30.7,12.6,5.49,38.3,10.49,2.08
-Brock Bowers (LV),Brock Bowers,TE,LV,Plays this week,43.5,3,15.8,8.78,7.67,17.3,8.0,7.4,18.0,7.94,6.9,15.8,8.78,7.67,17.3,8.0,7.4,18.0,7.94,6.9
-Drake London (ATL),Drake London,WR,ATL,Plays this week,44.8,3,14.5,11.67,7.78,17.1,10.38,6.97,19.5,9.43,6.1,13.6,11.67,8.43,16.3,10.38,7.56,18.6,9.43,6.74
-Jaylen Warren (PIT),Jaylen Warren,RB,PIT,Plays this week,38.6,3,13.0,11.63,5.11,17.0,10.39,3.15,19.2,9.36,2.4,12.0,11.63,5.84,15.3,10.39,4.36,18.6,9.36,2.81
-Brock Purdy (SF),Brock Purdy,QB,SF,Plays this week,62.1,3,13.5,16.54,14.36,16.4,15.87,12.6,19.4,15.71,10.49,18.5,14.36,12.34,30.3,12.6,5.49,38.1,10.49,2.08
-Malik Nabers (NYG),Malik Nabers,WR,NYG,Plays this week,43.7,3,13.8,11.67,7.78,16.3,10.38,6.97,18.6,9.43,6.1,12.9,11.67,8.43,15.5,10.38,7.56,17.7,9.43,6.74
-George Pickens (DAL),George Pickens,WR,DAL,Plays this week,43.1,3,13.7,11.67,7.78,16.2,10.38,6.97,18.6,9.43,6.1,12.8,11.67,8.43,15.4,10.38,7.56,17.7,9.43,6.74
-Breece Hall (NYJ),Breece Hall,RB,NYJ,Plays this week,37.9,3,12.2,11.63,5.11,16.0,10.39,3.15,18.1,9.36,2.4,11.2,11.63,5.84,14.3,10.39,4.36,17.5,9.36,2.81
-Joe Burrow (CIN),Joe Burrow,QB,CIN,Plays this week,61.6,3,12.9,16.54,14.36,15.7,15.87,12.6,18.6,15.71,10.49,17.7,14.36,12.34,29.1,12.6,5.49,36.8,10.49,2.08
-Ollie Gordon II (MIA),Ollie Gordon II,RB,MIA,Plays this week,34.9,3,11.7,11.63,5.11,15.5,10.39,3.15,17.7,9.36,2.4,10.6,11.63,5.84,13.8,10.39,4.36,17.1,9.36,2.81
-Kyren Williams (LA),Kyren Williams,RB,LA,Plays this week,35.6,3,11.7,11.63,5.11,15.5,10.39,3.15,17.5,9.36,2.4,10.7,11.63,5.84,13.8,10.39,4.36,17.0,9.36,2.81
-George Kittle (SF),George Kittle,TE,SF,Plays this week,39.6,3,13.9,8.78,7.67,15.3,8.0,7.4,16.1,7.94,6.9,13.9,8.78,7.67,15.3,8.0,7.4,16.1,7.94,6.9
-Zay Flowers (BAL),Zay Flowers,WR,BAL,Plays this week,44.0,3,12.6,11.67,7.78,15.0,10.38,6.97,17.2,9.43,6.1,11.8,11.67,8.43,14.2,10.38,7.56,16.3,9.43,6.74
-Carnell Tate (TEN),Carnell Tate,WR,TEN,Plays this week,43.9,3,12.5,11.67,7.78,14.9,10.38,6.97,17.2,9.43,6.1,11.7,11.67,8.43,14.2,10.38,7.56,16.3,9.43,6.74
-Travis Etienne (NO),Travis Etienne,RB,NO,Plays this week,33.1,3,11.2,11.63,5.11,14.9,10.39,3.15,16.9,9.36,2.4,10.2,11.63,5.84,13.1,10.39,4.36,16.3,9.36,2.81
-Mike Evans (SF),Mike Evans,WR,SF,Plays this week,40.3,3,12.3,11.67,7.78,14.7,10.38,6.97,17.1,9.43,6.1,11.4,11.67,8.43,13.9,10.38,7.56,16.2,9.43,6.74
-Nico Collins (HOU),Nico Collins,WR,HOU,Plays this week,41.2,3,11.9,11.67,7.78,14.4,10.38,6.97,16.7,9.43,6.1,11.1,11.67,8.43,13.6,10.38,7.56,15.8,9.43,6.74
-Parker Washington (JAX),Parker Washington,WR,JAX,Plays this week,40.7,3,11.6,11.67,7.78,14.1,10.38,6.97,16.4,9.43,6.1,10.8,11.67,8.43,13.3,10.38,7.56,15.5,9.43,6.74
-Omarion Hampton (LAC),Omarion Hampton,RB,LAC,Plays this week,35.2,3,10.2,11.63,5.11,14.0,10.39,3.15,16.0,9.36,2.4,9.3,11.63,5.84,12.3,10.39,4.36,15.4,9.36,2.81
-Cam Skattebo (NYG),Cam Skattebo,RB,NYG,Plays this week,35.1,3,10.2,11.63,5.11,13.7,10.39,3.15,15.6,9.36,2.4,9.3,11.63,5.84,12.1,10.39,4.36,15.1,9.36,2.81
-Chris Olave (NO),Chris Olave,WR,NO,Plays this week,41.5,3,11.0,11.67,7.78,13.4,10.38,6.97,15.5,9.43,6.1,10.3,11.67,8.43,12.6,10.38,7.56,14.7,9.43,6.74
-Jordan Love (GB),Jordan Love,QB,GB,Plays this week,57.7,3,10.4,16.54,14.36,13.3,15.87,12.6,16.3,15.71,10.49,15.3,14.36,12.34,27.3,12.6,5.49,35.3,10.49,2.08
-Jacory Croskey-Merritt (WAS),Jacory Croskey-Merritt,RB,WAS,Plays this week,32.7,3,9.5,11.63,5.11,13.2,10.39,3.15,15.2,9.36,2.4,8.5,11.63,5.84,11.4,10.39,4.36,14.6,9.36,2.81
-Luther Burden III (CHI),Luther Burden III,WR,CHI,Plays this week,38.7,3,10.6,11.67,7.78,13.0,10.38,6.97,15.3,9.43,6.1,9.7,11.67,8.43,12.2,10.38,7.56,14.4,9.43,6.74
-Tetairoa McMillan (CAR),Tetairoa McMillan,WR,CAR,Plays this week,39.5,3,10.3,11.67,7.78,12.7,10.38,6.97,14.9,9.43,6.1,9.5,11.67,8.43,11.9,10.38,7.56,14.1,9.43,6.74
-Aaron Jones (MIN),Aaron Jones,RB,MIN,Plays this week,30.3,3,8.9,11.63,5.11,12.4,10.39,3.15,14.3,9.36,2.4,7.9,11.63,5.84,10.7,10.39,4.36,13.7,9.36,2.81
-Isaiah Likely (NYG),Isaiah Likely,TE,NYG,Plays this week,35.7,3,10.7,8.78,7.67,12.1,8.0,7.4,12.8,7.94,6.9,10.7,8.78,7.67,12.1,8.0,7.4,12.8,7.94,6.9
-Garrett Wilson (NYJ),Garrett Wilson,WR,NYJ,Plays this week,39.0,3,9.7,11.67,7.78,12.0,10.38,6.97,14.3,9.43,6.1,8.9,11.67,8.43,11.3,10.38,7.56,13.4,9.43,6.74
-Saquon Barkley (PHI),Saquon Barkley,RB,PHI,Plays this week,30.0,3,8.4,11.63,5.11,11.8,10.39,3.15,13.7,9.36,2.4,7.5,11.63,5.84,10.1,10.39,4.36,13.1,9.36,2.81
-Quinshon Judkins (CLE),Quinshon Judkins,RB,CLE,Plays this week,31.2,3,8.2,11.63,5.11,11.6,10.39,3.15,13.4,9.36,2.4,7.4,11.63,5.84,10.0,10.39,4.36,12.8,9.36,2.81
-DeVonta Smith (PHI),DeVonta Smith,WR,PHI,Plays this week,38.0,3,9.2,11.67,7.78,11.5,10.38,6.97,13.6,9.43,6.1,8.4,11.67,8.43,10.7,10.38,7.56,12.8,9.43,6.74
-DJ Moore (BUF),DJ Moore,WR,BUF,Plays this week,36.6,3,9.1,11.67,7.78,11.3,10.38,6.97,13.5,9.43,6.1,8.3,11.67,8.43,10.5,10.38,7.56,12.6,9.43,6.74
-Jeremiyah Love (ARI),Jeremiyah Love,RB,ARI,Not projected this week,24.7,2,8.7,11.63,5.11,11.0,10.39,3.15,12.2,9.36,2.4,8.2,11.63,5.84,10.0,10.39,4.36,11.9,9.36,2.81
-Harold Fannin Jr. (CLE),Harold Fannin Jr.,TE,CLE,Plays this week,34.1,3,9.6,8.78,7.67,10.9,8.0,7.4,11.6,7.94,6.9,9.6,8.78,7.67,10.9,8.0,7.4,11.6,7.94,6.9
-Rome Odunze (CHI),Rome Odunze,WR,CHI,Plays this week,36.0,3,8.6,11.67,7.78,10.8,10.38,6.97,12.9,9.43,6.1,7.8,11.67,8.43,10.0,10.38,7.56,12.1,9.43,6.74
-T.J. Hockenson (MIN),T.J. Hockenson,TE,MIN,Plays this week,32.8,3,9.3,8.78,7.67,10.7,8.0,7.4,11.4,7.94,6.9,9.3,8.78,7.67,10.7,8.0,7.4,11.4,7.94,6.9
-Tyler Allgeier (ARI),Tyler Allgeier,RB,ARI,Plays this week,28.9,3,7.4,11.63,5.11,10.7,10.39,3.15,12.5,9.36,2.4,6.4,11.63,5.84,9.0,10.39,4.36,11.9,9.36,2.81
-Ladd McConkey (LAC),Ladd McConkey,WR,LAC,Plays this week,35.7,3,8.2,11.67,7.78,10.3,10.38,6.97,12.5,9.43,6.1,7.4,11.67,8.43,9.6,10.38,7.56,11.6,9.43,6.74
-Jameson Williams (DET),Jameson Williams,WR,DET,Plays this week,37.5,3,8.0,11.67,7.78,10.1,10.38,6.97,12.1,9.43,6.1,7.3,11.67,8.43,9.4,10.38,7.56,11.3,9.43,6.74
-Jalen Coker (CAR),Jalen Coker,WR,CAR,Plays this week,34.3,3,7.9,11.67,7.78,10.1,10.38,6.97,12.3,9.43,6.1,7.1,11.67,8.43,9.3,10.38,7.56,11.4,9.43,6.74
-Caleb Williams (CHI),Caleb Williams,QB,CHI,Plays this week,54.9,3,7.6,16.54,14.36,10.1,15.87,12.6,12.6,15.71,10.49,11.8,14.36,12.34,22.2,12.6,5.49,29.5,10.49,2.08
-Patrick Mahomes (KC),Patrick Mahomes,QB,KC,Plays this week,53.5,3,7.4,16.54,14.36,10.0,15.87,12.6,12.7,15.71,10.49,11.8,14.36,12.34,23.0,12.6,5.49,30.6,10.49,2.08
-Braelon Allen (NYJ),Braelon Allen,RB,NYJ,Plays this week,28.1,3,6.7,11.63,5.11,9.9,10.39,3.15,11.6,9.36,2.4,5.8,11.63,5.84,8.2,10.39,4.36,11.0,9.36,2.81
-Travis Kelce (KC),Travis Kelce,TE,KC,Plays this week,33.7,3,8.6,8.78,7.67,9.9,8.0,7.4,10.6,7.94,6.9,8.6,8.78,7.67,9.9,8.0,7.4,10.6,7.94,6.9
-Jordan Mason (MIN),Jordan Mason,RB,MIN,Plays this week,25.9,3,6.5,11.63,5.11,9.8,10.39,3.15,11.4,9.36,2.4,5.5,11.63,5.84,8.0,10.39,4.36,10.8,9.36,2.81
-Stefon Diggs (WAS),Stefon Diggs,WR,WAS,Plays this week,34.2,3,7.7,11.67,7.78,9.8,10.38,6.97,11.9,9.43,6.1,6.9,11.67,8.43,9.0,10.38,7.56,11.0,9.43,6.74
-KC Concepcion (CLE),KC Concepcion,WR,CLE,Plays this week,35.0,3,7.5,11.67,7.78,9.6,10.38,6.97,11.7,9.43,6.1,6.7,11.67,8.43,8.9,10.38,7.56,10.9,9.43,6.74
-RJ Harvey (DEN),RJ Harvey,RB,DEN,Plays this week,28.9,3,6.2,11.63,5.11,9.1,10.39,3.15,10.8,9.36,2.4,5.3,11.63,5.84,7.6,10.39,4.36,10.3,9.36,2.81
-Davante Adams (LA),Davante Adams,WR,LA,IR / reserve,24.4,2,7.8,11.67,7.78,9.1,10.38,6.97,10.3,9.43,6.1,7.4,11.67,8.43,8.7,10.38,7.56,9.8,9.43,6.74
-Cam Ward (TEN),Cam Ward,QB,TEN,Plays this week,53.3,3,6.3,16.54,14.36,8.7,15.87,12.6,11.2,15.71,10.49,10.4,14.36,12.34,20.6,12.6,5.49,27.7,10.49,2.08
-Jayden Daniels (WAS),Jayden Daniels,QB,WAS,Plays this week,50.4,3,6.4,16.54,14.36,8.7,15.87,12.6,11.2,15.71,10.49,10.3,14.36,12.34,20.5,12.6,5.49,27.7,10.49,2.08
-Emeka Egbuka (TB),Emeka Egbuka,WR,TB,Plays this week,33.2,3,6.6,11.67,7.78,8.6,10.38,6.97,10.6,9.43,6.1,5.9,11.67,8.43,7.9,10.38,7.56,9.8,9.43,6.74
-Kyle Monangai (CHI),Kyle Monangai,RB,CHI,Plays this week,26.8,3,5.6,11.63,5.11,8.5,10.39,3.15,10.0,9.36,2.4,4.8,11.63,5.84,6.9,10.39,4.36,9.5,9.36,2.81
-Rashee Rice (KC),Rashee Rice,WR,KC,Plays this week,33.4,3,6.4,11.67,7.78,8.4,10.38,6.97,10.3,9.43,6.1,5.7,11.67,8.43,7.6,10.38,7.56,9.5,9.43,6.74
-Woody Marks (HOU),Woody Marks,RB,HOU,Plays this week,25.7,3,5.5,11.63,5.11,8.3,10.39,3.15,9.8,9.36,2.4,4.7,11.63,5.84,6.8,10.39,4.36,9.3,9.36,2.81
-Bryce Young (CAR),Bryce Young,QB,CAR,Plays this week,51.4,3,5.8,16.54,14.36,8.2,15.87,12.6,10.9,15.71,10.49,9.9,14.36,12.34,20.9,12.6,5.49,28.5,10.49,2.08
-Josh Downs (KC),Josh Downs,WR,KC,Plays this week,32.2,3,6.2,11.67,7.78,8.1,10.38,6.97,10.1,9.43,6.1,5.4,11.67,8.43,7.3,10.38,7.56,9.2,9.43,6.74
-Dak Prescott (DAL),Dak Prescott,QB,DAL,Plays this week,51.8,3,5.8,16.54,14.36,8.1,15.87,12.6,10.7,15.71,10.49,9.8,14.36,12.34,20.4,12.6,5.49,27.8,10.49,2.08
-Justice Hill (BAL),Justice Hill,RB,BAL,Plays this week,21.8,3,5.0,11.63,5.11,7.8,10.39,3.15,9.2,9.36,2.4,4.2,11.63,5.84,6.2,10.39,4.36,8.7,9.36,2.81
-Tyler Warren (IND),Tyler Warren,TE,IND,Plays this week,30.0,3,6.5,8.78,7.67,7.6,8.0,7.4,8.3,7.94,6.9,6.5,8.78,7.67,7.6,8.0,7.4,8.3,7.94,6.9
-C.J. Stroud (HOU),C.J. Stroud,QB,HOU,Plays this week,49.6,3,5.2,16.54,14.36,7.5,15.87,12.6,10.1,15.71,10.49,9.1,14.36,12.34,20.0,12.6,5.49,27.5,10.49,2.08
-Jakobi Meyers (JAX),Jakobi Meyers,WR,JAX,Plays this week,31.5,3,5.7,11.67,7.78,7.5,10.38,6.97,9.4,9.43,6.1,5.0,11.67,8.43,6.8,10.38,7.56,8.6,9.43,6.74
-Khalil Shakir (BUF),Khalil Shakir,WR,BUF,Plays this week,31.1,3,5.6,11.67,7.78,7.3,10.38,6.97,9.2,9.43,6.1,4.9,11.67,8.43,6.6,10.38,7.56,8.4,9.43,6.74
-Rico Dowdle (PIT),Rico Dowdle,RB,PIT,Plays this week,22.0,3,4.5,11.63,5.11,7.2,10.39,3.15,8.5,9.36,2.4,3.8,11.63,5.84,5.7,10.39,4.36,8.0,9.36,2.81
-Jaylen Waddle (DEN),Jaylen Waddle,WR,DEN,Plays this week,30.2,3,5.4,11.67,7.78,7.1,10.38,6.97,8.9,9.43,6.1,4.7,11.67,8.43,6.4,10.38,7.56,8.1,9.43,6.74
-Samaje Perine (CIN),Samaje Perine,RB,CIN,Plays this week,24.5,3,4.5,11.63,5.11,7.1,10.39,3.15,8.5,9.36,2.4,3.7,11.63,5.84,5.6,10.39,4.36,7.9,9.36,2.81
-Trevor Lawrence (JAX),Trevor Lawrence,QB,JAX,Plays this week,47.7,3,5.0,16.54,14.36,7.0,15.87,12.6,9.4,15.71,10.49,8.5,14.36,12.34,18.4,12.6,5.49,25.3,10.49,2.08
-Deebo Samuel Sr. (SF),Deebo Samuel Sr.,WR,SF,Plays this week,30.0,3,5.0,11.67,7.78,6.7,10.38,6.97,8.5,9.43,6.1,4.3,11.67,8.43,6.0,10.38,7.56,7.7,9.43,6.74
-DK Metcalf (PIT),DK Metcalf,WR,PIT,Plays this week,29.8,3,5.0,11.67,7.78,6.6,10.38,6.97,8.4,9.43,6.1,4.3,11.67,8.43,5.9,10.38,7.56,7.6,9.43,6.74
-Kaelon Black (SF),Kaelon Black,RB,SF,Plays this week,20.6,3,3.9,11.63,5.11,6.6,10.39,3.15,7.9,9.36,2.4,3.2,11.63,5.84,5.0,10.39,4.36,7.3,9.36,2.81
-Emmett Johnson (KC),Emmett Johnson,RB,KC,Plays this week,23.1,3,4.2,11.63,5.11,6.6,10.39,3.15,7.9,9.36,2.4,3.5,11.63,5.84,5.3,10.39,4.36,7.4,9.36,2.81
-A.J. Brown (NE),A.J. Brown,WR,NE,IR / reserve,17.2,2,5.6,11.67,7.78,6.5,10.38,6.97,7.5,9.43,6.1,5.2,11.67,8.43,6.2,10.38,7.56,7.1,9.43,6.74
-Dylan Sampson (CLE),Dylan Sampson,RB,CLE,Plays this week,22.9,3,4.1,11.63,5.11,6.5,10.39,3.15,7.8,9.36,2.4,3.3,11.63,5.84,5.1,10.39,4.36,7.3,9.36,2.81
-Kirk Cousins (MIN),Kirk Cousins,QB,MIN,Plays this week,47.5,3,3.9,16.54,14.36,6.0,15.87,12.6,8.5,15.71,10.49,7.5,14.36,12.34,18.0,12.6,5.49,25.3,10.49,2.08
-Sam LaPorta (DET),Sam LaPorta,TE,DET,Plays this week,28.3,3,4.7,8.78,7.67,5.8,8.0,7.4,6.4,7.94,6.9,4.7,8.78,7.67,5.8,8.0,7.4,6.4,7.94,6.9
-Caleb Douglas (MIA),Caleb Douglas,WR,MIA,Plays this week,28.4,3,4.1,11.67,7.78,5.6,10.38,6.97,7.2,9.43,6.1,3.5,11.67,8.43,4.9,10.38,7.56,6.4,9.43,6.74
-Jared Goff (DET),Jared Goff,QB,DET,Plays this week,47.1,3,3.4,16.54,14.36,5.4,15.87,12.6,7.7,15.71,10.49,6.9,14.36,12.34,16.6,12.6,5.49,23.5,10.49,2.08
-Austin Ekeler (WAS),Austin Ekeler,RB,WAS,Plays this week,16.7,3,3.0,11.63,5.11,5.3,10.39,3.15,6.5,9.36,2.4,2.4,11.63,5.84,3.9,10.39,4.36,6.0,9.36,2.81
-Jordyn Tyson (NO),Jordyn Tyson,WR,NO,Plays this week,28.3,3,3.8,11.67,7.78,5.3,10.38,6.97,6.9,9.43,6.1,3.2,11.67,8.43,4.6,10.38,7.56,6.1,9.43,6.74
-Matthew Stafford (LA),Matthew Stafford,QB,LA,Plays this week,46.2,3,3.3,16.54,14.36,5.2,15.87,12.6,7.6,15.71,10.49,6.6,14.36,12.34,16.5,12.6,5.49,23.6,10.49,2.08
-Dalton Kincaid (BUF),Dalton Kincaid,TE,BUF,Plays this week,26.9,3,4.2,8.78,7.67,5.2,8.0,7.4,5.8,7.94,6.9,4.2,8.78,7.67,5.2,8.0,7.4,5.8,7.94,6.9
-Denzel Boston (CLE),Denzel Boston,WR,CLE,Plays this week,27.4,3,3.8,11.67,7.78,5.2,10.38,6.97,6.8,9.43,6.1,3.2,11.67,8.43,4.6,10.38,7.56,6.0,9.43,6.74
-Bo Nix (DEN),Bo Nix,QB,DEN,Plays this week,47.6,3,3.0,16.54,14.36,5.1,15.87,12.6,7.3,15.71,10.49,6.5,14.36,12.34,16.0,12.6,5.49,22.8,10.49,2.08
-Anthony Richardson (IND),Anthony Richardson,QB,IND,Plays this week,44.3,3,3.3,16.54,14.36,5.1,15.87,12.6,7.3,15.71,10.49,6.4,14.36,12.34,15.9,12.6,5.49,22.7,10.49,2.08
-Audric Estime (NO),Audric Estime,RB,NO,Plays this week,18.3,3,2.8,11.63,5.11,5.0,10.39,3.15,6.1,9.36,2.4,2.2,11.63,5.84,3.6,10.39,4.36,5.6,9.36,2.81
-Geno Smith (NYJ),Geno Smith,QB,NYJ,Plays this week,45.7,3,3.1,16.54,14.36,5.0,15.87,12.6,7.3,15.71,10.49,6.4,14.36,12.34,16.1,12.6,5.49,23.1,10.49,2.08
-Mike Washington Jr. (LV),Mike Washington Jr.,RB,LV,Plays this week,17.2,3,2.7,11.63,5.11,4.9,10.39,3.15,6.0,9.36,2.4,2.1,11.63,5.84,3.5,10.39,4.36,5.5,9.36,2.81
-J.K. Dobbins (JAX),J.K. Dobbins,RB,JAX,Plays this week,15.3,3,2.8,11.63,5.11,4.8,10.39,3.15,5.9,9.36,2.4,2.3,11.63,5.84,3.6,10.39,4.36,5.4,9.36,2.81
-Chig Okonkwo (WAS),Chig Okonkwo,TE,WAS,Plays this week,26.3,3,3.8,8.78,7.67,4.7,8.0,7.4,5.3,7.94,6.9,3.8,8.78,7.67,4.7,8.0,7.4,5.3,7.94,6.9
-Emanuel Wilson (SEA),Emanuel Wilson,RB,SEA,Plays this week,16.7,3,2.5,11.63,5.11,4.7,10.39,3.15,5.8,9.36,2.4,1.9,11.63,5.84,3.3,10.39,4.36,5.3,9.36,2.81
-Adonai Mitchell (NYJ),Adonai Mitchell,WR,NYJ,Plays this week,26.8,3,3.3,11.67,7.78,4.6,10.38,6.97,6.1,9.43,6.1,2.7,11.67,8.43,4.0,10.38,7.56,5.4,9.43,6.74
-Tyrone Tracy Jr. (NYG),Tyrone Tracy Jr.,RB,NYG,Plays this week,17.5,3,2.4,11.63,5.11,4.5,10.39,3.15,5.5,9.36,2.4,1.8,11.63,5.84,3.1,10.39,4.36,5.0,9.36,2.81
-Keenan Allen (SF),Keenan Allen,WR,SF,Plays this week,25.6,3,3.1,11.67,7.78,4.3,10.38,6.97,5.8,9.43,6.1,2.5,11.67,8.43,3.7,10.38,7.56,5.0,9.43,6.74
-Jordan Addison (MIN),Jordan Addison,WR,MIN,Plays this week,25.4,3,3.1,11.67,7.78,4.3,10.38,6.97,5.7,9.43,6.1,2.6,11.67,8.43,3.7,10.38,7.56,5.0,9.43,6.74
-Pat Bryant (DEN),Pat Bryant,WR,DEN,Plays this week,26.9,3,2.9,11.67,7.78,4.2,10.38,6.97,5.6,9.43,6.1,2.4,11.67,8.43,3.6,10.38,7.56,4.9,9.43,6.74
-Omar Cooper Jr. (NYJ),Omar Cooper Jr.,WR,NYJ,Plays this week,25.7,3,2.9,11.67,7.78,4.1,10.38,6.97,5.5,9.43,6.1,2.4,11.67,8.43,3.6,10.38,7.56,4.9,9.43,6.74
-Malachi Fields (NYG),Malachi Fields,WR,NYG,Plays this week,25.3,3,2.7,11.67,7.78,3.9,10.38,6.97,5.2,9.43,6.1,2.2,11.67,8.43,3.3,10.38,7.56,4.6,9.43,6.74
-Tre Tucker (LV),Tre Tucker,WR,LV,Plays this week,24.6,3,2.7,11.67,7.78,3.8,10.38,6.97,5.1,9.43,6.1,2.2,11.67,8.43,3.2,10.38,7.56,4.4,9.43,6.74
-Fernando Mendoza (LV),Fernando Mendoza,QB,LV,Plays this week,44.1,3,2.0,16.54,14.36,3.7,15.87,12.6,5.7,15.71,10.49,4.9,14.36,12.34,13.7,12.6,5.49,20.0,10.49,2.08
-Sam Darnold (SEA),Sam Darnold,QB,SEA,Plays this week,43.1,3,2.0,16.54,14.36,3.7,15.87,12.6,5.8,15.71,10.49,4.8,14.36,12.34,14.2,12.6,5.49,21.1,10.49,2.08
-Kyle Pitts (ATL),Kyle Pitts,TE,ATL,Plays this week,25.0,3,2.8,8.78,7.67,3.6,8.0,7.4,4.1,7.94,6.9,2.8,8.78,7.67,3.6,8.0,7.4,4.1,7.94,6.9
-TreVeyon Henderson (NE),TreVeyon Henderson,RB,NE,IR / reserve,8.4,2,2.4,11.63,5.11,3.6,10.39,3.15,4.3,9.36,2.4,2.1,11.63,5.84,3.0,10.39,4.36,4.0,9.36,2.81
-Brian Robinson (ATL),Brian Robinson,RB,ATL,IR / reserve,7.5,2,2.4,11.63,5.11,3.5,10.39,3.15,4.2,9.36,2.4,2.1,11.63,5.84,2.9,10.39,4.36,3.9,9.36,2.81
-Jonathon Brooks (CAR),Jonathon Brooks,RB,CAR,Plays this week,14.5,3,1.8,11.63,5.11,3.5,10.39,3.15,4.4,9.36,2.4,1.3,11.63,5.84,2.4,10.39,4.36,4.0,9.36,2.81
-Konata Mumpfield (LA),Konata Mumpfield,WR,LA,Plays this week,25.4,3,2.3,11.67,7.78,3.4,10.38,6.97,4.8,9.43,6.1,1.8,11.67,8.43,2.8,10.38,7.56,4.1,9.43,6.74
-Chris Rodriguez Jr. (JAX),Chris Rodriguez Jr.,RB,JAX,Plays this week,13.8,3,1.7,11.63,5.11,3.4,10.39,3.15,4.2,9.36,2.4,1.2,11.63,5.84,2.3,10.39,4.36,3.8,9.36,2.81
-Justin Herbert (LAC),Justin Herbert,QB,LAC,Plays this week,39.1,3,2.0,16.54,14.36,3.4,15.87,12.6,5.3,15.71,10.49,4.3,14.36,12.34,12.5,12.6,5.49,18.7,10.49,2.08
-Alvin Kamara (NO),Alvin Kamara,RB,NO,Plays this week,12.4,3,1.7,11.63,5.11,3.3,10.39,3.15,4.1,9.36,2.4,1.3,11.63,5.84,2.3,10.39,4.36,3.7,9.36,2.81
-Will Shipley (PHI),Will Shipley,RB,PHI,Plays this week,14.1,3,1.5,11.63,5.11,3.3,10.39,3.15,4.3,9.36,2.4,1.1,11.63,5.84,2.1,10.39,4.36,3.8,9.36,2.81
-Rachaad White (WAS),Rachaad White,RB,WAS,Plays this week,13.1,3,1.6,11.63,5.11,3.3,10.39,3.15,4.2,9.36,2.4,1.2,11.63,5.84,2.2,10.39,4.36,3.7,9.36,2.81
-Marvin Harrison Jr. (HOU),Marvin Harrison Jr.,WR,HOU,Plays this week,24.4,3,2.2,11.67,7.78,3.2,10.38,6.97,4.5,9.43,6.1,1.7,11.67,8.43,2.7,10.38,7.56,3.9,9.43,6.74
-Baker Mayfield (TB),Baker Mayfield,QB,TB,Plays this week,44.0,3,1.5,16.54,14.36,3.2,15.87,12.6,5.3,15.71,10.49,4.3,14.36,12.34,13.6,12.6,5.49,20.3,10.49,2.08
-Makai Lemon (PHI),Makai Lemon,WR,PHI,Plays this week,23.4,3,2.2,11.67,7.78,3.2,10.38,6.97,4.3,9.43,6.1,1.8,11.67,8.43,2.7,10.38,7.56,3.7,9.43,6.74
-J.J. McCarthy (NYG),J.J. McCarthy,QB,NYG,Plays this week,42.3,3,1.6,16.54,14.36,3.2,15.87,12.6,5.2,15.71,10.49,4.2,14.36,12.34,12.7,12.6,5.49,19.0,10.49,2.08
-Sione Vaki (DET),Sione Vaki,RB,DET,Plays this week,15.6,3,1.3,11.63,5.11,3.2,10.39,3.15,4.0,9.36,2.4,0.8,11.63,5.84,1.9,10.39,4.36,3.6,9.36,2.81
-Malik Willis (MIA),Malik Willis,QB,MIA,IR / reserve,24.7,2,2.1,16.54,14.36,3.0,15.87,12.6,4.1,15.71,10.49,3.6,14.36,12.34,8.7,12.6,5.49,12.6,10.49,2.08
-Germie Bernard (PIT),Germie Bernard,WR,PIT,Plays this week,22.8,3,2.0,11.67,7.78,2.9,10.38,6.97,4.1,9.43,6.1,1.6,11.67,8.43,2.5,10.38,7.56,3.5,9.43,6.74
-Tyler Higbee (LA),Tyler Higbee,TE,LA,Plays this week,23.8,3,2.2,8.78,7.67,2.9,8.0,7.4,3.4,7.94,6.9,2.2,8.78,7.67,2.9,8.0,7.4,3.4,7.94,6.9
-Harrison Wallace III (ARI),Harrison Wallace III,WR,ARI,Plays this week,22.5,3,1.8,11.67,7.78,2.7,10.38,6.97,3.8,9.43,6.1,1.4,11.67,8.43,2.2,10.38,7.56,3.2,9.43,6.74
-Brenton Strange (JAX),Brenton Strange,TE,JAX,Plays this week,24.0,3,2.0,8.78,7.67,2.7,8.0,7.4,3.2,7.94,6.9,2.0,8.78,7.67,2.7,8.0,7.4,3.2,7.94,6.9
-Shedeur Sanders (CLE),Shedeur Sanders,QB,CLE,Plays this week,39.5,3,1.3,16.54,14.36,2.7,15.87,12.6,4.6,15.71,10.49,3.5,14.36,12.34,11.9,12.6,5.49,18.3,10.49,2.08
-Mack Hollins (NE),Mack Hollins,WR,NE,Plays this week,21.5,3,1.9,11.67,7.78,2.7,10.38,6.97,3.8,9.43,6.1,1.5,11.67,8.43,2.3,10.38,7.56,3.2,9.43,6.74
-Pat Freiermuth (PIT),Pat Freiermuth,TE,PIT,Plays this week,23.9,3,1.9,8.78,7.67,2.6,8.0,7.4,3.1,7.94,6.9,1.9,8.78,7.67,2.6,8.0,7.4,3.1,7.94,6.9
-Ty Johnson (BUF),Ty Johnson,RB,BUF,Plays this week,12.4,3,1.1,11.63,5.11,2.6,10.39,3.15,3.4,9.36,2.4,0.7,11.63,5.84,1.5,10.39,4.36,2.9,9.36,2.81
-Darren Waller (CAR),Darren Waller,TE,CAR,Plays this week,22.5,3,2.0,8.78,7.67,2.6,8.0,7.4,3.1,7.94,6.9,2.0,8.78,7.67,2.6,8.0,7.4,3.1,7.94,6.9
-Ted Hurst III (TB),Ted Hurst III,WR,TB,Plays this week,22.3,3,1.7,11.67,7.78,2.5,10.38,6.97,3.6,9.43,6.1,1.3,11.67,8.43,2.1,10.38,7.56,3.0,9.43,6.74
-Devaughn Vele (NO),Devaughn Vele,WR,NO,Plays this week,22.7,3,1.7,11.67,7.78,2.5,10.38,6.97,3.7,9.43,6.1,1.3,11.67,8.43,2.0,10.38,7.56,3.0,9.43,6.74
-Elic Ayomanor (TEN),Elic Ayomanor,WR,TEN,Plays this week,23.0,3,1.6,11.67,7.78,2.5,10.38,6.97,3.6,9.43,6.1,1.2,11.67,8.43,2.0,10.38,7.56,3.0,9.43,6.74
-Chris Godwin Jr. (TB),Chris Godwin Jr.,WR,TB,Plays this week,20.2,3,1.6,11.67,7.78,2.4,10.38,6.97,3.4,9.43,6.1,1.3,11.67,8.43,2.0,10.38,7.56,2.8,9.43,6.74
-Bam Knight (ARI),Bam Knight,RB,ARI,Plays this week,10.6,3,1.1,11.63,5.11,2.4,10.39,3.15,3.2,9.36,2.4,0.8,11.63,5.84,1.6,10.39,4.36,2.8,9.36,2.81
-Jaylen Wright (MIA),Jaylen Wright,RB,MIA,Plays this week,11.6,3,1.0,11.63,5.11,2.4,10.39,3.15,3.3,9.36,2.4,0.7,11.63,5.84,1.5,10.39,4.36,2.8,9.36,2.81
-Kimani Vidal (LAC),Kimani Vidal,RB,LAC,Not projected this week,6.3,2,1.5,11.63,5.11,2.4,10.39,3.15,3.0,9.36,2.4,1.2,11.63,5.84,1.9,10.39,4.36,2.7,9.36,2.81
-Xavier Hutchinson (HOU),Xavier Hutchinson,WR,HOU,Plays this week,22.7,3,1.6,11.67,7.78,2.4,10.38,6.97,3.5,9.43,6.1,1.2,11.67,8.43,1.9,10.38,7.56,2.9,9.43,6.74
-MarShawn Lloyd (GB),MarShawn Lloyd,RB,GB,Not projected this week,6.1,2,1.4,11.63,5.11,2.3,10.39,3.15,2.9,9.36,2.4,1.2,11.63,5.84,1.8,10.39,4.36,2.6,9.36,2.81
-Ryan Flournoy (DAL),Ryan Flournoy,WR,DAL,Plays this week,24.1,3,1.5,11.67,7.78,2.3,10.38,6.97,3.5,9.43,6.1,1.0,11.67,8.43,1.8,10.38,7.56,2.8,9.43,6.74
-Hunter Henry (NE),Hunter Henry,TE,NE,Plays this week,23.0,3,1.6,8.78,7.67,2.2,8.0,7.4,2.7,7.94,6.9,1.6,8.78,7.67,2.2,8.0,7.4,2.7,7.94,6.9
-Corey Kiner (NE),Corey Kiner,RB,NE,Plays this week,11.9,3,0.8,11.63,5.11,2.2,10.39,3.15,3.0,9.36,2.4,0.5,11.63,5.84,1.2,10.39,4.36,2.5,9.36,2.81
-Jacoby Brissett (BAL),Jacoby Brissett,QB,BAL,Plays this week,37.8,3,1.0,16.54,14.36,2.2,15.87,12.6,4.0,15.71,10.49,2.9,14.36,12.34,10.7,12.6,5.49,16.8,10.49,2.08
-Dontayvion Wicks (PHI),Dontayvion Wicks,WR,PHI,IR / reserve,10.2,2,1.7,11.67,7.78,2.2,10.38,6.97,2.7,9.43,6.1,1.5,11.67,8.43,2.0,10.38,7.56,2.5,9.43,6.74
-DeMario Douglas (NE),DeMario Douglas,WR,NE,Plays this week,21.5,3,1.3,11.67,7.78,2.1,10.38,6.97,3.1,9.43,6.1,1.0,11.67,8.43,1.6,10.38,7.56,2.5,9.43,6.74
-Spencer Rattler (NO),Spencer Rattler,QB,NO,Plays this week,34.7,3,1.1,16.54,14.36,2.1,15.87,12.6,3.7,15.71,10.49,2.6,14.36,12.34,11.0,12.6,5.49,17.6,10.49,2.08
-Michael Mayer (LV),Michael Mayer,TE,LV,Plays this week,22.5,3,1.5,8.78,7.67,2.1,8.0,7.4,2.5,7.94,6.9,1.5,8.78,7.67,2.1,8.0,7.4,2.5,7.94,6.9
-Tank Dell (HOU),Tank Dell,WR,HOU,Plays this week,21.4,3,1.4,11.67,7.78,2.1,10.38,6.97,3.1,9.43,6.1,1.0,11.67,8.43,1.7,10.38,7.56,2.6,9.43,6.74
-Romeo Doubs (NE),Romeo Doubs,WR,NE,Plays this week,20.5,3,1.4,11.67,7.78,2.1,10.38,6.97,3.1,9.43,6.1,1.1,11.67,8.43,1.7,10.38,7.56,2.5,9.43,6.74
-Courtland Sutton (DEN),Courtland Sutton,WR,DEN,Plays this week,19.8,3,1.3,11.67,7.78,2.0,10.38,6.97,2.9,9.43,6.1,1.0,11.67,8.43,1.7,10.38,7.56,2.4,9.43,6.74
-Seth McGowan (IND),Seth McGowan,RB,IND,Not projected this week,6.3,2,1.1,11.63,5.11,2.0,10.39,3.15,2.5,9.36,2.4,0.9,11.63,5.84,1.5,10.39,4.36,2.3,9.36,2.81
-Keaton Mitchell (LAC),Keaton Mitchell,RB,LAC,Plays this week,9.5,3,0.9,11.63,5.11,2.0,10.39,3.15,2.7,9.36,2.4,0.6,11.63,5.84,1.2,10.39,4.36,2.3,9.36,2.81
-De'Zhaun Stribling (SF),De'Zhaun Stribling,WR,SF,IR / reserve,13.0,2,1.4,11.67,7.78,2.0,10.38,6.97,2.6,9.43,6.1,1.2,11.67,8.43,1.7,10.38,7.56,2.3,9.43,6.74
-Tre Harris (LAC),Tre Harris,WR,LAC,Plays this week,20.9,3,1.3,11.67,7.78,2.0,10.38,6.97,3.0,9.43,6.1,1.0,11.67,8.43,1.6,10.38,7.56,2.4,9.43,6.74
-Colby Parkinson (LA),Colby Parkinson,TE,LA,Plays this week,22.2,3,1.4,8.78,7.67,1.9,8.0,7.4,2.4,7.94,6.9,1.4,8.78,7.67,1.9,8.0,7.4,2.4,7.94,6.9
-Cade Otton (TB),Cade Otton,TE,TB,Plays this week,21.5,3,1.4,8.78,7.67,1.9,8.0,7.4,2.3,7.94,6.9,1.4,8.78,7.67,1.9,8.0,7.4,2.3,7.94,6.9
-Quentin Johnston (LAC),Quentin Johnston,WR,LAC,Plays this week,19.0,3,1.3,11.67,7.78,1.9,10.38,6.97,2.7,9.43,6.1,1.0,11.67,8.43,1.5,10.38,7.56,2.3,9.43,6.74
-Tommy DeVito (NE),Tommy DeVito,QB,NE,Plays this week,32.7,3,0.9,16.54,14.36,1.7,15.87,12.6,3.1,15.71,10.49,2.2,14.36,12.34,9.5,12.6,5.49,15.7,10.49,2.08
-Mason Rudolph (PIT),Mason Rudolph,QB,PIT,Plays this week,34.0,3,0.9,16.54,14.36,1.7,15.87,12.6,3.3,15.71,10.49,2.3,14.36,12.34,9.9,12.6,5.49,16.2,10.49,2.08
-Josh Cameron (JAX),Josh Cameron,WR,JAX,Plays this week,20.8,3,1.0,11.67,7.78,1.7,10.38,6.97,2.6,9.43,6.1,0.7,11.67,8.43,1.3,10.38,7.56,2.0,9.43,6.74
-Devin Singletary (NYG),Devin Singletary,RB,NYG,Plays this week,8.3,3,0.7,11.63,5.11,1.7,10.39,3.15,2.3,9.36,2.4,0.5,11.63,5.84,1.0,10.39,4.36,2.0,9.36,2.81
-Kayshon Boutte (HOU),Kayshon Boutte,WR,HOU,Not projected this week,12.1,2,1.1,11.67,7.78,1.6,10.38,6.97,2.2,9.43,6.1,0.9,11.67,8.43,1.4,10.38,7.56,1.9,9.43,6.74
-Antonio Williams (WAS),Antonio Williams,WR,WAS,Plays this week,19.8,3,1.0,11.67,7.78,1.6,10.38,6.97,2.5,9.43,6.1,0.7,11.67,8.43,1.3,10.38,7.56,2.0,9.43,6.74
-Tank Bigsby (PHI),Tank Bigsby,RB,PHI,Plays this week,7.8,3,0.6,11.63,5.11,1.5,10.39,3.15,2.0,9.36,2.4,0.4,11.63,5.84,0.8,10.39,4.36,1.7,9.36,2.81
-Lamar Jackson (BAL),Lamar Jackson,QB,BAL,IR / reserve,15.3,2,1.1,16.54,14.36,1.5,15.87,12.6,2.2,15.71,10.49,1.8,14.36,12.34,5.2,12.6,5.49,8.3,10.49,2.08
-Malik Washington (MIA),Malik Washington,WR,MIA,IR / reserve,4.0,2,1.1,11.67,7.78,1.5,10.38,6.97,1.8,9.43,6.1,1.0,11.67,8.43,1.3,10.38,7.56,1.6,9.43,6.74
-AJ Barner (SEA),AJ Barner,TE,SEA,Plays this week,21.5,3,1.1,8.78,7.67,1.5,8.0,7.4,1.9,7.94,6.9,1.1,8.78,7.67,1.5,8.0,7.4,1.9,7.94,6.9
-Kalif Raymond (CHI),Kalif Raymond,WR,CHI,Plays this week,18.7,3,1.0,11.67,7.78,1.5,10.38,6.97,2.3,9.43,6.1,0.7,11.67,8.43,1.2,10.38,7.56,1.8,9.43,6.74
-Xavier Worthy (KC),Xavier Worthy,WR,KC,Plays this week,19.4,3,1.0,11.67,7.78,1.5,10.38,6.97,2.4,9.43,6.1,0.7,11.67,8.43,1.2,10.38,7.56,1.9,9.43,6.74
-Greg Dulcich (MIA),Greg Dulcich,TE,MIA,Plays this week,20.3,3,1.0,8.78,7.67,1.4,8.0,7.4,1.7,7.94,6.9,1.0,8.78,7.67,1.4,8.0,7.4,1.7,7.94,6.9
-Chris Bell (MIA),Chris Bell,WR,MIA,Plays this week,18.3,3,0.9,11.67,7.78,1.4,10.38,6.97,2.2,9.43,6.1,0.7,11.67,8.43,1.1,10.38,7.56,1.7,9.43,6.74
-Isiah Pacheco (DET),Isiah Pacheco,RB,DET,Plays this week,7.5,3,0.5,11.63,5.11,1.4,10.39,3.15,1.9,9.36,2.4,0.3,11.63,5.84,0.8,10.39,4.36,1.6,9.36,2.81
-Jerry Jeudy (CLE),Jerry Jeudy,WR,CLE,Plays this week,18.1,3,0.9,11.67,7.78,1.4,10.38,6.97,2.1,9.43,6.1,0.6,11.67,8.43,1.1,10.38,7.56,1.7,9.43,6.74
-Dallas Goedert (PHI),Dallas Goedert,TE,PHI,Plays this week,20.7,3,1.0,8.78,7.67,1.4,8.0,7.4,1.7,7.94,6.9,1.0,8.78,7.67,1.4,8.0,7.4,1.7,7.94,6.9
-Chris Brooks (GB),Chris Brooks,RB,GB,Plays this week,9.4,3,0.3,11.63,5.11,1.3,10.39,3.15,2.0,9.36,2.4,0.2,11.63,5.84,0.6,10.39,4.36,1.6,9.36,2.81
-Cooper Kupp (SEA),Cooper Kupp,WR,SEA,Plays this week,17.8,3,0.8,11.67,7.78,1.3,10.38,6.97,2.0,9.43,6.1,0.6,11.67,8.43,1.0,10.38,7.56,1.6,9.43,6.74
-Rashod Bateman (BAL),Rashod Bateman,WR,BAL,Plays this week,17.7,3,0.8,11.67,7.78,1.3,10.38,6.97,2.0,9.43,6.1,0.6,11.67,8.43,1.0,10.38,7.56,1.6,9.43,6.74
-Jack Bech (LV),Jack Bech,WR,LV,Plays this week,18.1,3,0.7,11.67,7.78,1.2,10.38,6.97,1.9,9.43,6.1,0.5,11.67,8.43,0.9,10.38,7.56,1.4,9.43,6.74
-Raheim Sanders (CLE),Raheim Sanders,RB,CLE,Plays this week,7.2,3,0.4,11.63,5.11,1.2,10.39,3.15,1.7,9.36,2.4,0.2,11.63,5.84,0.6,10.39,4.36,1.4,9.36,2.81
-Kaleb Johnson (GB),Kaleb Johnson,RB,GB,Plays this week,7.2,3,0.4,11.63,5.11,1.2,10.39,3.15,1.7,9.36,2.4,0.2,11.63,5.84,0.6,10.39,4.36,1.4,9.36,2.81
-Juwan Johnson (NO),Juwan Johnson,TE,NO,Plays this week,18.5,3,0.8,8.78,7.67,1.2,8.0,7.4,1.4,7.94,6.9,0.8,8.78,7.67,1.2,8.0,7.4,1.4,7.94,6.9
-Mason Taylor (NYJ),Mason Taylor,TE,NYJ,Plays this week,19.2,3,0.8,8.78,7.67,1.1,8.0,7.4,1.4,7.94,6.9,0.8,8.78,7.67,1.1,8.0,7.4,1.4,7.94,6.9
-Joe Milton III (PHI),Joe Milton III,QB,PHI,Plays this week,31.5,3,0.5,16.54,14.36,1.1,15.87,12.6,2.4,15.71,10.49,1.5,14.36,12.34,8.2,12.6,5.49,14.0,10.49,2.08
-Treylon Burks (WAS),Treylon Burks,WR,WAS,Plays this week,19.3,3,0.6,11.67,7.78,1.1,10.38,6.97,1.8,9.43,6.1,0.4,11.67,8.43,0.7,10.38,7.56,1.3,9.43,6.74
-Mike Gesicki (CIN),Mike Gesicki,TE,CIN,Plays this week,20.5,3,0.7,8.78,7.67,1.0,8.0,7.4,1.4,7.94,6.9,0.7,8.78,7.67,1.0,8.0,7.4,1.4,7.94,6.9
-Drake Maye (NE),Drake Maye,QB,NE,Not projected this week,16.1,2,0.6,16.54,14.36,1.0,15.87,12.6,1.5,15.71,10.49,1.2,14.36,12.34,4.5,12.6,5.49,7.6,10.49,2.08
-Michael Pittman (PIT),Michael Pittman,WR,PIT,Plays this week,17.3,3,0.6,11.67,7.78,1.0,10.38,6.97,1.7,9.43,6.1,0.4,11.67,8.43,0.8,10.38,7.56,1.3,9.43,6.74
-Ray Davis (BUF),Ray Davis,RB,BUF,Plays this week,8.4,3,0.1,11.63,5.11,0.9,10.39,3.15,1.4,9.36,2.4,0.1,11.63,5.84,0.3,10.39,4.36,1.1,9.36,2.81
-Ameer Abdullah (JAX),Ameer Abdullah,RB,JAX,Plays this week,5.5,3,0.3,11.63,5.11,0.9,10.39,3.15,1.3,9.36,2.4,0.2,11.63,5.84,0.4,10.39,4.36,1.1,9.36,2.81
-Keon Coleman (BUF),Keon Coleman,WR,BUF,Plays this week,15.9,3,0.5,11.67,7.78,0.9,10.38,6.97,1.4,9.43,6.1,0.4,11.67,8.43,0.7,10.38,7.56,1.1,9.43,6.74
-Jahan Dotson (ATL),Jahan Dotson,WR,ATL,Plays this week,16.8,3,0.5,11.67,7.78,0.9,10.38,6.97,1.4,9.43,6.1,0.3,11.67,8.43,0.6,10.38,7.56,1.1,9.43,6.74
-Kaytron Allen (MIA),Kaytron Allen,RB,MIA,Plays this week,6.9,3,0.2,11.63,5.11,0.9,10.39,3.15,1.4,9.36,2.4,0.1,11.63,5.84,0.4,10.39,4.36,1.1,9.36,2.81
-Chimere Dike (TEN),Chimere Dike,WR,TEN,IR / reserve,3.5,2,0.5,11.67,7.78,0.8,10.38,6.97,1.0,9.43,6.1,0.5,11.67,8.43,0.7,10.38,7.56,0.9,9.43,6.74
-Sean Tucker (TB),Sean Tucker,RB,TB,Plays this week,8.7,3,0.1,11.63,5.11,0.8,10.39,3.15,1.4,9.36,2.4,0.0,11.63,5.84,0.3,10.39,4.36,1.1,9.36,2.81
-Carson Beck (ARI),Carson Beck,QB,ARI,Plays this week,28.0,3,0.3,16.54,14.36,0.7,15.87,12.6,1.7,15.71,10.49,1.0,14.36,12.34,6.5,12.6,5.49,11.6,10.49,2.08
-Xavier Legette (CAR),Xavier Legette,WR,CAR,IR / reserve,7.1,2,0.5,11.67,7.78,0.7,10.38,6.97,1.0,9.43,6.1,0.4,11.67,8.43,0.6,10.38,7.56,0.8,9.43,6.74
-Mark Andrews (BAL),Mark Andrews,TE,BAL,Plays this week,19.1,3,0.4,8.78,7.67,0.7,8.0,7.4,1.0,7.94,6.9,0.4,8.78,7.67,0.7,8.0,7.4,1.0,7.94,6.9
-Cyrus Allen (KC),Cyrus Allen,WR,KC,Plays this week,15.0,3,0.3,11.67,7.78,0.6,10.38,6.97,1.0,9.43,6.1,0.2,11.67,8.43,0.4,10.38,7.56,0.7,9.43,6.74
-Nicholas Singleton (TEN),Nicholas Singleton,RB,TEN,Plays this week,5.3,3,0.1,11.63,5.11,0.6,10.39,3.15,1.0,9.36,2.4,0.1,11.63,5.84,0.2,10.39,4.36,0.7,9.36,2.81
-Reggie Virgil (ARI),Reggie Virgil,WR,ARI,Plays this week,16.0,3,0.3,11.67,7.78,0.6,10.38,6.97,1.1,9.43,6.1,0.2,11.67,8.43,0.4,10.38,7.56,0.8,9.43,6.74
-Andy Dalton (ATL),Andy Dalton,QB,ATL,Plays this week,23.9,3,0.3,16.54,14.36,0.6,15.87,12.6,1.2,15.71,10.49,0.7,14.36,12.34,5.3,12.6,5.49,10.2,10.49,2.08
-Dalton Schultz (HOU),Dalton Schultz,TE,HOU,Plays this week,17.6,3,0.4,8.78,7.67,0.6,8.0,7.4,0.8,7.94,6.9,0.4,8.78,7.67,0.6,8.0,7.4,0.8,7.94,6.9
-Darius Cooper (PHI),Darius Cooper,WR,PHI,Plays this week,14.6,3,0.3,11.67,7.78,0.5,10.38,6.97,0.9,9.43,6.1,0.2,11.67,8.43,0.4,10.38,7.56,0.6,9.43,6.74
-Jaydon Blue (PHI),Jaydon Blue,RB,PHI,Not projected this week,3.8,2,0.1,11.63,5.11,0.5,10.39,3.15,0.7,9.36,2.4,0.1,11.63,5.84,0.2,10.39,4.36,0.6,9.36,2.81
-Gunnar Helm (TEN),Gunnar Helm,TE,TEN,Plays this week,17.1,3,0.3,8.78,7.67,0.5,8.0,7.4,0.7,7.94,6.9,0.3,8.78,7.67,0.5,8.0,7.4,0.7,7.94,6.9
-Laquon Treadwell (IND),Laquon Treadwell,WR,IND,Plays this week,16.8,3,0.2,11.67,7.78,0.5,10.38,6.97,0.9,9.43,6.1,0.1,11.67,8.43,0.3,10.38,7.56,0.6,9.43,6.74
-Eli Raridon (NE),Eli Raridon,TE,NE,Plays this week,16.6,3,0.3,8.78,7.67,0.5,8.0,7.4,0.7,7.94,6.9,0.3,8.78,7.67,0.5,8.0,7.4,0.7,7.94,6.9
-Kevin Coleman Jr. (MIA),Kevin Coleman Jr.,WR,MIA,Plays this week,12.5,3,0.2,11.67,7.78,0.4,10.38,6.97,0.7,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.5,9.43,6.74
-Brian Thomas Jr. (JAX),Brian Thomas Jr.,WR,JAX,Plays this week,13.1,3,0.2,11.67,7.78,0.4,10.38,6.97,0.7,9.43,6.1,0.1,11.67,8.43,0.3,10.38,7.56,0.5,9.43,6.74
-Salvon Ahmed (CHI),Salvon Ahmed,RB,CHI,Plays this week,5.1,3,0.0,11.63,5.11,0.4,10.39,3.15,0.7,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.5,9.36,2.81
-Trevor Etienne (CAR),Trevor Etienne,RB,CAR,Plays this week,5.1,3,0.1,11.63,5.11,0.4,10.39,3.15,0.8,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.6,9.36,2.81
-Savion Williams (GB),Savion Williams,WR,GB,Plays this week,14.3,3,0.2,11.67,7.78,0.4,10.38,6.97,0.7,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.5,9.43,6.74
-Ja'Kobi Lane (BAL),Ja'Kobi Lane,WR,BAL,Plays this week,15.4,3,0.2,11.67,7.78,0.4,10.38,6.97,0.8,9.43,6.1,0.1,11.67,8.43,0.3,10.38,7.56,0.6,9.43,6.74
-David Njoku (LAC),David Njoku,TE,LAC,Plays this week,17.0,3,0.3,8.78,7.67,0.4,8.0,7.4,0.6,7.94,6.9,0.3,8.78,7.67,0.4,8.0,7.4,0.6,7.94,6.9
-Emari Demercado (HOU),Emari Demercado,RB,HOU,Plays this week,5.0,3,0.0,11.63,5.11,0.4,10.39,3.15,0.7,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.5,9.36,2.81
-Darnell Mooney (NYG),Darnell Mooney,WR,NYG,Plays this week,13.0,3,0.1,11.67,7.78,0.3,10.38,6.97,0.5,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.3,9.43,6.74
-Robert Henry Jr. (WAS),Robert Henry Jr.,RB,WAS,Not projected this week,1.6,2,0.1,11.63,5.11,0.3,10.39,3.15,0.5,9.36,2.4,0.0,11.63,5.84,0.2,10.39,4.36,0.4,9.36,2.81
-Ronnie Rivers (LA),Ronnie Rivers,RB,LA,Plays this week,2.1,3,0.1,11.63,5.11,0.3,10.39,3.15,0.6,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.4,9.36,2.81
-Jalen McMillan (TB),Jalen McMillan,WR,TB,Plays this week,12.1,3,0.1,11.67,7.78,0.3,10.38,6.97,0.5,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.3,9.43,6.74
-Rashid Shaheed (SEA),Rashid Shaheed,WR,SEA,Plays this week,13.1,3,0.2,11.67,7.78,0.3,10.38,6.97,0.6,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.4,9.43,6.74
-Lan Larison (NE),Lan Larison,RB,NE,Plays this week,2.1,3,0.0,11.63,5.11,0.3,10.39,3.15,0.5,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.4,9.36,2.81
-Jauan Jennings (MIN),Jauan Jennings,WR,MIN,Not projected this week,4.4,2,0.2,11.67,7.78,0.3,10.38,6.97,0.5,9.43,6.1,0.2,11.67,8.43,0.3,10.38,7.56,0.4,9.43,6.74
-Kenyon Sadiq (NYJ),Kenyon Sadiq,TE,NYJ,Plays this week,15.6,3,0.2,8.78,7.67,0.3,8.0,7.4,0.4,7.94,6.9,0.2,8.78,7.67,0.3,8.0,7.4,0.4,7.94,6.9
-Tommy Tremble (CAR),Tommy Tremble,TE,CAR,Plays this week,15.1,3,0.2,8.78,7.67,0.3,8.0,7.4,0.5,7.94,6.9,0.2,8.78,7.67,0.3,8.0,7.4,0.5,7.94,6.9
-DJ Giddens (IND),DJ Giddens,RB,IND,Plays this week,4.5,3,0.0,11.63,5.11,0.3,10.39,3.15,0.6,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.4,9.36,2.81
-Roschon Johnson (CHI),Roschon Johnson,RB,CHI,Plays this week,5.0,3,0.0,11.63,5.11,0.3,10.39,3.15,0.5,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.4,9.36,2.81
-Justin Fields (KC),Justin Fields,QB,KC,Not projected this week,6.6,2,0.1,16.54,14.36,0.2,15.87,12.6,0.4,15.71,10.49,0.3,14.36,12.34,1.6,12.6,5.49,3.5,10.49,2.08
-Jordan James (SF),Jordan James,RB,SF,Plays this week,3.3,3,0.0,11.63,5.11,0.2,10.39,3.15,0.4,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.3,9.36,2.81
-Jam Miller (ATL),Jam Miller,RB,ATL,Plays this week,1.6,3,0.0,11.63,5.11,0.2,10.39,3.15,0.4,9.36,2.4,0.0,11.63,5.84,0.1,10.39,4.36,0.3,9.36,2.81
-Jordan Watkins (SF),Jordan Watkins,WR,SF,Plays this week,11.7,3,0.1,11.67,7.78,0.2,10.38,6.97,0.4,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Jalen Royals (KC),Jalen Royals,WR,KC,IR / reserve,6.9,2,0.1,11.67,7.78,0.2,10.38,6.97,0.4,9.43,6.1,0.1,11.67,8.43,0.2,10.38,7.56,0.3,9.43,6.74
-Evan Hull (ARI),Evan Hull,RB,ARI,Plays this week,2.0,3,0.0,11.63,5.11,0.2,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Theo Johnson (NYG),Theo Johnson,TE,NYG,Not projected this week,6.6,2,0.2,8.78,7.67,0.2,8.0,7.4,0.3,7.94,6.9,0.2,8.78,7.67,0.2,8.0,7.4,0.3,7.94,6.9
-Deshaun Watson (CLE),Deshaun Watson,QB,CLE,IR / reserve,3.4,2,0.1,16.54,14.36,0.2,15.87,12.6,0.4,15.71,10.49,0.3,14.36,12.34,1.5,12.6,5.49,3.0,10.49,2.08
-Drew Lock (SEA),Drew Lock,QB,SEA,IR / reserve,9.8,2,0.1,16.54,14.36,0.2,15.87,12.6,0.4,15.71,10.49,0.3,14.36,12.34,2.0,12.6,5.49,4.3,10.49,2.08
-Jake Ferguson (DAL),Jake Ferguson,TE,DAL,Plays this week,14.5,3,0.1,8.78,7.67,0.2,8.0,7.4,0.3,7.94,6.9,0.1,8.78,7.67,0.2,8.0,7.4,0.3,7.94,6.9
-Simi Fehoko (ARI),Simi Fehoko,WR,ARI,Plays this week,11.6,3,0.0,11.67,7.78,0.1,10.38,6.97,0.2,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Tutu Atwell (LA),Tutu Atwell,WR,LA,Plays this week,9.8,3,0.0,11.67,7.78,0.1,10.38,6.97,0.2,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.1,9.43,6.74
-Jack Endries (CIN),Jack Endries,TE,CIN,Plays this week,13.5,3,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9
-Dohnte Meyers (CIN),Dohnte Meyers,WR,CIN,Plays this week,10.2,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Khalil Herbert (ATL),Khalil Herbert,RB,ATL,Plays this week,3.1,3,0.0,11.63,5.11,0.1,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-DJ Uiagalelei (LAC),DJ Uiagalelei,QB,LAC,Not projected this week,8.4,2,0.0,16.54,14.36,0.1,15.87,12.6,0.2,15.71,10.49,0.1,14.36,12.34,1.4,12.6,5.49,3.4,10.49,2.08
-Jalen Tolbert (MIA),Jalen Tolbert,WR,MIA,Plays this week,8.1,3,0.0,11.67,7.78,0.1,10.38,6.97,0.2,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Mac Jones (SF),Mac Jones,QB,SF,Not projected this week,11.0,2,0.0,16.54,14.36,0.1,15.87,12.6,0.3,15.71,10.49,0.2,14.36,12.34,1.9,12.6,5.49,4.3,10.49,2.08
-Kyle McCord (MIA),Kyle McCord,QB,MIA,Plays this week,13.5,3,0.0,16.54,14.36,0.1,15.87,12.6,0.3,15.71,10.49,0.2,14.36,12.34,2.2,12.6,5.49,5.4,10.49,2.08
-Tez Johnson (TB),Tez Johnson,WR,TB,Plays this week,8.9,3,0.0,11.67,7.78,0.1,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Evan Engram (DEN),Evan Engram,TE,DEN,Plays this week,14.0,3,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9
-Marvin Mims Jr. (DEN),Marvin Mims Jr.,WR,DEN,Plays this week,10.0,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Tahj Brooks (CIN),Tahj Brooks,RB,CIN,Plays this week,3.4,3,0.0,11.63,5.11,0.1,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Tyler Badie (DEN),Tyler Badie,RB,DEN,Plays this week,2.6,3,0.0,11.63,5.11,0.1,10.39,3.15,0.2,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Andrei Iosivas (CIN),Andrei Iosivas,WR,CIN,Plays this week,10.1,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Anthony Tyus III (CAR),Anthony Tyus III,RB,CAR,Plays this week,1.5,3,0.0,11.63,5.11,0.1,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Anthony Gould (IND),Anthony Gould,WR,IND,Plays this week,13.5,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-LeQuint Allen Jr. (JAX),LeQuint Allen Jr.,RB,JAX,Plays this week,4.9,3,0.0,11.63,5.11,0.1,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Jaydn Ott (KC),Jaydn Ott,RB,KC,Plays this week,1.5,3,0.0,11.63,5.11,0.1,10.39,3.15,0.2,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Josh Williams (TB),Josh Williams,RB,TB,Plays this week,2.7,3,0.0,11.63,5.11,0.1,10.39,3.15,0.2,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Calvin Ridley (TEN),Calvin Ridley,WR,TEN,Plays this week,9.4,3,0.0,11.67,7.78,0.1,10.38,6.97,0.2,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Isaac TeSlaa (DET),Isaac TeSlaa,WR,DET,Plays this week,12.6,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Max Hurleman (PIT),Max Hurleman,WR,PIT,Plays this week,7.2,3,0.0,11.67,7.78,0.1,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Velus Jones Jr. (SEA),Velus Jones Jr.,RB,SEA,Plays this week,2.2,3,0.0,11.63,5.11,0.1,10.39,3.15,0.2,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Tory Horton (SEA),Tory Horton,WR,SEA,Plays this week,7.3,3,0.0,11.67,7.78,0.1,10.38,6.97,0.2,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Darnell Washington (PIT),Darnell Washington,TE,PIT,Plays this week,13.7,3,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9
-Isaiah Davis (NYJ),Isaiah Davis,RB,NYJ,Plays this week,3.5,3,0.0,11.63,5.11,0.1,10.39,3.15,0.3,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.2,9.36,2.81
-Travis Homer (PIT),Travis Homer,RB,PIT,Not projected this week,1.5,2,0.0,11.63,5.11,0.1,10.39,3.15,0.2,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Cade Klubnik (NYJ),Cade Klubnik,QB,NYJ,Not projected this week,8.8,2,0.0,16.54,14.36,0.1,15.87,12.6,0.2,15.71,10.49,0.1,14.36,12.34,1.3,12.6,5.49,3.4,10.49,2.08
-Demarcus Robinson (SF),Demarcus Robinson,WR,SF,Plays this week,8.3,3,0.0,11.67,7.78,0.1,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Davis Allen (LA),Davis Allen,TE,LA,IR / reserve,3.7,2,0.1,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9,0.1,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9
-Zachariah Branch (ATL),Zachariah Branch,WR,ATL,Plays this week,10.7,3,0.0,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.1,9.43,6.74
-Colston Loveland (CHI),Colston Loveland,TE,CHI,Not projected this week,8.8,2,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.1,8.0,7.4,0.1,7.94,6.9
-Carson Wentz (MIN),Carson Wentz,QB,MIN,Not projected this week,6.1,2,0.0,16.54,14.36,0.1,15.87,12.6,0.2,15.71,10.49,0.1,14.36,12.34,1.2,12.6,5.49,2.9,10.49,2.08
-Jalen Nailor (LV),Jalen Nailor,WR,LV,Plays this week,11.4,3,0.1,11.67,7.78,0.1,10.38,6.97,0.3,9.43,6.1,0.0,11.67,8.43,0.1,10.38,7.56,0.2,9.43,6.74
-Dareke Young (LV),Dareke Young,WR,LV,Plays this week,1.8,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Ian Thomas (LV),Ian Thomas,TE,LV,Plays this week,3.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-KeAndre Lambert-Smith (LAC),KeAndre Lambert-Smith,WR,LAC,Plays this week,3.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Efton Chism III (NE),Efton Chism III,WR,NE,Plays this week,9.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Cameron Latu (NE),Cameron Latu,TE,NE,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jeshaun Jones (MIN),Jeshaun Jones,WR,MIN,Plays this week,1.4,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Gavin Bartholomew (MIN),Gavin Bartholomew,TE,MIN,Plays this week,3.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Ben Yurosek (MIN),Ben Yurosek,TE,MIN,Plays this week,4.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Tai Felton (MIN),Tai Felton,WR,MIN,Plays this week,7.3,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-DeeJay Dallas (MIN),DeeJay Dallas,RB,MIN,Plays this week,2.2,3,0.0,11.63,5.11,0.0,10.39,3.15,0.1,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Cody White (MIN),Cody White,WR,MIN,Plays this week,2.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Marlin Klein (HOU),Marlin Klein,TE,HOU,Plays this week,10.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Cade Stover (HOU),Cade Stover,TE,HOU,Plays this week,1.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Nikko Remigio (HOU),Nikko Remigio,WR,HOU,Plays this week,1.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-J. Michael Sturdivant (GB),J. Michael Sturdivant,WR,GB,Plays this week,2.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-David Montgomery (HOU),David Montgomery,RB,HOU,IR / reserve,0.0,2,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Michael Penix Jr. (ATL),Michael Penix Jr.,QB,ATL,IR / reserve,0.0,2,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.0,12.6,5.49,0.0,10.49,2.08
-CJ Donaldson (NO),CJ Donaldson,RB,NO,IR / reserve,0.0,2,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Seydou Traore (MIA),Seydou Traore,TE,MIA,IR / reserve,2.0,2,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Myles Price (MIN),Myles Price,WR,MIN,Not projected this week,3.3,2,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Kyle Allen (BUF),Kyle Allen,QB,BUF,Not projected this week,2.1,2,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.4,12.6,5.49,1.4,10.49,2.08
-Tyrod Taylor (GB),Tyrod Taylor,QB,GB,Not projected this week,5.4,2,0.0,16.54,14.36,0.0,15.87,12.6,0.1,15.71,10.49,0.0,14.36,12.34,0.8,12.6,5.49,2.3,10.49,2.08
-Stephen Carlson (CHI),Stephen Carlson,TE,CHI,Not projected this week,0.0,2,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Tucker Kraft (GB),Tucker Kraft,TE,GB,Not projected this week,0.0,2,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Rasheen Ali (BAL),Rasheen Ali,RB,BAL,Plays this week,1.4,3,0.0,11.63,5.11,0.0,10.39,3.15,0.1,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.1,9.36,2.81
-Devontez Walker (BAL),Devontez Walker,WR,BAL,Plays this week,4.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Olamide Zaccheaus (ATL),Olamide Zaccheaus,WR,ATL,Plays this week,6.9,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Chris Blair (ATL),Chris Blair,WR,ATL,Plays this week,2.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Kenny Gainwell (TB),Kenny Gainwell,RB,TB,IR / reserve,0.0,2,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Luke McCaffrey (WAS),Luke McCaffrey,WR,WAS,IR / reserve,0.0,2,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Tyler Shough (NO),Tyler Shough,QB,NO,Not projected this week,0.0,2,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.0,12.6,5.49,0.0,10.49,2.08
-Jadarian Price (SEA),Jadarian Price,RB,SEA,IR / reserve,0.0,2,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Joshua Dobbs (DET),Joshua Dobbs,QB,DET,Not projected this week,2.7,2,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.4,12.6,5.49,1.5,10.49,2.08
-Tanner McKee (PHI),Tanner McKee,QB,PHI,Plays this week,4.8,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.2,12.6,5.49,1.5,10.49,2.08
-Britain Covey (PHI),Britain Covey,WR,PHI,Plays this week,1.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Grant Calcaterra (PHI),Grant Calcaterra,TE,PHI,Plays this week,1.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Elijah Moore (PHI),Elijah Moore,WR,PHI,Plays this week,2.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Johnny Mundt (PHI),Johnny Mundt,TE,PHI,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Zach Ertz (PHI),Zach Ertz,TE,PHI,Plays this week,7.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Isaiah Williams (NYJ),Isaiah Williams,WR,NYJ,Plays this week,2.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Jeremy Ruckert (NYJ),Jeremy Ruckert,TE,NYJ,Plays this week,2.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Greg Dortch (BUF),Greg Dortch,WR,BUF,Plays this week,1.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Eli Stowers (PHI),Eli Stowers,TE,PHI,Plays this week,8.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Luke Farrell (SF),Luke Farrell,TE,SF,Plays this week,5.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Brayden Willis (SF),Brayden Willis,TE,SF,Plays this week,0.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jalen Milroe (SEA),Jalen Milroe,QB,SEA,Plays this week,2.7,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.2,12.6,5.49,1.3,10.49,2.08
-Nick Kallerup (SEA),Nick Kallerup,TE,SEA,Plays this week,2.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Irvin Charles (SEA),Irvin Charles,WR,SEA,Plays this week,1.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Eric Saubert (SEA),Eric Saubert,TE,SEA,Plays this week,4.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Robert Tonyan (PIT),Robert Tonyan,TE,PIT,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Roman Wilson (PIT),Roman Wilson,WR,PIT,Plays this week,4.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Lew Nichols III (PIT),Lew Nichols III,RB,PIT,Plays this week,1.0,3,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Xavier Gipson (NYG),Xavier Gipson,WR,NYG,Plays this week,2.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Ko Kieft (TB),Ko Kieft,TE,TB,Plays this week,0.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Nate Adkins (DEN),Nate Adkins,TE,DEN,Plays this week,5.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Nick Muse (ATL),Nick Muse,TE,ATL,Plays this week,0.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Xavier Restrepo (TEN),Xavier Restrepo,WR,TEN,Plays this week,5.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-David Martin-Robinson (TEN),David Martin-Robinson,TE,TEN,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Daniel Bellinger (TEN),Daniel Bellinger,TE,TEN,Plays this week,8.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Julius Chestnut (TEN),Julius Chestnut,RB,TEN,Plays this week,0.9,3,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Kylen Granson (TEN),Kylen Granson,TE,TEN,Plays this week,1.8,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Bauer Sharp (TB),Bauer Sharp,TE,TB,Plays this week,3.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Sam Roush (CHI),Sam Roush,TE,CHI,Plays this week,15.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.1,7.94,6.9
-Tyler Conklin (DET),Tyler Conklin,TE,DET,Plays this week,2.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Brock Wright (DET),Brock Wright,TE,DET,Plays this week,4.5,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jacob Saylors (DET),Jacob Saylors,RB,DET,Plays this week,1.1,3,0.0,11.63,5.11,0.0,10.39,3.15,0.1,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Tay Martin (DET),Tay Martin,WR,DET,Plays this week,1.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Bo Melton (GB),Bo Melton,WR,GB,Plays this week,4.2,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Pharaoh Brown (IND),Pharaoh Brown,TE,IND,Plays this week,2.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Ashton Dulin (IND),Ashton Dulin,WR,IND,Plays this week,5.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Quez Watkins (IND),Quez Watkins,WR,IND,Plays this week,3.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Andrew Armstrong (KC),Andrew Armstrong,WR,KC,Plays this week,1.8,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Jake Briningstool (KC),Jake Briningstool,TE,KC,Plays this week,1.8,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Noah Gray (KC),Noah Gray,TE,KC,Plays this week,9.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Tanner Koziol (JAX),Tanner Koziol,TE,JAX,Plays this week,3.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Quintin Morris (JAX),Quintin Morris,TE,JAX,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Nate Boerkircher (JAX),Nate Boerkircher,TE,JAX,Plays this week,9.8,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Austin Trammell (JAX),Austin Trammell,WR,JAX,Plays this week,1.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Xavier Smith (LA),Xavier Smith,WR,LA,Plays this week,5.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Jahdae Walker (CHI),Jahdae Walker,WR,CHI,Plays this week,1.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Skyy Moore (GB),Skyy Moore,WR,GB,Plays this week,1.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-DeAndre Carter (DET),DeAndre Carter,WR,DET,Plays this week,1.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Jarrett Stidham (DEN),Jarrett Stidham,QB,DEN,Plays this week,1.8,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.1,12.6,5.49,0.8,10.49,2.08
-KaVontae Turpin (DAL),KaVontae Turpin,WR,DAL,Plays this week,4.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Isaiah Bond (CLE),Isaiah Bond,WR,CLE,Plays this week,5.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Mitchell Tinsley (CIN),Mitchell Tinsley,WR,CIN,Plays this week,1.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Joe Flacco (CIN),Joe Flacco,QB,CIN,Plays this week,5.4,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.2,12.6,5.49,1.5,10.49,2.08
-John FitzPatrick (KC),John FitzPatrick,TE,KC,Plays this week,1.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Kameron Johnson (TB),Kameron Johnson,WR,TB,Plays this week,1.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Payne Durham (TB),Payne Durham,TE,TB,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jonnu Smith (GB),Jonnu Smith,TE,GB,Plays this week,11.6,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Deion Burks (IND),Deion Burks,WR,IND,Plays this week,4.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Andrew Ogletree (IND),Andrew Ogletree,TE,IND,Plays this week,3.5,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Troy Franklin (DEN),Troy Franklin,WR,DEN,Plays this week,7.4,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Beaux Collins (ATL),Beaux Collins,WR,ATL,Plays this week,1.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Dyami Brown (WAS),Dyami Brown,WR,WAS,Plays this week,2.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Ben Sinnott (WAS),Ben Sinnott,TE,WAS,Plays this week,7.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Colson Yankoff (WAS),Colson Yankoff,TE,WAS,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-John Bates (WAS),John Bates,TE,WAS,Plays this week,6.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Van Jefferson (WAS),Van Jefferson,WR,WAS,Plays this week,9.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Kene Nwangwu (NYJ),Kene Nwangwu,RB,NYJ,Plays this week,0.9,3,0.0,11.63,5.11,0.0,10.39,3.15,0.1,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Jalin Hyatt (NYG),Jalin Hyatt,WR,NYG,Plays this week,1.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Chris Manhertz (NYG),Chris Manhertz,TE,NYG,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Thomas Fidone II (NYG),Thomas Fidone II,TE,NYG,Plays this week,3.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Zavion Thomas (CHI),Zavion Thomas,WR,CHI,Plays this week,8.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.1,9.43,6.74
-Qadir Ismail (CHI),Qadir Ismail,TE,CHI,Plays this week,3.6,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-John Metchie III (CAR),John Metchie III,WR,CAR,Plays this week,4.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Mitchell Evans (CAR),Mitchell Evans,TE,CAR,Plays this week,12.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.1,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.1,7.94,6.9
-Ja'Tavion Sanders (CAR),Ja'Tavion Sanders,TE,CAR,Plays this week,5.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Brycen Tremayne (CAR),Brycen Tremayne,WR,CAR,Plays this week,6.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Feleipe Franks (CAR),Feleipe Franks,TE,CAR,Plays this week,0.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jackson Hawes (BUF),Jackson Hawes,TE,BUF,Plays this week,2.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Keleki Latu (BUF),Keleki Latu,TE,BUF,Plays this week,2.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Tyrell Shavers (BUF),Tyrell Shavers,WR,BUF,Plays this week,3.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Colbie Young (CIN),Colbie Young,WR,CIN,Plays this week,7.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Adam Trautman (DEN),Adam Trautman,TE,DEN,Plays this week,5.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-James Mitchell (DAL),James Mitchell,TE,DAL,Plays this week,1.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Camden Brown (DAL),Camden Brown,WR,DAL,Plays this week,1.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Brevyn Spann-Ford (DAL),Brevyn Spann-Ford,TE,DAL,Plays this week,11.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Luke Schoonmaker (DAL),Luke Schoonmaker,TE,DAL,Plays this week,2.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Sam Howell (DAL),Sam Howell,QB,DAL,Plays this week,4.0,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.4,12.6,5.49,1.7,10.49,2.08
-Carsen Ryan (CLE),Carsen Ryan,TE,CLE,Plays this week,1.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Malachi Corley (CLE),Malachi Corley,WR,CLE,Plays this week,2.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Blake Whiteheart (CLE),Blake Whiteheart,TE,CLE,Plays this week,3.8,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Zaire Mitchell-Paden (CLE),Zaire Mitchell-Paden,TE,CLE,Plays this week,0.9,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Tylan Wallace (CLE),Tylan Wallace,WR,CLE,Plays this week,2.9,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Cam Grandy (CIN),Cam Grandy,TE,CIN,Plays this week,1.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jalen Reagor (MIA),Jalen Reagor,WR,MIA,Plays this week,1.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Behren Morton (NE),Behren Morton,QB,NE,Not projected this week,2.8,2,0.0,16.54,14.36,0.0,15.87,12.6,0.1,15.71,10.49,0.1,14.36,12.34,0.7,12.6,5.49,1.9,10.49,2.08
-Charlie Kolar (LAC),Charlie Kolar,TE,LAC,Plays this week,10.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Charlie Woerner (ATL),Charlie Woerner,TE,ATL,Plays this week,4.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Austin Hooper (ATL),Austin Hooper,TE,ATL,Plays this week,4.6,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Teagan Quitoriano (ARI),Teagan Quitoriano,TE,ARI,Plays this week,2.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Ke'Shawn Williams (ARI),Ke'Shawn Williams,WR,ARI,Plays this week,1.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Kedon Slovis (ARI),Kedon Slovis,QB,ARI,Plays this week,18.2,3,0.0,16.54,14.36,0.0,15.87,12.6,0.2,15.71,10.49,0.0,14.36,12.34,2.3,12.6,5.49,6.3,10.49,2.08
-Kaden Wetjen (PIT),Kaden Wetjen,WR,PIT,Not projected this week,2.0,2,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Jacob Cowing (SF),Jacob Cowing,WR,SF,Plays this week,1.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Malik McClain (NYJ),Malik McClain,WR,NYJ,Plays this week,0.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Tim Patrick (NYJ),Tim Patrick,WR,NYJ,Plays this week,1.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Barion Brown (NO),Barion Brown,WR,NO,Plays this week,6.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Bryce Lance (NO),Bryce Lance,WR,NO,Plays this week,6.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Kyle Williams (NE),Kyle Williams,WR,NE,Plays this week,7.7,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Carter Runyon (LV),Carter Runyon,TE,LV,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Malik Benson (LV),Malik Benson,WR,LV,Plays this week,5.4,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Skyler Bell (BUF),Skyler Bell,WR,BUF,Plays this week,5.4,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Brennan Presley (LA),Brennan Presley,WR,LA,Plays this week,1.0,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-C.J. Williams (JAX),C.J. Williams,WR,JAX,Plays this week,1.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Drew Sample (CIN),Drew Sample,TE,CIN,Plays this week,5.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Dawson Knox (BUF),Dawson Knox,TE,BUF,Plays this week,8.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Max Klare (LA),Max Klare,TE,LA,Plays this week,12.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-CJ Daniels (LA),CJ Daniels,WR,LA,Plays this week,8.6,3,0.0,11.67,7.78,0.0,10.38,6.97,0.1,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Oronde Gadsden II (LAC),Oronde Gadsden II,TE,LAC,Plays this week,9.1,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jack Stoll (LA),Jack Stoll,TE,LA,Plays this week,1.0,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Will Kacmarek (MIA),Will Kacmarek,TE,MIA,Plays this week,7.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Derius Davis (LAC),Derius Davis,WR,LAC,Plays this week,2.1,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Cedric Tillman (NO),Cedric Tillman,WR,NO,Plays this week,5.5,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Oscar Delp (NO),Oscar Delp,TE,NO,Plays this week,6.4,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Elijah Higgins (ARI),Elijah Higgins,TE,ARI,Plays this week,5.6,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Marcus Mariota (WAS),Marcus Mariota,QB,WAS,Plays this week,6.2,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.4,12.6,5.49,1.9,10.49,2.08
-Mark Redman (GB),Mark Redman,TE,GB,Plays this week,4.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Foster Moreau (HOU),Foster Moreau,TE,HOU,Plays this week,4.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Hunter Long (ARI),Hunter Long,TE,ARI,Plays this week,3.6,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Nick Vannett (BAL),Nick Vannett,TE,BAL,Plays this week,1.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Josh Cuevas (BAL),Josh Cuevas,TE,BAL,Plays this week,10.3,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Matthew Hibner (BAL),Matthew Hibner,TE,BAL,Plays this week,5.7,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Elijah Sarratt (BAL),Elijah Sarratt,WR,BAL,Plays this week,6.8,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Gage Larvadain (BAL),Gage Larvadain,WR,BAL,Plays this week,1.3,3,0.0,11.67,7.78,0.0,10.38,6.97,0.0,9.43,6.1,0.0,11.67,8.43,0.0,10.38,7.56,0.0,9.43,6.74
-Aidan O'Connell (LV),Aidan O'Connell,QB,LV,Plays this week,3.3,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.1,12.6,5.49,1.1,10.49,2.08
-Josh Johnson (ARI),Josh Johnson,QB,ARI,Plays this week,5.4,3,0.0,16.54,14.36,0.0,15.87,12.6,0.0,15.71,10.49,0.0,14.36,12.34,0.4,12.6,5.49,1.9,10.49,2.08
-Dylan Laube (LV),Dylan Laube,RB,LV,Plays this week,1.2,3,0.0,11.63,5.11,0.0,10.39,3.15,0.0,9.36,2.4,0.0,11.63,5.84,0.0,10.39,4.36,0.0,9.36,2.81
-Noah Fant (NO),Noah Fant,TE,NO,Plays this week,13.2,3,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9,0.0,8.78,7.67,0.0,8.0,7.4,0.0,7.94,6.9
-Jameis Winston (NYG),Jameis Winston,QB,NYG,Plays this week,8.8,3,0.0,16.54,14.36,0.0,15.87,12.6,0.1,15.71,10.49,0.0,14.36,12.34,1.0,12.6,5.49,3.2,10.49,2.08
+Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,Plays this week,63.5,3,32.1,11.51,5.13,36.5,10.38,3.04,39.2,9.24,2.29,31.2,11.51,5.77,34.5,10.38,4.42,38.5,9.24,2.75
+Jaxon Smith-Njigba (SEA),Jaxon Smith-Njigba,WR,SEA,Plays this week,63.2,3,32.8,11.48,7.86,35.8,10.36,6.87,37.9,9.55,6.28,32.1,11.48,8.33,34.8,10.36,7.57,37.1,9.55,6.76
+Kenneth Walker III (KC),Kenneth Walker III,RB,KC,Plays this week,60.8,3,30.5,11.51,5.13,35.2,10.38,3.04,37.9,9.24,2.29,29.5,11.51,5.77,33.1,10.38,4.42,37.2,9.24,2.75
+Bucky Irving (TB),Bucky Irving,RB,TB,Plays this week,57.1,3,29.3,11.51,5.13,34.0,10.38,3.04,36.7,9.24,2.29,28.4,11.51,5.77,31.9,10.38,4.42,36.1,9.24,2.75
+Christian McCaffrey (SF),Christian McCaffrey,RB,SF,Plays this week,59.8,3,28.6,11.51,5.13,32.9,10.38,3.04,35.4,9.24,2.29,27.7,11.51,5.77,30.9,10.38,4.42,34.8,9.24,2.75
+Chuba Hubbard (CAR),Chuba Hubbard,RB,CAR,Plays this week,54.5,3,27.4,11.51,5.13,32.0,10.38,3.04,34.8,9.24,2.29,26.4,11.51,5.77,30.0,10.38,4.42,34.1,9.24,2.75
+Jonah Coleman (DEN),Jonah Coleman,RB,DEN,Plays this week,51.9,3,25.2,11.51,5.13,29.9,10.38,3.04,32.6,9.24,2.29,24.3,11.51,5.77,27.8,10.38,4.42,31.9,9.24,2.75
+Jonathan Taylor (IND),Jonathan Taylor,RB,IND,Plays this week,52.1,3,25.1,11.51,5.13,29.6,10.38,3.04,32.2,9.24,2.29,24.2,11.51,5.77,27.6,10.38,4.42,31.5,9.24,2.75
+Ja'Marr Chase (CIN),Ja'Marr Chase,WR,CIN,Plays this week,58.6,3,26.1,11.48,7.86,29.0,10.36,6.87,30.9,9.55,6.28,25.4,11.48,8.33,28.0,10.36,7.57,30.2,9.55,6.76
+Bijan Robinson (ATL),Bijan Robinson,RB,ATL,Plays this week,54.8,3,24.0,11.51,5.13,28.2,10.38,3.04,30.6,9.24,2.29,23.1,11.51,5.77,26.2,10.38,4.42,29.9,9.24,2.75
+James Cook (BUF),James Cook,RB,BUF,Plays this week,53.7,3,23.3,11.51,5.13,27.7,10.38,3.04,30.2,9.24,2.29,22.4,11.51,5.77,25.7,10.38,4.42,29.5,9.24,2.75
+Justin Jefferson (MIN),Justin Jefferson,WR,MIN,Plays this week,54.3,3,24.1,11.48,7.86,27.1,10.36,6.87,29.2,9.55,6.28,23.4,11.48,8.33,26.1,10.36,7.57,28.4,9.55,6.76
+Tony Pollard (TEN),Tony Pollard,RB,TEN,Plays this week,47.9,3,21.5,11.51,5.13,26.1,10.38,3.04,28.7,9.24,2.29,20.6,11.51,5.77,24.0,10.38,4.42,28.0,9.24,2.75
+Zach Charbonnet (SEA),Zach Charbonnet,RB,SEA,Plays this week,45.5,3,21.3,11.51,5.13,25.9,10.38,3.04,28.7,9.24,2.29,20.3,11.51,5.77,23.9,10.38,4.42,28.0,9.24,2.75
+Blake Corum (LA),Blake Corum,RB,LA,Plays this week,45.1,3,21.1,11.51,5.13,25.7,10.38,3.04,28.4,9.24,2.29,20.1,11.51,5.77,23.6,10.38,4.42,27.7,9.24,2.75
+CeeDee Lamb (DAL),CeeDee Lamb,WR,DAL,Plays this week,55.3,3,22.8,11.48,7.86,25.6,10.36,6.87,27.5,9.55,6.28,22.1,11.48,8.33,24.6,10.36,7.57,26.8,9.55,6.76
+Amon-Ra St. Brown (DET),Amon-Ra St. Brown,WR,DET,Plays this week,52.2,3,20.6,11.48,7.86,23.4,10.36,6.87,25.2,9.55,6.28,20.0,11.48,8.33,22.4,10.36,7.57,24.6,9.55,6.76
+Javonte Williams (DAL),Javonte Williams,RB,DAL,Plays this week,43.5,3,17.6,11.51,5.13,21.9,10.38,3.04,24.4,9.24,2.29,16.6,11.51,5.77,19.8,10.38,4.42,23.7,9.24,2.75
+D'Andre Swift (CHI),D'Andre Swift,RB,CHI,Plays this week,42.1,3,17.4,11.51,5.13,21.7,10.38,3.04,24.2,9.24,2.29,16.5,11.51,5.77,19.7,10.38,4.42,23.6,9.24,2.75
+Matthew Golden (GB),Matthew Golden,WR,GB,Plays this week,48.3,3,18.1,11.48,7.86,21.0,10.36,6.87,23.0,9.55,6.28,17.4,11.48,8.33,20.0,10.36,7.57,22.3,9.55,6.76
+Drake London (ATL),Drake London,WR,ATL,Plays this week,46.5,3,17.6,11.48,7.86,20.5,10.36,6.87,22.4,9.55,6.28,17.0,11.48,8.33,19.5,10.36,7.57,21.7,9.55,6.76
+Josh Jacobs (GB),Josh Jacobs,RB,GB,Plays this week,42.0,3,15.7,11.51,5.13,19.8,10.38,3.04,22.2,9.24,2.29,14.8,11.51,5.77,17.8,10.38,4.42,21.5,9.24,2.75
+Trey McBride (ARI),Trey McBride,TE,ARI,Plays this week,43.9,3,18.1,8.76,7.74,19.7,8.15,7.24,20.7,7.82,6.83,18.1,8.76,7.74,19.7,8.15,7.24,20.7,7.82,6.83
+Derrick Henry (BAL),Derrick Henry,RB,BAL,Plays this week,38.7,3,15.4,11.51,5.13,19.4,10.38,3.04,21.6,9.24,2.29,14.6,11.51,5.77,17.4,10.38,4.42,21.0,9.24,2.75
+Bhayshul Tuten (JAX),Bhayshul Tuten,RB,JAX,Plays this week,39.1,3,15.0,11.51,5.13,19.3,10.38,3.04,21.8,9.24,2.29,14.1,11.51,5.77,17.3,10.38,4.42,21.1,9.24,2.75
+Josh Allen (BUF),Josh Allen,QB,BUF,Plays this week,64.5,3,15.2,16.57,14.36,19.2,15.72,11.79,21.0,15.56,10.51,24.9,14.36,8.6,32.5,11.79,5.34,39.0,10.51,1.93
+Christian Watson (GB),Christian Watson,WR,GB,Plays this week,46.2,3,16.2,11.48,7.86,19.0,10.36,6.87,20.9,9.55,6.28,15.6,11.48,8.33,18.0,10.36,7.57,20.2,9.55,6.76
+Tee Higgins (CIN),Tee Higgins,WR,CIN,Plays this week,46.8,3,15.7,11.48,7.86,18.4,10.36,6.87,20.3,9.55,6.28,15.0,11.48,8.33,17.4,10.36,7.57,19.6,9.55,6.76
+Ashton Jeanty (LV),Ashton Jeanty,RB,LV,Plays this week,41.8,3,14.5,11.51,5.13,18.3,10.38,3.04,20.5,9.24,2.29,13.7,11.51,5.77,16.5,10.38,4.42,19.9,9.24,2.75
+Brock Purdy (SF),Brock Purdy,QB,SF,Plays this week,61.7,3,13.5,16.57,14.36,17.8,15.72,11.79,19.7,15.56,10.51,23.9,14.36,8.6,32.0,11.79,5.34,38.8,10.51,1.93
+George Kittle (SF),George Kittle,TE,SF,Plays this week,41.4,3,16.2,8.76,7.74,17.8,8.15,7.24,18.8,7.82,6.83,16.2,8.76,7.74,17.8,8.15,7.24,18.8,7.82,6.83
+Rhamondre Stevenson (NE),Rhamondre Stevenson,RB,NE,Plays this week,36.8,3,13.1,11.51,5.13,17.2,10.38,3.04,19.6,9.24,2.29,12.2,11.51,5.77,15.2,10.38,4.42,18.9,9.24,2.75
+Chase Brown (CIN),Chase Brown,RB,CIN,Plays this week,39.0,3,13.1,11.51,5.13,17.0,10.38,3.04,19.2,9.24,2.29,12.3,11.51,5.77,15.1,10.38,4.42,18.6,9.24,2.75
+Malik Nabers (NYG),Malik Nabers,WR,NYG,Plays this week,44.3,3,14.4,11.48,7.86,16.9,10.36,6.87,18.7,9.55,6.28,13.7,11.48,8.33,16.0,10.36,7.57,18.1,9.55,6.76
+Jaylen Warren (PIT),Jaylen Warren,RB,PIT,Plays this week,38.0,3,12.7,11.51,5.13,16.8,10.38,3.04,19.1,9.24,2.29,11.8,11.51,5.77,14.8,10.38,4.42,18.4,9.24,2.75
+Kyren Williams (LA),Kyren Williams,RB,LA,Plays this week,36.2,3,12.8,11.51,5.13,16.7,10.38,3.04,18.9,9.24,2.29,11.9,11.51,5.77,14.7,10.38,4.42,18.3,9.24,2.75
+George Pickens (DAL),George Pickens,WR,DAL,Plays this week,42.5,3,13.8,11.48,7.86,16.5,10.36,6.87,18.3,9.55,6.28,13.2,11.48,8.33,15.5,10.36,7.57,17.6,9.55,6.76
+Joe Burrow (CIN),Joe Burrow,QB,CIN,Plays this week,61.7,3,12.4,16.57,14.36,16.3,15.72,11.79,18.1,15.56,10.51,21.9,14.36,8.6,29.4,11.79,5.34,35.9,10.51,1.93
+Carnell Tate (TEN),Carnell Tate,WR,TEN,Plays this week,43.4,3,13.8,11.48,7.86,16.3,10.36,6.87,18.1,9.55,6.28,13.2,11.48,8.33,15.4,10.36,7.57,17.4,9.55,6.76
+Breece Hall (NYJ),Breece Hall,RB,NYJ,Plays this week,38.1,3,12.3,11.51,5.13,16.2,10.38,3.04,18.4,9.24,2.29,11.4,11.51,5.77,14.3,10.38,4.42,17.8,9.24,2.75
+Brock Bowers (LV),Brock Bowers,TE,LV,Plays this week,40.0,3,14.4,8.76,7.74,15.9,8.15,7.24,16.9,7.82,6.83,14.4,8.76,7.74,15.9,8.15,7.24,16.9,7.82,6.83
+Travis Etienne (NO),Travis Etienne,RB,NO,Plays this week,34.5,3,11.2,11.51,5.13,15.0,10.38,3.04,17.2,9.24,2.29,10.3,11.51,5.77,13.0,10.38,4.42,16.5,9.24,2.75
+Zay Flowers (BAL),Zay Flowers,WR,BAL,Plays this week,44.4,3,12.6,11.48,7.86,15.0,10.36,6.87,16.7,9.55,6.28,12.0,11.48,8.33,14.1,10.36,7.57,16.1,9.55,6.76
+Cam Skattebo (NYG),Cam Skattebo,RB,NYG,Plays this week,34.6,3,11.0,11.51,5.13,14.8,10.38,3.04,16.9,9.24,2.29,10.2,11.51,5.77,12.9,10.38,4.42,16.2,9.24,2.75
+Parker Washington (JAX),Parker Washington,WR,JAX,Plays this week,40.9,3,12.2,11.48,7.86,14.8,10.36,6.87,16.6,9.55,6.28,11.5,11.48,8.33,13.8,10.36,7.57,15.9,9.55,6.76
+Nico Collins (HOU),Nico Collins,WR,HOU,Plays this week,41.3,3,12.2,11.48,7.86,14.7,10.36,6.87,16.5,9.55,6.28,11.6,11.48,8.33,13.8,10.36,7.57,15.9,9.55,6.76
+Ollie Gordon II (MIA),Ollie Gordon II,RB,MIA,Plays this week,34.0,3,10.7,11.51,5.13,14.6,10.38,3.04,16.8,9.24,2.29,9.8,11.51,5.77,12.6,10.38,4.42,16.1,9.24,2.75
+Chris Olave (NO),Chris Olave,WR,NO,Plays this week,41.3,3,12.2,11.48,7.86,14.6,10.36,6.87,16.3,9.55,6.28,11.6,11.48,8.33,13.7,10.36,7.57,15.7,9.55,6.76
+Garrett Wilson (NYJ),Garrett Wilson,WR,NYJ,Plays this week,39.5,3,11.8,11.48,7.86,14.2,10.36,6.87,15.9,9.55,6.28,11.1,11.48,8.33,13.3,10.36,7.57,15.3,9.55,6.76
+Omarion Hampton (LAC),Omarion Hampton,RB,LAC,Plays this week,36.6,3,10.4,11.51,5.13,14.2,10.38,3.04,16.3,9.24,2.29,9.6,11.51,5.77,12.3,10.38,4.42,15.7,9.24,2.75
+Tetairoa McMillan (CAR),Tetairoa McMillan,WR,CAR,Plays this week,39.7,3,11.5,11.48,7.86,13.9,10.36,6.87,15.7,9.55,6.28,10.8,11.48,8.33,13.0,10.36,7.57,15.0,9.55,6.76
+Jordan Love (GB),Jordan Love,QB,GB,Plays this week,57.0,3,9.7,16.57,14.36,13.8,15.72,11.79,15.7,15.56,10.51,19.7,14.36,8.6,27.7,11.79,5.34,34.5,10.51,1.93
+Jacory Croskey-Merritt (WAS),Jacory Croskey-Merritt,RB,WAS,Plays this week,33.6,3,9.3,11.51,5.13,13.2,10.38,3.04,15.3,9.24,2.29,8.5,11.51,5.77,11.2,10.38,4.42,14.6,9.24,2.75
+Luther Burden III (CHI),Luther Burden III,WR,CHI,Plays this week,38.0,3,10.2,11.48,7.86,12.7,10.36,6.87,14.4,9.55,6.28,9.6,11.48,8.33,11.7,10.36,7.57,13.7,9.55,6.76
+Mike Evans (SF),Mike Evans,WR,SF,Plays this week,37.4,3,10.0,11.48,7.86,12.4,10.36,6.87,14.2,9.55,6.28,9.4,11.48,8.33,11.5,10.36,7.57,13.5,9.55,6.76
+DeVonta Smith (PHI),DeVonta Smith,WR,PHI,Plays this week,38.0,3,9.8,11.48,7.86,12.2,10.36,6.87,13.9,9.55,6.28,9.2,11.48,8.33,11.3,10.36,7.57,13.2,9.55,6.76
+Isaiah Likely (NYG),Isaiah Likely,TE,NYG,Plays this week,36.3,3,10.6,8.76,7.74,12.1,8.15,7.24,13.0,7.82,6.83,10.6,8.76,7.74,12.1,8.15,7.24,13.0,7.82,6.83
+Aaron Jones (MIN),Aaron Jones,RB,MIN,Plays this week,30.8,3,8.4,11.51,5.13,12.0,10.38,3.04,14.0,9.24,2.29,7.6,11.51,5.77,10.1,10.38,4.42,13.4,9.24,2.75
+DJ Moore (BUF),DJ Moore,WR,BUF,Plays this week,36.8,3,9.5,11.48,7.86,11.9,10.36,6.87,13.7,9.55,6.28,8.9,11.48,8.33,11.0,10.36,7.57,13.0,9.55,6.76
+Rome Odunze (CHI),Rome Odunze,WR,CHI,Plays this week,36.0,3,9.3,11.48,7.86,11.7,10.36,6.87,13.4,9.55,6.28,8.7,11.48,8.33,10.7,10.36,7.57,12.7,9.55,6.76
+Tyler Allgeier (ARI),Tyler Allgeier,RB,ARI,Plays this week,29.9,3,8.0,11.51,5.13,11.6,10.38,3.04,13.6,9.24,2.29,7.1,11.51,5.77,9.6,10.38,4.42,12.9,9.24,2.75
+Quinshon Judkins (CLE),Quinshon Judkins,RB,CLE,Plays this week,31.1,3,8.0,11.51,5.13,11.4,10.38,3.04,13.3,9.24,2.29,7.3,11.51,5.77,9.6,10.38,4.42,12.7,9.24,2.75
+Saquon Barkley (PHI),Saquon Barkley,RB,PHI,Plays this week,30.1,3,7.8,11.51,5.13,11.3,10.38,3.04,13.2,9.24,2.29,7.0,11.51,5.77,9.4,10.38,4.42,12.6,9.24,2.75
+Harold Fannin Jr. (CLE),Harold Fannin Jr.,TE,CLE,Plays this week,34.2,3,9.6,8.76,7.74,11.0,8.15,7.24,12.0,7.82,6.83,9.6,8.76,7.74,11.0,8.15,7.24,12.0,7.82,6.83
+Jeremiyah Love (ARI),Jeremiyah Love,RB,ARI,IR / reserve,22.9,2,8.7,11.51,5.13,11.0,10.38,3.04,12.3,9.24,2.29,8.2,11.51,5.77,9.9,10.38,4.42,11.9,9.24,2.75
+Caleb Williams (CHI),Caleb Williams,QB,CHI,Plays this week,54.0,3,7.3,16.57,14.36,10.9,15.72,11.79,12.6,15.56,10.51,16.2,14.36,8.6,23.4,11.79,5.34,29.9,10.51,1.93
+Jalen Coker (CAR),Jalen Coker,WR,CAR,Plays this week,34.2,3,8.4,11.48,7.86,10.6,10.36,6.87,12.3,9.55,6.28,7.8,11.48,8.33,9.7,10.36,7.57,11.6,9.55,6.76
+Ladd McConkey (LAC),Ladd McConkey,WR,LAC,Plays this week,35.9,3,8.2,11.48,7.86,10.5,10.36,6.87,12.2,9.55,6.28,7.6,11.48,8.33,9.6,10.36,7.57,11.5,9.55,6.76
+Patrick Mahomes (KC),Patrick Mahomes,QB,KC,Plays this week,52.7,3,7.0,16.57,14.36,10.5,15.72,11.79,12.2,15.56,10.51,15.8,14.36,8.6,23.1,11.79,5.34,29.6,10.51,1.93
+Kyle Monangai (CHI),Kyle Monangai,RB,CHI,Plays this week,28.7,3,6.9,11.51,5.13,10.2,10.38,3.04,12.0,9.24,2.29,6.1,11.51,5.77,8.3,10.38,4.42,11.4,9.24,2.75
+Braelon Allen (NYJ),Braelon Allen,RB,NYJ,Plays this week,28.9,3,6.9,11.51,5.13,10.2,10.38,3.04,12.1,9.24,2.29,6.1,11.51,5.77,8.3,10.38,4.42,11.4,9.24,2.75
+Dak Prescott (DAL),Dak Prescott,QB,DAL,Plays this week,51.8,3,6.7,16.57,14.36,10.1,15.72,11.79,11.7,15.56,10.51,15.2,14.36,8.6,22.2,11.79,5.34,28.5,10.51,1.93
+Jayden Daniels (WAS),Jayden Daniels,QB,WAS,Plays this week,51.4,3,6.6,16.57,14.36,9.9,15.72,11.79,11.5,15.56,10.51,15.0,14.36,8.6,21.9,11.79,5.34,28.2,10.51,1.93
+Travis Kelce (KC),Travis Kelce,TE,KC,Plays this week,33.1,3,8.4,8.76,7.74,9.8,8.15,7.24,10.8,7.82,6.83,8.4,8.76,7.74,9.8,8.15,7.24,10.8,7.82,6.83
+Jordan Mason (MIN),Jordan Mason,RB,MIN,Plays this week,25.8,3,6.4,11.51,5.13,9.8,10.38,3.04,11.5,9.24,2.29,5.5,11.51,5.77,7.8,10.38,4.42,10.8,9.24,2.75
+T.J. Hockenson (MIN),T.J. Hockenson,TE,MIN,Plays this week,31.9,3,8.1,8.76,7.74,9.5,8.15,7.24,10.5,7.82,6.83,8.1,8.76,7.74,9.5,8.15,7.24,10.5,7.82,6.83
+KC Concepcion (CLE),KC Concepcion,WR,CLE,Plays this week,34.4,3,7.2,11.48,7.86,9.3,10.36,6.87,10.8,9.55,6.28,6.6,11.48,8.33,8.4,10.36,7.57,10.2,9.55,6.76
+Bryce Young (CAR),Bryce Young,QB,CAR,Plays this week,52.5,3,5.8,16.57,14.36,9.3,15.72,11.79,11.0,15.56,10.51,14.6,14.36,8.6,21.9,11.79,5.34,28.3,10.51,1.93
+RJ Harvey (DEN),RJ Harvey,RB,DEN,Plays this week,27.7,3,6.1,11.51,5.13,9.2,10.38,3.04,10.9,9.24,2.29,5.4,11.51,5.77,7.4,10.38,4.42,10.3,9.24,2.75
+Davante Adams (LA),Davante Adams,WR,LA,IR / reserve,24.5,2,7.8,11.48,7.86,9.1,10.36,6.87,10.1,9.55,6.28,7.4,11.48,8.33,8.6,10.36,7.57,9.7,9.55,6.76
+Jameson Williams (DET),Jameson Williams,WR,DET,Plays this week,37.2,3,6.9,11.48,7.86,9.0,10.36,6.87,10.5,9.55,6.28,6.4,11.48,8.33,8.2,10.36,7.57,9.9,9.55,6.76
+Emeka Egbuka (TB),Emeka Egbuka,WR,TB,Plays this week,32.8,3,6.9,11.48,7.86,9.0,10.36,6.87,10.5,9.55,6.28,6.4,11.48,8.33,8.1,10.36,7.57,9.9,9.55,6.76
+Tyler Warren (IND),Tyler Warren,TE,IND,Plays this week,31.0,3,7.3,8.76,7.74,8.6,8.15,7.24,9.5,7.82,6.83,7.3,8.76,7.74,8.6,8.15,7.24,9.5,7.82,6.83
+Josh Downs (KC),Josh Downs,WR,KC,Plays this week,32.5,3,6.4,11.48,7.86,8.6,10.36,6.87,10.1,9.55,6.28,5.8,11.48,8.33,7.6,10.36,7.57,9.5,9.55,6.76
+C.J. Stroud (HOU),C.J. Stroud,QB,HOU,Plays this week,49.7,3,5.2,16.57,14.36,8.5,15.72,11.79,10.1,15.56,10.51,13.6,14.36,8.6,20.7,11.79,5.34,27.1,10.51,1.93
+Rashee Rice (KC),Rashee Rice,WR,KC,Plays this week,33.2,3,6.4,11.48,7.86,8.5,10.36,6.87,10.0,9.55,6.28,5.9,11.48,8.33,7.6,10.36,7.57,9.3,9.55,6.76
+Cam Ward (TEN),Cam Ward,QB,TEN,Plays this week,51.0,3,5.1,16.57,14.36,8.4,15.72,11.79,10.0,15.56,10.51,13.4,14.36,8.6,20.3,11.79,5.34,26.5,10.51,1.93
+Woody Marks (HOU),Woody Marks,RB,HOU,Plays this week,24.7,3,5.4,11.51,5.13,8.3,10.38,3.04,9.8,9.24,2.29,4.7,11.51,5.77,6.6,10.38,4.42,9.2,9.24,2.75
+Stefon Diggs (WAS),Stefon Diggs,WR,WAS,Plays this week,33.2,3,6.3,11.48,7.86,8.3,10.36,6.87,9.8,9.55,6.28,5.7,11.48,8.33,7.5,10.36,7.57,9.2,9.55,6.76
+Trevor Lawrence (JAX),Trevor Lawrence,QB,JAX,Plays this week,47.4,3,4.8,16.57,14.36,7.8,15.72,11.79,9.3,15.56,10.51,12.5,14.36,8.6,19.1,11.79,5.34,25.2,10.51,1.93
+Samaje Perine (CIN),Samaje Perine,RB,CIN,Plays this week,24.5,3,4.8,11.51,5.13,7.7,10.38,3.04,9.1,9.24,2.29,4.1,11.51,5.77,5.9,10.38,4.42,8.5,9.24,2.75
+Emmett Johnson (KC),Emmett Johnson,RB,KC,Plays this week,24.4,3,4.8,11.51,5.13,7.6,10.38,3.04,9.0,9.24,2.29,4.1,11.51,5.77,5.9,10.38,4.42,8.4,9.24,2.75
+Jakobi Meyers (JAX),Jakobi Meyers,WR,JAX,Plays this week,31.2,3,5.7,11.48,7.86,7.6,10.36,6.87,9.0,9.55,6.28,5.2,11.48,8.33,6.7,10.36,7.57,8.4,9.55,6.76
+Khalil Shakir (BUF),Khalil Shakir,WR,BUF,Plays this week,31.1,3,5.6,11.48,7.86,7.5,10.36,6.87,9.0,9.55,6.28,5.1,11.48,8.33,6.7,10.36,7.57,8.3,9.55,6.76
+Justice Hill (BAL),Justice Hill,RB,BAL,Plays this week,20.4,3,4.4,11.51,5.13,7.3,10.38,3.04,8.8,9.24,2.29,3.7,11.51,5.77,5.5,10.38,4.42,8.1,9.24,2.75
+Kirk Cousins (MIN),Kirk Cousins,QB,MIN,Plays this week,46.7,3,4.0,16.57,14.36,7.0,15.72,11.79,8.5,15.56,10.51,11.7,14.36,8.6,18.5,11.79,5.34,24.8,10.51,1.93
+DK Metcalf (PIT),DK Metcalf,WR,PIT,Plays this week,29.7,3,5.2,11.48,7.86,7.0,10.36,6.87,8.3,9.55,6.28,4.7,11.48,8.33,6.2,10.36,7.57,7.7,9.55,6.76
+Jaylen Waddle (DEN),Jaylen Waddle,WR,DEN,Plays this week,30.2,3,5.0,11.48,7.86,6.9,10.36,6.87,8.2,9.55,6.28,4.5,11.48,8.33,6.0,10.36,7.57,7.6,9.55,6.76
+Dylan Sampson (CLE),Dylan Sampson,RB,CLE,Plays this week,22.8,3,4.1,11.51,5.13,6.8,10.38,3.04,8.2,9.24,2.29,3.5,11.51,5.77,5.1,10.38,4.42,7.6,9.24,2.75
+Deebo Samuel Sr. (SF),Deebo Samuel Sr.,WR,SF,Plays this week,30.0,3,4.8,11.48,7.86,6.6,10.36,6.87,7.9,9.55,6.28,4.3,11.48,8.33,5.8,10.36,7.57,7.3,9.55,6.76
+Rico Dowdle (PIT),Rico Dowdle,RB,PIT,Plays this week,21.7,3,3.9,11.51,5.13,6.5,10.38,3.04,7.8,9.24,2.29,3.2,11.51,5.77,4.8,10.38,4.42,7.2,9.24,2.75
+Matthew Stafford (LA),Matthew Stafford,QB,LA,Plays this week,47.1,3,3.4,16.57,14.36,6.4,15.72,11.79,7.9,15.56,10.51,11.2,14.36,8.6,17.9,11.79,5.34,24.1,10.51,1.93
+Jared Goff (DET),Jared Goff,QB,DET,Plays this week,46.7,3,3.6,16.57,14.36,6.4,15.72,11.79,7.9,15.56,10.51,11.0,14.36,8.6,17.5,11.79,5.34,23.5,10.51,1.93
+Anthony Richardson (IND),Anthony Richardson,QB,IND,Plays this week,45.6,3,3.4,16.57,14.36,6.2,15.72,11.79,7.6,15.56,10.51,10.7,14.36,8.6,17.1,11.79,5.34,23.1,10.51,1.93
+Sam LaPorta (DET),Sam LaPorta,TE,DET,Plays this week,28.3,3,4.9,8.76,7.74,6.0,8.15,7.24,6.8,7.82,6.83,4.9,8.76,7.74,6.0,8.15,7.24,6.8,7.82,6.83
+Bo Nix (DEN),Bo Nix,QB,DEN,Plays this week,47.2,3,2.9,16.57,14.36,5.8,15.72,11.79,7.2,15.56,10.51,10.3,14.36,8.6,16.7,11.79,5.34,22.6,10.51,1.93
+Kaelon Black (SF),Kaelon Black,RB,SF,Plays this week,18.5,3,3.1,11.51,5.13,5.6,10.38,3.04,6.9,9.24,2.29,2.5,11.51,5.77,4.0,10.38,4.42,6.2,9.24,2.75
+Caleb Douglas (MIA),Caleb Douglas,WR,MIA,Plays this week,27.4,3,3.9,11.48,7.86,5.4,10.36,6.87,6.6,9.55,6.28,3.5,11.48,8.33,4.7,10.36,7.57,6.0,9.55,6.76
+Austin Ekeler (WAS),Austin Ekeler,RB,WAS,Plays this week,16.7,3,3.0,11.51,5.13,5.4,10.38,3.04,6.7,9.24,2.29,2.5,11.51,5.77,3.8,10.38,4.42,6.0,9.24,2.75
+Geno Smith (NYJ),Geno Smith,QB,NYJ,Plays this week,44.4,3,2.6,16.57,14.36,5.3,15.72,11.79,6.7,15.56,10.51,9.8,14.36,8.6,16.3,11.79,5.34,22.4,10.51,1.93
+Emanuel Wilson (SEA),Emanuel Wilson,RB,SEA,Plays this week,16.7,3,2.5,11.51,5.13,5.0,10.38,3.04,6.2,9.24,2.29,2.0,11.51,5.77,3.3,10.38,4.42,5.6,9.24,2.75
+J.J. McCarthy (NYG),J.J. McCarthy,QB,NYG,Plays this week,43.1,3,2.4,16.57,14.36,4.9,15.72,11.79,6.2,15.56,10.51,8.9,14.36,8.6,14.9,11.79,5.34,20.6,10.51,1.93
+Dalton Kincaid (BUF),Dalton Kincaid,TE,BUF,Plays this week,26.5,3,3.9,8.76,7.74,4.9,8.15,7.24,5.7,7.82,6.83,3.9,8.76,7.74,4.9,8.15,7.24,5.7,7.82,6.83
+Audric Estime (NO),Audric Estime,RB,NO,Plays this week,17.3,3,2.6,11.51,5.13,4.9,10.38,3.04,6.0,9.24,2.29,2.1,11.51,5.77,3.4,10.38,4.42,5.5,9.24,2.75
+Denzel Boston (CLE),Denzel Boston,WR,CLE,Plays this week,28.1,3,3.3,11.48,7.86,4.9,10.36,6.87,6.1,9.55,6.28,2.9,11.48,8.33,4.1,10.36,7.57,5.5,9.55,6.76
+Tyrone Tracy Jr. (NYG),Tyrone Tracy Jr.,RB,NYG,Plays this week,18.4,3,2.4,11.51,5.13,4.8,10.38,3.04,5.9,9.24,2.29,1.8,11.51,5.77,3.1,10.38,4.42,5.3,9.24,2.75
+Mike Washington Jr. (LV),Mike Washington Jr.,RB,LV,Plays this week,17.3,3,2.5,11.51,5.13,4.7,10.38,3.04,5.8,9.24,2.29,1.9,11.51,5.77,3.2,10.38,4.42,5.3,9.24,2.75
+Keenan Allen (SF),Keenan Allen,WR,SF,Plays this week,25.6,3,3.2,11.48,7.86,4.5,10.36,6.87,5.6,9.55,6.28,2.8,11.48,8.33,3.8,10.36,7.57,5.1,9.55,6.76
+Jordyn Tyson (NO),Jordyn Tyson,WR,NO,Plays this week,28.6,3,3.0,11.48,7.86,4.5,10.36,6.87,5.7,9.55,6.28,2.5,11.48,8.33,3.7,10.36,7.57,5.1,9.55,6.76
+Chig Okonkwo (WAS),Chig Okonkwo,TE,WAS,Plays this week,26.3,3,3.4,8.76,7.74,4.4,8.15,7.24,5.1,7.82,6.83,3.4,8.76,7.74,4.4,8.15,7.24,5.1,7.82,6.83
+Pat Bryant (DEN),Pat Bryant,WR,DEN,Plays this week,27.6,3,3.0,11.48,7.86,4.4,10.36,6.87,5.5,9.55,6.28,2.5,11.48,8.33,3.7,10.36,7.57,5.0,9.55,6.76
+J.K. Dobbins (JAX),J.K. Dobbins,RB,JAX,Plays this week,15.7,3,2.2,11.51,5.13,4.3,10.38,3.04,5.4,9.24,2.29,1.7,11.51,5.77,2.9,10.38,4.42,4.8,9.24,2.75
+Baker Mayfield (TB),Baker Mayfield,QB,TB,Plays this week,44.3,3,1.7,16.57,14.36,4.3,15.72,11.79,5.7,15.56,10.51,8.7,14.36,8.6,15.2,11.79,5.34,21.2,10.51,1.93
+Adonai Mitchell (NYJ),Adonai Mitchell,WR,NYJ,Plays this week,26.7,3,3.0,11.48,7.86,4.3,10.36,6.87,5.4,9.55,6.28,2.6,11.48,8.33,3.7,10.36,7.57,4.9,9.55,6.76
+Kyle Pitts (ATL),Kyle Pitts,TE,ATL,Plays this week,25.4,3,3.3,8.76,7.74,4.3,8.15,7.24,4.9,7.82,6.83,3.3,8.76,7.74,4.3,8.15,7.24,4.9,7.82,6.83
+Sam Darnold (SEA),Sam Darnold,QB,SEA,Plays this week,42.3,3,1.7,16.57,14.36,4.2,15.72,11.79,5.5,15.56,10.51,8.4,14.36,8.6,14.7,11.79,5.34,20.8,10.51,1.93
+Jonathon Brooks (CAR),Jonathon Brooks,RB,CAR,Plays this week,14.2,3,2.3,11.51,5.13,4.2,10.38,3.04,5.1,9.24,2.29,1.8,11.51,5.77,2.9,10.38,4.42,4.6,9.24,2.75
+Shedeur Sanders (CLE),Shedeur Sanders,QB,CLE,Plays this week,40.5,3,1.8,16.57,14.36,4.1,15.72,11.79,5.3,15.56,10.51,8.0,14.36,8.6,14.0,11.79,5.34,19.9,10.51,1.93
+TreVeyon Henderson (NE),TreVeyon Henderson,RB,NE,IR / reserve,8.2,2,2.7,11.51,5.13,4.0,10.38,3.04,4.7,9.24,2.29,2.4,11.51,5.77,3.2,10.38,4.42,4.4,9.24,2.75
+Jordan Addison (MIN),Jordan Addison,WR,MIN,Plays this week,25.6,3,2.7,11.48,7.86,4.0,10.36,6.87,5.0,9.55,6.28,2.3,11.48,8.33,3.3,10.36,7.57,4.5,9.55,6.76
+Fernando Mendoza (LV),Fernando Mendoza,QB,LV,Plays this week,43.1,3,1.5,16.57,14.36,3.9,15.72,11.79,5.2,15.56,10.51,7.9,14.36,8.6,13.8,11.79,5.34,19.5,10.51,1.93
+Justin Herbert (LAC),Justin Herbert,QB,LAC,Plays this week,39.4,3,1.7,16.57,14.36,3.7,15.72,11.79,4.9,15.56,10.51,7.3,14.36,8.6,12.9,11.79,5.34,18.4,10.51,1.93
+Harrison Wallace III (ARI),Harrison Wallace III,WR,ARI,Plays this week,22.8,3,2.6,11.48,7.86,3.7,10.36,6.87,4.6,9.55,6.28,2.3,11.48,8.33,3.1,10.36,7.57,4.1,9.55,6.76
+Tre Tucker (LV),Tre Tucker,WR,LV,Plays this week,24.0,3,2.4,11.48,7.86,3.6,10.36,6.87,4.5,9.55,6.28,2.1,11.48,8.33,3.0,10.36,7.57,4.0,9.55,6.76
+Konata Mumpfield (LA),Konata Mumpfield,WR,LA,Plays this week,25.4,3,2.2,11.48,7.86,3.5,10.36,6.87,4.5,9.55,6.28,1.8,11.48,8.33,2.8,10.36,7.57,3.9,9.55,6.76
+Malachi Fields (NYG),Malachi Fields,WR,NYG,Plays this week,25.0,3,2.3,11.48,7.86,3.4,10.36,6.87,4.4,9.55,6.28,1.9,11.48,8.33,2.8,10.36,7.57,3.9,9.55,6.76
+Omar Cooper Jr. (NYJ),Omar Cooper Jr.,WR,NYJ,Plays this week,25.8,3,2.2,11.48,7.86,3.4,10.36,6.87,4.4,9.55,6.28,1.8,11.48,8.33,2.8,10.36,7.57,3.9,9.55,6.76
+Rachaad White (WAS),Rachaad White,RB,WAS,Plays this week,13.3,3,1.5,11.51,5.13,3.3,10.38,3.04,4.2,9.24,2.29,1.2,11.51,5.77,2.1,10.38,4.42,3.7,9.24,2.75
+Darren Waller (CAR),Darren Waller,TE,CAR,Plays this week,23.2,3,2.5,8.76,7.74,3.3,8.15,7.24,3.9,7.82,6.83,2.5,8.76,7.74,3.3,8.15,7.24,3.9,7.82,6.83
+Marvin Harrison Jr. (HOU),Marvin Harrison Jr.,WR,HOU,Plays this week,23.7,3,2.2,11.48,7.86,3.3,10.36,6.87,4.2,9.55,6.28,1.8,11.48,8.33,2.7,10.36,7.57,3.7,9.55,6.76
+Alvin Kamara (NO),Alvin Kamara,RB,NO,Plays this week,11.9,3,1.6,11.51,5.13,3.2,10.38,3.04,4.1,9.24,2.29,1.3,11.51,5.77,2.1,10.38,4.42,3.6,9.24,2.75
+Brenton Strange (JAX),Brenton Strange,TE,JAX,Plays this week,24.4,3,2.3,8.76,7.74,3.2,8.15,7.24,3.8,7.82,6.83,2.3,8.76,7.74,3.2,8.15,7.24,3.8,7.82,6.83
+Ted Hurst III (TB),Ted Hurst III,WR,TB,Plays this week,23.6,3,2.0,11.48,7.86,3.1,10.36,6.87,4.0,9.55,6.28,1.7,11.48,8.33,2.5,10.36,7.57,3.5,9.55,6.76
+Sione Vaki (DET),Sione Vaki,RB,DET,Plays this week,15.4,3,1.0,11.51,5.13,3.0,10.38,3.04,3.9,9.24,2.29,0.6,11.51,5.77,1.6,10.38,4.42,3.3,9.24,2.75
+Lamar Jackson (BAL),Lamar Jackson,QB,BAL,IR / reserve,21.8,2,1.8,16.57,14.36,2.9,15.72,11.79,3.5,15.56,10.51,4.9,14.36,8.6,8.0,11.79,5.34,11.4,10.51,1.93
+Germie Bernard (PIT),Germie Bernard,WR,PIT,Plays this week,23.5,3,1.9,11.48,7.86,2.9,10.36,6.87,3.8,9.55,6.28,1.5,11.48,8.33,2.3,10.36,7.57,3.3,9.55,6.76
+Drake Maye (NE),Drake Maye,QB,NE,Not projected this week,22.3,2,1.7,16.57,14.36,2.8,15.72,11.79,3.4,15.56,10.51,4.9,14.36,8.6,8.0,11.79,5.34,11.4,10.51,1.93
+Makai Lemon (PHI),Makai Lemon,WR,PHI,Plays this week,23.7,3,1.8,11.48,7.86,2.8,10.36,6.87,3.7,9.55,6.28,1.5,11.48,8.33,2.2,10.36,7.57,3.2,9.55,6.76
+Mack Hollins (NE),Mack Hollins,WR,NE,Plays this week,22.0,3,1.8,11.48,7.86,2.7,10.36,6.87,3.5,9.55,6.28,1.5,11.48,8.33,2.2,10.36,7.57,3.1,9.55,6.76
+MarShawn Lloyd (GB),MarShawn Lloyd,RB,GB,Not projected this week,5.6,2,1.8,11.51,5.13,2.7,10.38,3.04,3.3,9.24,2.29,1.5,11.51,5.77,2.1,10.38,4.42,3.0,9.24,2.75
+Brian Robinson (ATL),Brian Robinson,RB,ATL,IR / reserve,7.0,2,1.6,11.51,5.13,2.7,10.38,3.04,3.3,9.24,2.29,1.4,11.51,5.77,2.0,10.38,4.42,3.0,9.24,2.75
+Will Shipley (PHI),Will Shipley,RB,PHI,Plays this week,14.1,3,0.8,11.51,5.13,2.7,10.38,3.04,3.5,9.24,2.29,0.5,11.51,5.77,1.3,10.38,4.42,3.0,9.24,2.75
+Chris Godwin Jr. (TB),Chris Godwin Jr.,WR,TB,Plays this week,20.5,3,1.8,11.48,7.86,2.7,10.36,6.87,3.4,9.55,6.28,1.6,11.48,8.33,2.2,10.36,7.57,3.0,9.55,6.76
+Romeo Doubs (NE),Romeo Doubs,WR,NE,Plays this week,20.6,3,1.7,11.48,7.86,2.6,10.36,6.87,3.3,9.55,6.28,1.5,11.48,8.33,2.1,10.36,7.57,2.9,9.55,6.76
+Xavier Hutchinson (HOU),Xavier Hutchinson,WR,HOU,Plays this week,22.2,3,1.6,11.48,7.86,2.6,10.36,6.87,3.4,9.55,6.28,1.4,11.48,8.33,2.1,10.36,7.57,2.9,9.55,6.76
+Tyler Higbee (LA),Tyler Higbee,TE,LA,Plays this week,22.5,3,1.9,8.76,7.74,2.6,8.15,7.24,3.1,7.82,6.83,1.9,8.76,7.74,2.6,8.15,7.24,3.1,7.82,6.83
+Devaughn Vele (NO),Devaughn Vele,WR,NO,Plays this week,22.7,3,1.6,11.48,7.86,2.6,10.36,6.87,3.4,9.55,6.28,1.3,11.48,8.33,2.0,10.36,7.57,2.9,9.55,6.76
+Pat Freiermuth (PIT),Pat Freiermuth,TE,PIT,Plays this week,23.6,3,1.9,8.76,7.74,2.6,8.15,7.24,3.3,7.82,6.83,1.9,8.76,7.74,2.6,8.15,7.24,3.3,7.82,6.83
+Elic Ayomanor (TEN),Elic Ayomanor,WR,TEN,Plays this week,22.4,3,1.6,11.48,7.86,2.6,10.36,6.87,3.4,9.55,6.28,1.3,11.48,8.33,2.0,10.36,7.57,2.9,9.55,6.76
+Jaylen Wright (MIA),Jaylen Wright,RB,MIA,Plays this week,11.4,3,1.0,11.51,5.13,2.5,10.38,3.04,3.4,9.24,2.29,0.7,11.51,5.77,1.4,10.38,4.42,2.9,9.24,2.75
+Tank Dell (HOU),Tank Dell,WR,HOU,Plays this week,21.8,3,1.6,11.48,7.86,2.5,10.36,6.87,3.3,9.55,6.28,1.3,11.48,8.33,2.0,10.36,7.57,2.8,9.55,6.76
+Hunter Henry (NE),Hunter Henry,TE,NE,Plays this week,23.5,3,1.6,8.76,7.74,2.4,8.15,7.24,3.0,7.82,6.83,1.6,8.76,7.74,2.4,8.15,7.24,3.0,7.82,6.83
+Corey Kiner (NE),Corey Kiner,RB,NE,Plays this week,11.5,3,0.9,11.51,5.13,2.4,10.38,3.04,3.2,9.24,2.29,0.6,11.51,5.77,1.3,10.38,4.42,2.7,9.24,2.75
+Ty Johnson (BUF),Ty Johnson,RB,BUF,Plays this week,13.7,3,0.7,11.51,5.13,2.4,10.38,3.04,3.3,9.24,2.29,0.4,11.51,5.77,1.2,10.38,4.42,2.7,9.24,2.75
+Kimani Vidal (LAC),Kimani Vidal,RB,LAC,Not projected this week,6.1,2,1.4,11.51,5.13,2.4,10.38,3.04,2.9,9.24,2.29,1.2,11.51,5.77,1.7,10.38,4.42,2.6,9.24,2.75
+Spencer Rattler (NO),Spencer Rattler,QB,NO,Plays this week,34.7,3,0.9,16.57,14.36,2.3,15.72,11.79,3.4,15.56,10.51,5.7,14.36,8.6,11.3,11.79,5.34,17.4,10.51,1.93
+Bam Knight (ARI),Bam Knight,RB,ARI,Plays this week,10.5,3,1.0,11.51,5.13,2.3,10.38,3.04,3.1,9.24,2.29,0.7,11.51,5.77,1.4,10.38,4.42,2.6,9.24,2.75
+Michael Mayer (LV),Michael Mayer,TE,LV,Plays this week,22.7,3,1.7,8.76,7.74,2.3,8.15,7.24,2.9,7.82,6.83,1.7,8.76,7.74,2.3,8.15,7.24,2.9,7.82,6.83
+David Montgomery (HOU),David Montgomery,RB,HOU,IR / reserve,3.1,2,1.3,11.51,5.13,2.1,10.38,3.04,2.5,9.24,2.29,1.1,11.51,5.77,1.6,10.38,4.42,2.3,9.24,2.75
+Keaton Mitchell (LAC),Keaton Mitchell,RB,LAC,Plays this week,9.1,3,0.9,11.51,5.13,2.1,10.38,3.04,2.7,9.24,2.29,0.6,11.51,5.77,1.2,10.38,4.42,2.3,9.24,2.75
+Joe Milton III (PHI),Joe Milton III,QB,PHI,Plays this week,33.2,3,0.8,16.57,14.36,2.1,15.72,11.79,3.0,15.56,10.51,5.1,14.36,8.6,10.1,11.79,5.34,15.8,10.51,1.93
+Tommy DeVito (NE),Tommy DeVito,QB,NE,Plays this week,31.5,3,0.9,16.57,14.36,2.1,15.72,11.79,3.0,15.56,10.51,4.9,14.36,8.6,9.8,11.79,5.34,15.5,10.51,1.93
+Courtland Sutton (DEN),Courtland Sutton,WR,DEN,Plays this week,20.0,3,1.3,11.48,7.86,2.1,10.36,6.87,2.7,9.55,6.28,1.1,11.48,8.33,1.6,10.36,7.57,2.3,9.55,6.76
+Mason Rudolph (PIT),Mason Rudolph,QB,PIT,Plays this week,34.4,3,0.7,16.57,14.36,2.0,15.72,11.79,3.0,15.56,10.51,5.2,14.36,8.6,10.6,11.79,5.34,16.6,10.51,1.93
+DeMario Douglas (NE),DeMario Douglas,WR,NE,Plays this week,22.0,3,1.2,11.48,7.86,2.0,10.36,6.87,2.7,9.55,6.28,0.9,11.48,8.33,1.5,10.36,7.57,2.3,9.55,6.76
+Chris Rodriguez Jr. (JAX),Chris Rodriguez Jr.,RB,JAX,Plays this week,10.4,3,0.6,11.51,5.13,1.9,10.38,3.04,2.6,9.24,2.29,0.4,11.51,5.77,1.0,10.38,4.42,2.2,9.24,2.75
+Quentin Johnston (LAC),Quentin Johnston,WR,LAC,Plays this week,19.9,3,1.1,11.48,7.86,1.9,10.36,6.87,2.5,9.55,6.28,0.9,11.48,8.33,1.4,10.36,7.57,2.1,9.55,6.76
+Xavier Worthy (KC),Xavier Worthy,WR,KC,Plays this week,19.5,3,1.2,11.48,7.86,1.9,10.36,6.87,2.5,9.55,6.28,0.9,11.48,8.33,1.5,10.36,7.57,2.1,9.55,6.76
+Cade Otton (TB),Cade Otton,TE,TB,Plays this week,21.6,3,1.3,8.76,7.74,1.9,8.15,7.24,2.4,7.82,6.83,1.3,8.76,7.74,1.9,8.15,7.24,2.4,7.82,6.83
+Seth McGowan (IND),Seth McGowan,RB,IND,Not projected this week,6.3,2,0.9,11.51,5.13,1.8,10.38,3.04,2.2,9.24,2.29,0.7,11.51,5.77,1.1,10.38,4.42,2.0,9.24,2.75
+Ryan Flournoy (DAL),Ryan Flournoy,WR,DAL,Plays this week,22.8,3,0.9,11.48,7.86,1.8,10.36,6.87,2.5,9.55,6.28,0.7,11.48,8.33,1.2,10.36,7.57,2.0,9.55,6.76
+Isiah Pacheco (DET),Isiah Pacheco,RB,DET,Plays this week,7.8,3,0.7,11.51,5.13,1.8,10.38,3.04,2.4,9.24,2.29,0.5,11.51,5.77,1.0,10.38,4.42,2.0,9.24,2.75
+Jacoby Brissett (BAL),Jacoby Brissett,QB,BAL,Plays this week,35.4,3,0.5,16.57,14.36,1.8,15.72,11.79,2.8,15.56,10.51,4.8,14.36,8.6,9.6,11.79,5.34,14.9,10.51,1.93
+Chris Bell (MIA),Chris Bell,WR,MIA,Plays this week,18.8,3,1.0,11.48,7.86,1.7,10.36,6.87,2.3,9.55,6.28,0.8,11.48,8.33,1.3,10.36,7.57,1.9,9.55,6.76
+Antonio Williams (WAS),Antonio Williams,WR,WAS,Plays this week,19.7,3,1.0,11.48,7.86,1.7,10.36,6.87,2.3,9.55,6.28,0.8,11.48,8.33,1.3,10.36,7.57,2.0,9.55,6.76
+Josh Cameron (JAX),Josh Cameron,WR,JAX,Plays this week,20.5,3,1.0,11.48,7.86,1.7,10.36,6.87,2.4,9.55,6.28,0.8,11.48,8.33,1.3,10.36,7.57,2.0,9.55,6.76
+Tre Harris (LAC),Tre Harris,WR,LAC,Plays this week,20.3,3,1.0,11.48,7.86,1.7,10.36,6.87,2.3,9.55,6.28,0.8,11.48,8.33,1.3,10.36,7.57,1.9,9.55,6.76
+Devin Singletary (NYG),Devin Singletary,RB,NYG,Plays this week,8.2,3,0.5,11.51,5.13,1.6,10.38,3.04,2.2,9.24,2.29,0.4,11.51,5.77,0.8,10.38,4.42,1.8,9.24,2.75
+De'Zhaun Stribling (SF),De'Zhaun Stribling,WR,SF,IR / reserve,12.4,2,1.0,11.48,7.86,1.5,10.36,6.87,1.9,9.55,6.28,0.8,11.48,8.33,1.2,10.36,7.57,1.6,9.55,6.76
+Rashod Bateman (BAL),Rashod Bateman,WR,BAL,Plays this week,17.1,3,0.9,11.48,7.86,1.5,10.36,6.87,2.0,9.55,6.28,0.7,11.48,8.33,1.1,10.36,7.57,1.7,9.55,6.76
+Kalif Raymond (CHI),Kalif Raymond,WR,CHI,Plays this week,19.1,3,0.8,11.48,7.86,1.4,10.36,6.87,1.9,9.55,6.28,0.6,11.48,8.33,1.0,10.36,7.57,1.6,9.55,6.76
+Greg Dulcich (MIA),Greg Dulcich,TE,MIA,Plays this week,20.1,3,0.9,8.76,7.74,1.4,8.15,7.24,1.7,7.82,6.83,0.9,8.76,7.74,1.4,8.15,7.24,1.7,7.82,6.83
+Dontayvion Wicks (PHI),Dontayvion Wicks,WR,PHI,IR / reserve,10.1,2,1.0,11.48,7.86,1.4,10.36,6.87,1.7,9.55,6.28,0.9,11.48,8.33,1.2,10.36,7.57,1.6,9.55,6.76
+Malik Willis (MIA),Malik Willis,QB,MIA,IR / reserve,14.1,2,0.8,16.57,14.36,1.4,15.72,11.79,1.8,15.56,10.51,2.6,14.36,8.6,4.8,11.79,5.34,7.6,10.51,1.93
+Treylon Burks (WAS),Treylon Burks,WR,WAS,Plays this week,19.4,3,0.7,11.48,7.86,1.3,10.36,6.87,1.8,9.55,6.28,0.5,11.48,8.33,0.9,10.36,7.57,1.4,9.55,6.76
+Colby Parkinson (LA),Colby Parkinson,TE,LA,Plays this week,21.7,3,0.8,8.76,7.74,1.3,8.15,7.24,1.8,7.82,6.83,0.8,8.76,7.74,1.3,8.15,7.24,1.8,7.82,6.83
+AJ Barner (SEA),AJ Barner,TE,SEA,Plays this week,21.2,3,0.8,8.76,7.74,1.3,8.15,7.24,1.7,7.82,6.83,0.8,8.76,7.74,1.3,8.15,7.24,1.7,7.82,6.83
+Raheim Sanders (CLE),Raheim Sanders,RB,CLE,Plays this week,6.9,3,0.4,11.51,5.13,1.3,10.38,3.04,1.8,9.24,2.29,0.3,11.51,5.77,0.6,10.38,4.42,1.5,9.24,2.75
+Kayshon Boutte (HOU),Kayshon Boutte,WR,HOU,Not projected this week,11.8,2,0.9,11.48,7.86,1.3,10.36,6.87,1.7,9.55,6.28,0.7,11.48,8.33,1.1,10.36,7.57,1.5,9.55,6.76
+Kaleb Johnson (GB),Kaleb Johnson,RB,GB,Plays this week,7.1,3,0.4,11.51,5.13,1.2,10.38,3.04,1.7,9.24,2.29,0.2,11.51,5.77,0.6,10.38,4.42,1.4,9.24,2.75
+Jahan Dotson (ATL),Jahan Dotson,WR,ATL,Plays this week,16.7,3,0.7,11.48,7.86,1.2,10.36,6.87,1.7,9.55,6.28,0.6,11.48,8.33,0.9,10.36,7.57,1.4,9.55,6.76
+Cooper Kupp (SEA),Cooper Kupp,WR,SEA,Plays this week,18.2,3,0.7,11.48,7.86,1.2,10.36,6.87,1.7,9.55,6.28,0.5,11.48,8.33,0.8,10.36,7.57,1.4,9.55,6.76
+Sean Tucker (TB),Sean Tucker,RB,TB,Plays this week,9.1,3,0.2,11.51,5.13,1.1,10.38,3.04,1.7,9.24,2.29,0.1,11.51,5.77,0.4,10.38,4.42,1.3,9.24,2.75
+Jack Bech (LV),Jack Bech,WR,LV,Plays this week,18.5,3,0.6,11.48,7.86,1.1,10.36,6.87,1.6,9.55,6.28,0.4,11.48,8.33,0.8,10.36,7.57,1.2,9.55,6.76
+Dallas Goedert (PHI),Dallas Goedert,TE,PHI,Plays this week,20.4,3,0.7,8.76,7.74,1.1,8.15,7.24,1.5,7.82,6.83,0.7,8.76,7.74,1.1,8.15,7.24,1.5,7.82,6.83
+Michael Pittman (PIT),Michael Pittman,WR,PIT,Plays this week,17.8,3,0.6,11.48,7.86,1.1,10.36,6.87,1.6,9.55,6.28,0.4,11.48,8.33,0.8,10.36,7.57,1.2,9.55,6.76
+Ray Davis (BUF),Ray Davis,RB,BUF,Plays this week,8.0,3,0.2,11.51,5.13,1.1,10.38,3.04,1.6,9.24,2.29,0.1,11.51,5.77,0.4,10.38,4.42,1.3,9.24,2.75
+Keon Coleman (BUF),Keon Coleman,WR,BUF,Plays this week,16.3,3,0.6,11.48,7.86,1.1,10.36,6.87,1.5,9.55,6.28,0.5,11.48,8.33,0.8,10.36,7.57,1.2,9.55,6.76
+Dalton Schultz (HOU),Dalton Schultz,TE,HOU,Plays this week,18.7,3,0.7,8.76,7.74,1.1,8.15,7.24,1.4,7.82,6.83,0.7,8.76,7.74,1.1,8.15,7.24,1.4,7.82,6.83
+Mason Taylor (NYJ),Mason Taylor,TE,NYJ,Plays this week,18.9,3,0.7,8.76,7.74,1.0,8.15,7.24,1.4,7.82,6.83,0.7,8.76,7.74,1.0,8.15,7.24,1.4,7.82,6.83
+Tank Bigsby (PHI),Tank Bigsby,RB,PHI,Plays this week,7.7,3,0.2,11.51,5.13,1.0,10.38,3.04,1.6,9.24,2.29,0.1,11.51,5.77,0.4,10.38,4.42,1.2,9.24,2.75
+Andy Dalton (ATL),Andy Dalton,QB,ATL,Plays this week,25.8,3,0.3,16.57,14.36,0.9,15.72,11.79,1.4,15.56,10.51,2.7,14.36,8.6,6.3,11.79,5.34,11.1,10.51,1.93
+Malik Washington (MIA),Malik Washington,WR,MIA,IR / reserve,3.7,2,0.6,11.48,7.86,0.9,10.36,6.87,1.1,9.55,6.28,0.6,11.48,8.33,0.8,10.36,7.57,1.0,9.55,6.76
+Jerry Jeudy (CLE),Jerry Jeudy,WR,CLE,Plays this week,16.8,3,0.5,11.48,7.86,0.9,10.36,6.87,1.3,9.55,6.28,0.4,11.48,8.33,0.6,10.36,7.57,1.0,9.55,6.76
+Juwan Johnson (NO),Juwan Johnson,TE,NO,Plays this week,18.4,3,0.6,8.76,7.74,0.9,8.15,7.24,1.2,7.82,6.83,0.6,8.76,7.74,0.9,8.15,7.24,1.2,7.82,6.83
+Mike Gesicki (CIN),Mike Gesicki,TE,CIN,Plays this week,20.5,3,0.5,8.76,7.74,0.9,8.15,7.24,1.3,7.82,6.83,0.5,8.76,7.74,0.9,8.15,7.24,1.3,7.82,6.83
+Ameer Abdullah (JAX),Ameer Abdullah,RB,JAX,Plays this week,6.0,3,0.2,11.51,5.13,0.9,10.38,3.04,1.3,9.24,2.29,0.1,11.51,5.77,0.4,10.38,4.42,1.1,9.24,2.75
+Chris Brooks (GB),Chris Brooks,RB,GB,Plays this week,8.6,3,0.1,11.51,5.13,0.9,10.38,3.04,1.5,9.24,2.29,0.0,11.51,5.77,0.2,10.38,4.42,1.1,9.24,2.75
+Kaytron Allen (MIA),Kaytron Allen,RB,MIA,Plays this week,6.3,3,0.2,11.51,5.13,0.8,10.38,3.04,1.3,9.24,2.29,0.1,11.51,5.77,0.3,10.38,4.42,1.0,9.24,2.75
+Salvon Ahmed (CHI),Salvon Ahmed,RB,CHI,Plays this week,5.0,3,0.2,11.51,5.13,0.8,10.38,3.04,1.2,9.24,2.29,0.1,11.51,5.77,0.3,10.38,4.42,0.9,9.24,2.75
+Jaydon Blue (PHI),Jaydon Blue,RB,PHI,Not projected this week,4.4,2,0.2,11.51,5.13,0.7,10.38,3.04,1.0,9.24,2.29,0.1,11.51,5.77,0.3,10.38,4.42,0.8,9.24,2.75
+David Njoku (LAC),David Njoku,TE,LAC,Plays this week,16.6,3,0.4,8.76,7.74,0.6,8.15,7.24,0.9,7.82,6.83,0.4,8.76,7.74,0.6,8.15,7.24,0.9,7.82,6.83
+Carson Beck (ARI),Carson Beck,QB,ARI,Plays this week,27.5,3,0.1,16.57,14.36,0.6,15.72,11.79,1.1,15.56,10.51,2.4,14.36,8.6,6.0,11.79,5.34,10.8,10.51,1.93
+Nicholas Singleton (TEN),Nicholas Singleton,RB,TEN,Plays this week,5.3,3,0.1,11.51,5.13,0.6,10.38,3.04,1.0,9.24,2.29,0.0,11.51,5.77,0.2,10.38,4.42,0.7,9.24,2.75
+Mark Andrews (BAL),Mark Andrews,TE,BAL,Plays this week,18.8,3,0.4,8.76,7.74,0.6,8.15,7.24,0.9,7.82,6.83,0.4,8.76,7.74,0.6,8.15,7.24,0.9,7.82,6.83
+Darius Cooper (PHI),Darius Cooper,WR,PHI,Plays this week,14.5,3,0.2,11.48,7.86,0.5,10.36,6.87,0.8,9.55,6.28,0.2,11.48,8.33,0.3,10.36,7.57,0.6,9.55,6.76
+Cyrus Allen (KC),Cyrus Allen,WR,KC,Plays this week,14.5,3,0.2,11.48,7.86,0.5,10.36,6.87,0.7,9.55,6.28,0.1,11.48,8.33,0.3,10.36,7.57,0.5,9.55,6.76
+Jauan Jennings (MIN),Jauan Jennings,WR,MIN,Not projected this week,4.6,2,0.3,11.48,7.86,0.5,10.36,6.87,0.6,9.55,6.28,0.2,11.48,8.33,0.4,10.36,7.57,0.5,9.55,6.76
+Brian Thomas Jr. (JAX),Brian Thomas Jr.,WR,JAX,Plays this week,12.9,3,0.2,11.48,7.86,0.5,10.36,6.87,0.7,9.55,6.28,0.2,11.48,8.33,0.3,10.36,7.57,0.5,9.55,6.76
+Kenyon Sadiq (NYJ),Kenyon Sadiq,TE,NYJ,Plays this week,16.2,3,0.3,8.76,7.74,0.5,8.15,7.24,0.7,7.82,6.83,0.3,8.76,7.74,0.5,8.15,7.24,0.7,7.82,6.83
+Robert Henry Jr. (WAS),Robert Henry Jr.,RB,WAS,Not projected this week,1.8,2,0.1,11.51,5.13,0.5,10.38,3.04,0.7,9.24,2.29,0.1,11.51,5.77,0.2,10.38,4.42,0.6,9.24,2.75
+Savion Williams (GB),Savion Williams,WR,GB,Plays this week,14.8,3,0.2,11.48,7.86,0.5,10.36,6.87,0.7,9.55,6.28,0.2,11.48,8.33,0.3,10.36,7.57,0.6,9.55,6.76
+Reggie Virgil (ARI),Reggie Virgil,WR,ARI,Plays this week,16.5,3,0.2,11.48,7.86,0.5,10.36,6.87,0.8,9.55,6.28,0.1,11.48,8.33,0.3,10.36,7.57,0.6,9.55,6.76
+Rashid Shaheed (SEA),Rashid Shaheed,WR,SEA,Plays this week,13.5,3,0.2,11.48,7.86,0.5,10.36,6.87,0.7,9.55,6.28,0.2,11.48,8.33,0.3,10.36,7.57,0.5,9.55,6.76
+Ja'Kobi Lane (BAL),Ja'Kobi Lane,WR,BAL,Plays this week,14.5,3,0.2,11.48,7.86,0.5,10.36,6.87,0.7,9.55,6.28,0.1,11.48,8.33,0.3,10.36,7.57,0.5,9.55,6.76
+Eli Raridon (NE),Eli Raridon,TE,NE,Plays this week,17.2,3,0.2,8.76,7.74,0.4,8.15,7.24,0.6,7.82,6.83,0.2,8.76,7.74,0.4,8.15,7.24,0.6,7.82,6.83
+Deshaun Watson (CLE),Deshaun Watson,QB,CLE,IR / reserve,3.7,2,0.2,16.57,14.36,0.4,15.72,11.79,0.6,15.56,10.51,0.9,14.36,8.6,1.9,11.79,5.34,3.5,10.51,1.93
+Jalen Nailor (LV),Jalen Nailor,WR,LV,Plays this week,11.3,3,0.2,11.48,7.86,0.4,10.36,6.87,0.5,9.55,6.28,0.1,11.48,8.33,0.2,10.36,7.57,0.4,9.55,6.76
+Laquon Treadwell (IND),Laquon Treadwell,WR,IND,Plays this week,14.9,3,0.1,11.48,7.86,0.4,10.36,6.87,0.6,9.55,6.28,0.1,11.48,8.33,0.2,10.36,7.57,0.4,9.55,6.76
+Tommy Tremble (CAR),Tommy Tremble,TE,CAR,Plays this week,14.9,3,0.2,8.76,7.74,0.4,8.15,7.24,0.6,7.82,6.83,0.2,8.76,7.74,0.4,8.15,7.24,0.6,7.82,6.83
+Xavier Legette (CAR),Xavier Legette,WR,CAR,IR / reserve,7.0,2,0.3,11.48,7.86,0.4,10.36,6.87,0.6,9.55,6.28,0.2,11.48,8.33,0.3,10.36,7.57,0.5,9.55,6.76
+Trevor Etienne (CAR),Trevor Etienne,RB,CAR,Plays this week,5.1,3,0.0,11.51,5.13,0.3,10.38,3.04,0.6,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.4,9.24,2.75
+Emari Demercado (HOU),Emari Demercado,RB,HOU,Plays this week,4.8,3,0.0,11.51,5.13,0.3,10.38,3.04,0.6,9.24,2.29,0.0,11.51,5.77,0.1,10.38,4.42,0.4,9.24,2.75
+Gunnar Helm (TEN),Gunnar Helm,TE,TEN,Plays this week,15.6,3,0.1,8.76,7.74,0.3,8.15,7.24,0.4,7.82,6.83,0.1,8.76,7.74,0.3,8.15,7.24,0.4,7.82,6.83
+Darnell Mooney (NYG),Darnell Mooney,WR,NYG,Plays this week,12.5,3,0.2,11.48,7.86,0.3,10.36,6.87,0.5,9.55,6.28,0.1,11.48,8.33,0.2,10.36,7.57,0.4,9.55,6.76
+Mac Jones (SF),Mac Jones,QB,SF,Not projected this week,10.7,2,0.1,16.57,14.36,0.3,15.72,11.79,0.5,15.56,10.51,0.9,14.36,8.6,2.3,11.79,5.34,4.7,10.51,1.93
+Kevin Coleman Jr. (MIA),Kevin Coleman Jr.,WR,MIA,Plays this week,12.4,3,0.1,11.48,7.86,0.3,10.36,6.87,0.5,9.55,6.28,0.1,11.48,8.33,0.2,10.36,7.57,0.3,9.55,6.76
+Jake Ferguson (DAL),Jake Ferguson,TE,DAL,Plays this week,14.9,3,0.1,8.76,7.74,0.3,8.15,7.24,0.4,7.82,6.83,0.1,8.76,7.74,0.3,8.15,7.24,0.4,7.82,6.83
+Roschon Johnson (CHI),Roschon Johnson,RB,CHI,Plays this week,5.0,3,0.0,11.51,5.13,0.3,10.38,3.04,0.6,9.24,2.29,0.0,11.51,5.77,0.1,10.38,4.42,0.4,9.24,2.75
+Khalil Herbert (ATL),Khalil Herbert,RB,ATL,Plays this week,2.9,3,0.0,11.51,5.13,0.3,10.38,3.04,0.5,9.24,2.29,0.0,11.51,5.77,0.1,10.38,4.42,0.3,9.24,2.75
+DJ Giddens (IND),DJ Giddens,RB,IND,Plays this week,4.0,3,0.0,11.51,5.13,0.2,10.38,3.04,0.5,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.3,9.24,2.75
+Zachariah Branch (ATL),Zachariah Branch,WR,ATL,Plays this week,11.4,3,0.1,11.48,7.86,0.2,10.36,6.87,0.4,9.55,6.28,0.1,11.48,8.33,0.1,10.36,7.57,0.3,9.55,6.76
+Jam Miller (ATL),Jam Miller,RB,ATL,Plays this week,2.0,3,0.0,11.51,5.13,0.2,10.38,3.04,0.5,9.24,2.29,0.0,11.51,5.77,0.1,10.38,4.42,0.3,9.24,2.75
+Ronnie Rivers (LA),Ronnie Rivers,RB,LA,Plays this week,2.1,3,0.0,11.51,5.13,0.2,10.38,3.04,0.4,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.3,9.24,2.75
+Evan Hull (ARI),Evan Hull,RB,ARI,Plays this week,1.8,3,0.0,11.51,5.13,0.2,10.38,3.04,0.4,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.3,9.24,2.75
+Jalen Royals (KC),Jalen Royals,WR,KC,IR / reserve,6.4,2,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Colston Loveland (CHI),Colston Loveland,TE,CHI,Not projected this week,9.4,2,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83
+Dohnte Meyers (CIN),Dohnte Meyers,WR,CIN,Plays this week,10.3,3,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Kyle McCord (MIA),Kyle McCord,QB,MIA,Plays this week,12.4,3,0.0,16.57,14.36,0.1,15.72,11.79,0.1,15.56,10.51,0.4,14.36,8.6,1.7,11.79,5.34,4.7,10.51,1.93
+Jalen Tolbert (MIA),Jalen Tolbert,WR,MIA,Plays this week,8.2,3,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Theo Johnson (NYG),Theo Johnson,TE,NYG,Not projected this week,6.2,2,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83
+DJ Uiagalelei (LAC),DJ Uiagalelei,QB,LAC,Not projected this week,7.3,2,0.0,16.57,14.36,0.1,15.72,11.79,0.2,15.56,10.51,0.4,14.36,8.6,1.2,11.79,5.34,3.1,10.51,1.93
+Drew Lock (SEA),Drew Lock,QB,SEA,IR / reserve,9.1,2,0.0,16.57,14.36,0.1,15.72,11.79,0.2,15.56,10.51,0.5,14.36,8.6,1.7,11.79,5.34,3.8,10.51,1.93
+Justin Fields (KC),Justin Fields,QB,KC,Not projected this week,5.6,2,0.0,16.57,14.36,0.1,15.72,11.79,0.1,15.56,10.51,0.3,14.36,8.6,1.0,11.79,5.34,2.6,10.51,1.93
+Travis Homer (PIT),Travis Homer,RB,PIT,Not projected this week,1.4,2,0.0,11.51,5.13,0.1,10.38,3.04,0.2,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.1,9.24,2.75
+Cade Klubnik (NYJ),Cade Klubnik,QB,NYJ,Not projected this week,7.9,2,0.0,16.57,14.36,0.1,15.72,11.79,0.1,15.56,10.51,0.3,14.36,8.6,1.1,11.79,5.34,3.1,10.51,1.93
+Andrei Iosivas (CIN),Andrei Iosivas,WR,CIN,Plays this week,9.7,3,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Isaac TeSlaa (DET),Isaac TeSlaa,WR,DET,Plays this week,12.4,3,0.0,11.48,7.86,0.1,10.36,6.87,0.2,9.55,6.28,0.0,11.48,8.33,0.1,10.36,7.57,0.2,9.55,6.76
+Jalen McMillan (TB),Jalen McMillan,WR,TB,Plays this week,11.6,3,0.1,11.48,7.86,0.1,10.36,6.87,0.3,9.55,6.28,0.0,11.48,8.33,0.1,10.36,7.57,0.2,9.55,6.76
+Jordan Watkins (SF),Jordan Watkins,WR,SF,Plays this week,12.0,3,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Josh Williams (TB),Josh Williams,RB,TB,Plays this week,2.6,3,0.0,11.51,5.13,0.1,10.38,3.04,0.2,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.1,9.24,2.75
+Jordan James (SF),Jordan James,RB,SF,Plays this week,3.2,3,0.0,11.51,5.13,0.1,10.38,3.04,0.3,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.2,9.24,2.75
+Anthony Gould (IND),Anthony Gould,WR,IND,Plays this week,14.1,3,0.0,11.48,7.86,0.1,10.36,6.87,0.2,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Jaydn Ott (KC),Jaydn Ott,RB,KC,Plays this week,1.5,3,0.0,11.51,5.13,0.1,10.38,3.04,0.3,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.2,9.24,2.75
+Simi Fehoko (ARI),Simi Fehoko,WR,ARI,Plays this week,10.9,3,0.0,11.48,7.86,0.1,10.36,6.87,0.2,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Evan Engram (DEN),Evan Engram,TE,DEN,Plays this week,13.9,3,0.1,8.76,7.74,0.1,8.15,7.24,0.2,7.82,6.83,0.1,8.76,7.74,0.1,8.15,7.24,0.2,7.82,6.83
+Marvin Mims Jr. (DEN),Marvin Mims Jr.,WR,DEN,Plays this week,9.6,3,0.0,11.48,7.86,0.1,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.1,9.55,6.76
+Chimere Dike (TEN),Chimere Dike,WR,TEN,IR / reserve,3.4,2,0.1,11.48,7.86,0.1,10.36,6.87,0.2,9.55,6.28,0.1,11.48,8.33,0.1,10.36,7.57,0.2,9.55,6.76
+Lan Larison (NE),Lan Larison,RB,NE,Plays this week,2.1,3,0.0,11.51,5.13,0.1,10.38,3.04,0.3,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.2,9.24,2.75
+Darnell Washington (PIT),Darnell Washington,TE,PIT,Plays this week,13.6,3,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83,0.0,8.76,7.74,0.1,8.15,7.24,0.1,7.82,6.83
+Sam Roush (CHI),Sam Roush,TE,CHI,Plays this week,15.6,3,0.1,8.76,7.74,0.1,8.15,7.24,0.2,7.82,6.83,0.1,8.76,7.74,0.1,8.15,7.24,0.2,7.82,6.83
+Tutu Atwell (LA),Tutu Atwell,WR,LA,Plays this week,10.6,3,0.0,11.48,7.86,0.1,10.36,6.87,0.2,9.55,6.28,0.0,11.48,8.33,0.1,10.36,7.57,0.1,9.55,6.76
+Oronde Gadsden II (LAC),Oronde Gadsden II,TE,LAC,Plays this week,11.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+KeAndre Lambert-Smith (LAC),KeAndre Lambert-Smith,WR,LAC,Plays this week,2.5,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Charlie Kolar (LAC),Charlie Kolar,TE,LAC,Plays this week,10.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Max Klare (LA),Max Klare,TE,LA,Plays this week,10.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+CJ Daniels (LA),CJ Daniels,WR,LA,Plays this week,8.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jack Stoll (LA),Jack Stoll,TE,LA,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Derius Davis (LAC),Derius Davis,WR,LAC,Plays this week,2.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Cedric Tillman (NO),Cedric Tillman,WR,NO,Plays this week,5.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Oscar Delp (NO),Oscar Delp,TE,NO,Plays this week,6.7,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Noah Fant (NO),Noah Fant,TE,NO,Plays this week,13.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.1,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.1,7.82,6.83
+Efton Chism III (NE),Efton Chism III,WR,NE,Plays this week,9.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Will Kacmarek (MIA),Will Kacmarek,TE,MIA,Plays this week,7.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Cameron Latu (NE),Cameron Latu,TE,NE,Plays this week,0.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jeshaun Jones (MIN),Jeshaun Jones,WR,MIN,Plays this week,1.2,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Kenny Gainwell (TB),Kenny Gainwell,RB,TB,IR / reserve,0.0,2,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Davis Allen (LA),Davis Allen,TE,LA,IR / reserve,3.2,2,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Luke McCaffrey (WAS),Luke McCaffrey,WR,WAS,IR / reserve,0.0,2,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Tyler Shough (NO),Tyler Shough,QB,NO,Not projected this week,0.0,2,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.0,11.79,5.34,0.0,10.51,1.93
+Jadarian Price (SEA),Jadarian Price,RB,SEA,IR / reserve,0.0,2,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Joshua Dobbs (DET),Joshua Dobbs,QB,DET,Not projected this week,2.9,2,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.4,11.79,5.34,1.5,10.51,1.93
+Kaden Wetjen (PIT),Kaden Wetjen,WR,PIT,Not projected this week,1.4,2,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Michael Penix Jr. (ATL),Michael Penix Jr.,QB,ATL,IR / reserve,0.0,2,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.0,11.79,5.34,0.0,10.51,1.93
+CJ Donaldson (NO),CJ Donaldson,RB,NO,IR / reserve,0.0,2,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Seydou Traore (MIA),Seydou Traore,TE,MIA,IR / reserve,0.9,2,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Myles Price (MIN),Myles Price,WR,MIN,Not projected this week,2.9,2,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Kyle Allen (BUF),Kyle Allen,QB,BUF,Not projected this week,2.0,2,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.4,11.79,5.34,1.4,10.51,1.93
+Tyrod Taylor (GB),Tyrod Taylor,QB,GB,Not projected this week,5.2,2,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.5,11.79,5.34,1.9,10.51,1.93
+Carson Wentz (MIN),Carson Wentz,QB,MIN,Not projected this week,5.5,2,0.0,16.57,14.36,0.0,15.72,11.79,0.1,15.56,10.51,0.2,14.36,8.6,0.7,11.79,5.34,2.2,10.51,1.93
+Ian Thomas (LV),Ian Thomas,TE,LV,Plays this week,3.5,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jonnu Smith (GB),Jonnu Smith,TE,GB,Plays this week,12.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Max Hurleman (PIT),Max Hurleman,WR,PIT,Plays this week,7.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Roman Wilson (PIT),Roman Wilson,WR,PIT,Plays this week,4.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Lew Nichols III (PIT),Lew Nichols III,RB,PIT,Plays this week,1.0,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Nate Adkins (DEN),Nate Adkins,TE,DEN,Plays this week,5.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Ko Kieft (TB),Ko Kieft,TE,TB,Plays this week,0.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tyler Badie (DEN),Tyler Badie,RB,DEN,Plays this week,2.5,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Adam Trautman (DEN),Adam Trautman,TE,DEN,Plays this week,5.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Xavier Smith (LA),Xavier Smith,WR,LA,Plays this week,4.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Isaiah Williams (NYJ),Isaiah Williams,WR,NYJ,Plays this week,2.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jeremy Ruckert (NYJ),Jeremy Ruckert,TE,NYJ,Plays this week,2.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Kene Nwangwu (NYJ),Kene Nwangwu,RB,NYJ,Plays this week,1.0,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Jalin Hyatt (NYG),Jalin Hyatt,WR,NYG,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Chris Manhertz (NYG),Chris Manhertz,TE,NYG,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Thomas Fidone II (NYG),Thomas Fidone II,TE,NYG,Plays this week,3.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Isaiah Davis (NYJ),Isaiah Davis,RB,NYJ,Plays this week,3.4,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Eli Stowers (PHI),Eli Stowers,TE,PHI,Plays this week,9.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Luke Farrell (SF),Luke Farrell,TE,SF,Plays this week,4.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Brayden Willis (SF),Brayden Willis,TE,SF,Plays this week,1.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Demarcus Robinson (SF),Demarcus Robinson,WR,SF,Plays this week,8.2,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jalen Milroe (SEA),Jalen Milroe,QB,SEA,Plays this week,2.7,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.1,11.79,5.34,1.0,10.51,1.93
+Tory Horton (SEA),Tory Horton,WR,SEA,Plays this week,7.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Nick Kallerup (SEA),Nick Kallerup,TE,SEA,Plays this week,1.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Velus Jones Jr. (SEA),Velus Jones Jr.,RB,SEA,Plays this week,2.2,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Irvin Charles (SEA),Irvin Charles,WR,SEA,Plays this week,0.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Eric Saubert (SEA),Eric Saubert,TE,SEA,Plays this week,4.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Robert Tonyan (PIT),Robert Tonyan,TE,PIT,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jahdae Walker (CHI),Jahdae Walker,WR,CHI,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Zavion Thomas (CHI),Zavion Thomas,WR,CHI,Plays this week,8.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Qadir Ismail (CHI),Qadir Ismail,TE,CHI,Plays this week,4.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+John Metchie III (CAR),John Metchie III,WR,CAR,Plays this week,3.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Anthony Tyus III (CAR),Anthony Tyus III,RB,CAR,Plays this week,1.4,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Ja'Tavion Sanders (CAR),Ja'Tavion Sanders,TE,CAR,Plays this week,6.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Brycen Tremayne (CAR),Brycen Tremayne,WR,CAR,Plays this week,6.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Feleipe Franks (CAR),Feleipe Franks,TE,CAR,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Carter Runyon (LV),Carter Runyon,TE,LV,Plays this week,0.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Malik Benson (LV),Malik Benson,WR,LV,Plays this week,5.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Skyler Bell (BUF),Skyler Bell,WR,BUF,Plays this week,5.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Brennan Presley (LA),Brennan Presley,WR,LA,Plays this week,0.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+C.J. Williams (JAX),C.J. Williams,WR,JAX,Plays this week,1.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Skyy Moore (GB),Skyy Moore,WR,GB,Plays this week,1.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+DeAndre Carter (DET),DeAndre Carter,WR,DET,Plays this week,0.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jarrett Stidham (DEN),Jarrett Stidham,QB,DEN,Plays this week,1.9,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.1,11.79,5.34,0.9,10.51,1.93
+KaVontae Turpin (DAL),KaVontae Turpin,WR,DAL,Plays this week,4.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Isaiah Bond (CLE),Isaiah Bond,WR,CLE,Plays this week,6.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Mitchell Tinsley (CIN),Mitchell Tinsley,WR,CIN,Plays this week,1.5,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Joe Flacco (CIN),Joe Flacco,QB,CIN,Plays this week,5.2,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.1,11.79,5.34,1.4,10.51,1.93
+John FitzPatrick (KC),John FitzPatrick,TE,KC,Plays this week,1.5,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Kameron Johnson (TB),Kameron Johnson,WR,TB,Plays this week,1.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Payne Durham (TB),Payne Durham,TE,TB,Plays this week,0.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tanner McKee (PHI),Tanner McKee,QB,PHI,Plays this week,5.0,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.2,11.79,5.34,1.4,10.51,1.93
+Britain Covey (PHI),Britain Covey,WR,PHI,Plays this week,1.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Grant Calcaterra (PHI),Grant Calcaterra,TE,PHI,Plays this week,1.7,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Elijah Moore (PHI),Elijah Moore,WR,PHI,Plays this week,3.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Johnny Mundt (PHI),Johnny Mundt,TE,PHI,Plays this week,1.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Zach Ertz (PHI),Zach Ertz,TE,PHI,Plays this week,7.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jackson Hawes (BUF),Jackson Hawes,TE,BUF,Plays this week,2.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Keleki Latu (BUF),Keleki Latu,TE,BUF,Plays this week,1.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tyrell Shavers (BUF),Tyrell Shavers,WR,BUF,Plays this week,3.2,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Mitchell Evans (CAR),Mitchell Evans,TE,CAR,Plays this week,12.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Dawson Knox (BUF),Dawson Knox,TE,BUF,Plays this week,8.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+James Mitchell (DAL),James Mitchell,TE,DAL,Plays this week,0.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Camden Brown (DAL),Camden Brown,WR,DAL,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Brevyn Spann-Ford (DAL),Brevyn Spann-Ford,TE,DAL,Plays this week,10.4,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Luke Schoonmaker (DAL),Luke Schoonmaker,TE,DAL,Plays this week,2.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Sam Howell (DAL),Sam Howell,QB,DAL,Plays this week,4.7,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.4,11.79,5.34,1.9,10.51,1.93
+Carsen Ryan (CLE),Carsen Ryan,TE,CLE,Plays this week,2.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tahj Brooks (CIN),Tahj Brooks,RB,CIN,Plays this week,3.3,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.1,9.24,2.75
+Malachi Corley (CLE),Malachi Corley,WR,CLE,Plays this week,1.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Blake Whiteheart (CLE),Blake Whiteheart,TE,CLE,Plays this week,3.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Zaire Mitchell-Paden (CLE),Zaire Mitchell-Paden,TE,CLE,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tylan Wallace (CLE),Tylan Wallace,WR,CLE,Plays this week,2.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Cam Grandy (CIN),Cam Grandy,TE,CIN,Plays this week,1.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Drew Sample (CIN),Drew Sample,TE,CIN,Plays this week,5.0,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jack Endries (CIN),Jack Endries,TE,CIN,Plays this week,13.5,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Colbie Young (CIN),Colbie Young,WR,CIN,Plays this week,7.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Beaux Collins (ATL),Beaux Collins,WR,ATL,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Dyami Brown (WAS),Dyami Brown,WR,WAS,Plays this week,1.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Ben Sinnott (WAS),Ben Sinnott,TE,WAS,Plays this week,8.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Colson Yankoff (WAS),Colson Yankoff,TE,WAS,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+John Bates (WAS),John Bates,TE,WAS,Plays this week,6.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Van Jefferson (WAS),Van Jefferson,WR,WAS,Plays this week,9.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Nick Muse (ATL),Nick Muse,TE,ATL,Plays this week,0.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Xavier Restrepo (TEN),Xavier Restrepo,WR,TEN,Plays this week,5.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+David Martin-Robinson (TEN),David Martin-Robinson,TE,TEN,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Daniel Bellinger (TEN),Daniel Bellinger,TE,TEN,Plays this week,8.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Julius Chestnut (TEN),Julius Chestnut,RB,TEN,Plays this week,1.1,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Kylen Granson (TEN),Kylen Granson,TE,TEN,Plays this week,1.7,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Calvin Ridley (TEN),Calvin Ridley,WR,TEN,Plays this week,9.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Bauer Sharp (TB),Bauer Sharp,TE,TB,Plays this week,3.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tez Johnson (TB),Tez Johnson,WR,TB,Plays this week,9.0,3,0.0,11.48,7.86,0.0,10.36,6.87,0.1,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jacob Cowing (SF),Jacob Cowing,WR,SF,Plays this week,0.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Malik McClain (NYJ),Malik McClain,WR,NYJ,Plays this week,0.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Tim Patrick (NYJ),Tim Patrick,WR,NYJ,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Barion Brown (NO),Barion Brown,WR,NO,Plays this week,6.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Bryce Lance (NO),Bryce Lance,WR,NO,Plays this week,6.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Kyle Williams (NE),Kyle Williams,WR,NE,Plays this week,8.3,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Greg Dortch (BUF),Greg Dortch,WR,BUF,Plays this week,1.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Josh Johnson (ARI),Josh Johnson,QB,ARI,Plays this week,9.1,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.6,11.79,5.34,2.8,10.51,1.93
+Hunter Long (ARI),Hunter Long,TE,ARI,Plays this week,3.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Nick Vannett (BAL),Nick Vannett,TE,BAL,Plays this week,1.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Josh Cuevas (BAL),Josh Cuevas,TE,BAL,Plays this week,8.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Brock Wright (DET),Brock Wright,TE,DET,Plays this week,4.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Marlin Klein (HOU),Marlin Klein,TE,HOU,Plays this week,10.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Pharaoh Brown (IND),Pharaoh Brown,TE,IND,Plays this week,1.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Andrew Armstrong (KC),Andrew Armstrong,WR,KC,Plays this week,1.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jake Briningstool (KC),Jake Briningstool,TE,KC,Plays this week,1.7,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Noah Gray (KC),Noah Gray,TE,KC,Plays this week,9.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tanner Koziol (JAX),Tanner Koziol,TE,JAX,Plays this week,3.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Quintin Morris (JAX),Quintin Morris,TE,JAX,Plays this week,0.8,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Nate Boerkircher (JAX),Nate Boerkircher,TE,JAX,Plays this week,10.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+LeQuint Allen Jr. (JAX),LeQuint Allen Jr.,RB,JAX,Plays this week,4.6,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Foster Moreau (HOU),Foster Moreau,TE,HOU,Plays this week,3.9,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Deion Burks (IND),Deion Burks,WR,IND,Plays this week,4.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Andrew Ogletree (IND),Andrew Ogletree,TE,IND,Plays this week,3.4,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Quez Watkins (IND),Quez Watkins,WR,IND,Plays this week,4.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Ashton Dulin (IND),Ashton Dulin,WR,IND,Plays this week,4.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Xavier Gipson (NYG),Xavier Gipson,WR,NYG,Plays this week,2.2,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Ben Yurosek (MIN),Ben Yurosek,TE,MIN,Plays this week,4.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tai Felton (MIN),Tai Felton,WR,MIN,Plays this week,7.4,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+DeeJay Dallas (MIN),DeeJay Dallas,RB,MIN,Plays this week,2.1,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Cody White (MIN),Cody White,WR,MIN,Plays this week,2.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Jameis Winston (NYG),Jameis Winston,QB,NYG,Plays this week,5.8,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.6,11.79,5.34,2.3,10.51,1.93
+Cade Stover (HOU),Cade Stover,TE,HOU,Plays this week,1.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Nikko Remigio (HOU),Nikko Remigio,WR,HOU,Plays this week,1.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+J. Michael Sturdivant (GB),J. Michael Sturdivant,WR,GB,Plays this week,1.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Mark Redman (GB),Mark Redman,TE,GB,Plays this week,4.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Bo Melton (GB),Bo Melton,WR,GB,Plays this week,3.8,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Tyler Conklin (DET),Tyler Conklin,TE,DET,Plays this week,2.6,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Jacob Saylors (DET),Jacob Saylors,RB,DET,Plays this week,1.1,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Tay Martin (DET),Tay Martin,WR,DET,Plays this week,1.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Troy Franklin (DEN),Troy Franklin,WR,DEN,Plays this week,7.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Matthew Hibner (BAL),Matthew Hibner,TE,BAL,Plays this week,5.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Elijah Sarratt (BAL),Elijah Sarratt,WR,BAL,Plays this week,6.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Gage Larvadain (BAL),Gage Larvadain,WR,BAL,Plays this week,1.1,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Rasheen Ali (BAL),Rasheen Ali,RB,BAL,Plays this week,1.4,3,0.0,11.51,5.13,0.0,10.38,3.04,0.1,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Devontez Walker (BAL),Devontez Walker,WR,BAL,Plays this week,4.7,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Olamide Zaccheaus (ATL),Olamide Zaccheaus,WR,ATL,Plays this week,6.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Chris Blair (ATL),Chris Blair,WR,ATL,Plays this week,1.9,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Charlie Woerner (ATL),Charlie Woerner,TE,ATL,Plays this week,3.5,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Austin Hooper (ATL),Austin Hooper,TE,ATL,Plays this week,4.1,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Teagan Quitoriano (ARI),Teagan Quitoriano,TE,ARI,Plays this week,2.2,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Ke'Shawn Williams (ARI),Ke'Shawn Williams,WR,ARI,Plays this week,1.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Kedon Slovis (ARI),Kedon Slovis,QB,ARI,Plays this week,13.8,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.1,14.36,8.6,0.9,11.79,5.34,4.0,10.51,1.93
+Elijah Higgins (ARI),Elijah Higgins,TE,ARI,Plays this week,5.3,3,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Marcus Mariota (WAS),Marcus Mariota,QB,WAS,Plays this week,6.0,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.4,11.79,5.34,2.0,10.51,1.93
+A.J. Brown (NE),A.J. Brown,WR,NE,IR / reserve,0.0,2,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Stephen Carlson (CHI),Stephen Carlson,TE,CHI,Not projected this week,0.0,2,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Tucker Kraft (GB),Tucker Kraft,TE,GB,Not projected this week,0.0,2,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Gavin Bartholomew (MIN),Gavin Bartholomew,TE,MIN,Not projected this week,0.0,2,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83,0.0,8.76,7.74,0.0,8.15,7.24,0.0,7.82,6.83
+Dareke Young (LV),Dareke Young,WR,LV,Plays this week,1.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
+Aidan O'Connell (LV),Aidan O'Connell,QB,LV,Plays this week,3.2,3,0.0,16.57,14.36,0.0,15.72,11.79,0.0,15.56,10.51,0.0,14.36,8.6,0.2,11.79,5.34,1.4,10.51,1.93
+Dylan Laube (LV),Dylan Laube,RB,LV,Plays this week,1.2,3,0.0,11.51,5.13,0.0,10.38,3.04,0.0,9.24,2.29,0.0,11.51,5.77,0.0,10.38,4.42,0.0,9.24,2.75
+Behren Morton (NE),Behren Morton,QB,NE,Not projected this week,3.1,2,0.0,16.57,14.36,0.0,15.72,11.79,0.1,15.56,10.51,0.2,14.36,8.6,0.6,11.79,5.34,1.8,10.51,1.93
+Jalen Reagor (MIA),Jalen Reagor,WR,MIA,Plays this week,1.6,3,0.0,11.48,7.86,0.0,10.36,6.87,0.0,9.55,6.28,0.0,11.48,8.33,0.0,10.36,7.57,0.0,9.55,6.76
