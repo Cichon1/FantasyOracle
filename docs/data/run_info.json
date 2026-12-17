@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:52:40+00:00",
+ "updated": "2026-12-17T07:03:14+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 14,
@@ -8,22 +8,22 @@
  "steps": [
   {
    "step": "bash",
-   "seconds": 44,
+   "seconds": 42,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 38,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 29,
+   "seconds": 34,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 14,
+   "seconds": 16,
    "ok": true
   }
  ],
@@ -58,11 +58,11 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.976,
+    "sleeper": 0.977,
     "espn": 1.0
    },
    "availability": {
-    "designated": 0,
+    "designated": 3,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
@@ -109,7 +109,7 @@
    "WR/TE": 81
   },
   "experts_ros_date": "2026-12-11 00:00:00",
-  "seconds": 13,
+  "seconds": 15,
   "model_cache": {
    "hit": 18,
    "miss": 0,
@@ -118,12 +118,12 @@
   "top": {
    "QB": [
     [
-     "Josh Allen",
-     64.2
+     "Joe Burrow",
+     63.9
     ],
     [
-     "Joe Burrow",
-     62.4
+     "Josh Allen",
+     62.7
     ],
     [
      "Brock Purdy",
@@ -141,7 +141,7 @@
     ],
     [
      "Jahmyr Gibbs",
-     57.7
+     57.9
     ]
    ],
    "TE": [
@@ -161,27 +161,27 @@
    "WR": [
     [
      "Ja'Marr Chase",
-     64.7
+     64.5
+    ],
+    [
+     "Jaxon Smith-Njigba",
+     57.6
     ],
     [
      "CeeDee Lamb",
      55.3
-    ],
-    [
-     "Jaxon Smith-Njigba",
-     53.9
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 15,
-  "nfl_rows": 255,
-  "nfl_matched": 255,
+  "nfl_rows": 278,
+  "nfl_matched": 278,
   "nfl_unmatched": [],
-  "espn_out": 42,
+  "espn_out": 53,
   "espn_unmatched": [],
-  "hash": "788b0c15fc1d",
+  "hash": "2b3e23283d7b",
   "manual_out": [
    "Colston Loveland",
    "Cole Kmet",
@@ -198,7 +198,7 @@
    "Travis Homer",
    "Jadarian Price"
   ],
-  "rows_added": 230,
-  "values_updated": 1
+  "rows_added": 255,
+  "values_updated": 25
  }
 }
