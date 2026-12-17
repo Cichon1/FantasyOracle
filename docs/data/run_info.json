@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-17T07:03:14+00:00",
+ "updated": "2026-12-17T14:10:45+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 14,
  "games_started": false,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters",
  "steps": [
   {
    "step": "bash",
-   "seconds": 42,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 38,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 34,
+   "seconds": 161,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 16,
+   "seconds": 39,
    "ok": true
   }
  ],
@@ -88,8 +88,8 @@
   "week": 15,
   "next_frames": [],
   "last_week": 17,
-  "players": 466,
-  "out_this_week": 48,
+  "players": 465,
+  "out_this_week": 47,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
@@ -99,35 +99,35 @@
    "stale_players": [],
    "manual_out_skipped": 6,
    "not_expected_next_game": [],
-   "out_last_row": 29,
+   "out_last_row": 28,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 99,
-   "WR/TE": 81
+   "RB": 124,
+   "WR/TE": 82
   },
   "experts_ros_date": "2026-12-11 00:00:00",
-  "seconds": 15,
+  "seconds": 38,
   "model_cache": {
-   "hit": 18,
-   "miss": 0,
+   "hit": 0,
+   "miss": 18,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     63.9
+     63.7
     ],
     [
      "Josh Allen",
-     62.7
+     62.5
     ],
     [
      "Brock Purdy",
-     60.9
+     61.1
     ]
    ],
    "RB": [
@@ -137,7 +137,7 @@
     ],
     [
      "Kenneth Walker III",
-     60.1
+     60.3
     ],
     [
      "Jahmyr Gibbs",
@@ -147,29 +147,29 @@
    "TE": [
     [
      "Trey McBride",
-     43.6
+     43.1
     ],
     [
      "George Kittle",
-     41.1
+     40.9
     ],
     [
      "Brock Bowers",
-     37.6
+     38.1
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     64.5
+     64.6
     ],
     [
      "Jaxon Smith-Njigba",
-     57.6
+     57.9
     ],
     [
      "CeeDee Lamb",
-     55.3
+     55.9
     ]
    ]
   }
@@ -198,7 +198,7 @@
    "Travis Homer",
    "Jadarian Price"
   ],
-  "rows_added": 255,
-  "values_updated": 25
+  "rows_added": 33,
+  "values_updated": 1
  }
 }
