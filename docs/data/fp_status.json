@@ -1,23 +1,23 @@
 {
- "pulled_at": "2026-12-17T15:18-05:00",
+ "pulled_at": "2026-12-18T15:19-05:00",
  "cutoff_ros": "2026-12-14T23:35-05:00",
  "cutoff_weekly": "2026-12-14T23:35-05:00",
  "experts": {
   "weekly|QB": {
-   "default": 28,
-   "recent": 42
+   "default": 44,
+   "recent": 58
   },
   "weekly|RB": {
-   "default": 24,
-   "recent": 40
+   "default": 39,
+   "recent": 46
   },
   "weekly|WR": {
-   "default": 24,
-   "recent": 40
+   "default": 39,
+   "recent": 45
   },
   "weekly|TE": {
-   "default": 24,
-   "recent": 40
+   "default": 39,
+   "recent": 50
   },
   "ros|QB": {
    "default": 3,

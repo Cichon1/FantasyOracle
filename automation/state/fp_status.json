@@ -1,71 +1,71 @@
 {
- "pulled_at": "2026-12-17T15:18-05:00",
+ "pulled_at": "2026-12-18T15:19-05:00",
  "pages": 8,
  "expert_pages": 45,
  "errors": [],
- "expert_pages_waiting": 28,
+ "expert_pages_waiting": 35,
  "cutoff_ros": "2026-12-14T23:35-05:00",
  "cutoff_weekly": "2026-12-14T23:35-05:00",
  "panels": {
   "weekly|QB": {
-   "default": 28,
-   "recent": 42,
+   "default": 44,
+   "recent": 58,
    "recent_acc": 20,
-   "listed": 101,
-   "public_pages": 58,
+   "listed": 147,
+   "public_pages": 75,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 78,
-    "recent": 35,
+    "default": 75,
+    "recent": 36,
     "recent_acc": 36
    },
-   "agree_recent": 0.996,
-   "agree_recent_acc": 0.997
+   "agree_recent": 0.997,
+   "agree_recent_acc": 0.996
   },
   "weekly|RB": {
-   "default": 24,
-   "recent": 40,
+   "default": 39,
+   "recent": 46,
    "recent_acc": 20,
-   "listed": 95,
-   "public_pages": 53,
+   "listed": 137,
+   "public_pages": 68,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 118,
-    "recent": 97,
-    "recent_acc": 94
+    "default": 126,
+    "recent": 100,
+    "recent_acc": 98
    },
-   "agree_recent": 0.991,
-   "agree_recent_acc": 0.99
+   "agree_recent": 0.99,
+   "agree_recent_acc": 0.994
   },
   "weekly|WR": {
-   "default": 24,
-   "recent": 40,
+   "default": 39,
+   "recent": 45,
    "recent_acc": 20,
-   "listed": 95,
-   "public_pages": 53,
+   "listed": 137,
+   "public_pages": 68,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 176,
-    "recent": 110,
-    "recent_acc": 110
+    "default": 194,
+    "recent": 111,
+    "recent_acc": 137
    },
-   "agree_recent": 0.987,
-   "agree_recent_acc": 0.986
+   "agree_recent": 0.986,
+   "agree_recent_acc": 0.988
   },
   "weekly|TE": {
-   "default": 24,
-   "recent": 40,
+   "default": 39,
+   "recent": 50,
    "recent_acc": 20,
-   "listed": 95,
-   "public_pages": 53,
+   "listed": 137,
+   "public_pages": 68,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 73,
-    "recent": 38,
-    "recent_acc": 41
+    "default": 114,
+    "recent": 45,
+    "recent_acc": 59
    },
-   "agree_recent": 0.998,
-   "agree_recent_acc": 0.996
+   "agree_recent": 0.994,
+   "agree_recent_acc": 0.994
   },
   "ros|QB": {
    "default": 3,
@@ -128,5 +128,5 @@
    "agree_recent_acc": 0.932
   }
  },
- "stamp": "8e2f3cb2bd5a"
+ "stamp": "4ffe1d8e7f85"
 }
