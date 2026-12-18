@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T14:55:48+00:00",
+ "updated": "2026-12-18T19:40:17+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,expected_points",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 36,
+   "seconds": 44,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 188,
+   "seconds": 42,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 51,
+   "seconds": 50,
    "ok": true
   }
  ],
@@ -58,12 +58,12 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.979,
+    "sleeper": 0.97,
     "espn": 1.0
    },
    "availability": {
     "designated": 1,
-    "news_unlikely": 1,
+    "news_unlikely": 2,
     "unlikely_play": 0.15
    }
   },
@@ -111,10 +111,10 @@
    "WR/TE": 56
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 50,
+  "seconds": 49,
   "model_cache": {
-   "hit": 18,
-   "miss": 9,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
@@ -125,7 +125,7 @@
     ],
     [
      "Joe Burrow",
-     60.0
+     60.3
     ],
     [
      "Jordan Love",
@@ -134,16 +134,16 @@
    ],
    "RB": [
     [
-     "Jahmyr Gibbs",
+     "Kenneth Walker III",
      60.4
     ],
     [
-     "Kenneth Walker III",
-     57.3
+     "James Cook",
+     57.0
     ],
     [
-     "James Cook",
-     56.7
+     "Bijan Robinson",
+     54.5
     ]
    ],
    "TE": [
@@ -181,9 +181,11 @@
   "nfl_rows": 333,
   "nfl_matched": 333,
   "nfl_unmatched": [],
-  "espn_out": 74,
-  "espn_unmatched": [],
-  "hash": "e43a060f0f97",
+  "espn_out": 91,
+  "espn_unmatched": [
+   "Drew Ogletree (IND)"
+  ],
+  "hash": "c0e93ca0b2f7",
   "manual_out": [
    "Colston Loveland",
    "Xavier Legette",
