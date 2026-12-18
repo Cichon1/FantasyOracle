@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T08:02:18+00:00",
+ "updated": "2026-12-18T14:55:48+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,expert_rankings,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,expected_points",
  "steps": [
   {
    "step": "bash",
-   "seconds": 34,
+   "seconds": 36,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 165,
+   "seconds": 188,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 70,
+   "seconds": 51,
    "ok": true
   }
  ],
@@ -111,39 +111,39 @@
    "WR/TE": 56
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 69,
+  "seconds": 50,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 18,
+   "miss": 9,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     63.6
+     63.4
     ],
     [
      "Joe Burrow",
-     60.5
+     60.0
     ],
     [
      "Jordan Love",
-     56.5
+     56.3
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     59.9
+     60.4
     ],
     [
      "Kenneth Walker III",
-     57.1
+     57.3
     ],
     [
      "James Cook",
-     56.5
+     56.7
     ]
    ],
    "TE": [
@@ -156,8 +156,8 @@
      39.9
     ],
     [
-     "Harold Fannin Jr.",
-     35.9
+     "Isaiah Likely",
+     36.8
     ]
    ],
    "WR": [
