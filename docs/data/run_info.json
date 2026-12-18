@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-17T22:51:14+00:00",
+ "updated": "2026-12-18T02:03:34+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 14,
- "games_started": false,
- "reason": "schedule_and_lines,fp_rankings,injury_news",
+ "games_started": true,
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 43,
+   "seconds": 38,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -23,27 +23,27 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 357,
+   "seconds": 37,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 44,
+   "seconds": 17,
    "ok": true
   }
  ],
@@ -58,7 +58,7 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.972,
+    "sleeper": 0.968,
     "espn": 1.0
    },
    "availability": {
@@ -89,12 +89,12 @@
   "next_frames": [],
   "last_week": 17,
   "players": 463,
-  "out_this_week": 45,
+  "out_this_week": 46,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 418,
+   "checked": 417,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 6,
@@ -109,10 +109,10 @@
    "WR/TE": 50
   },
   "experts_ros_date": "2026-12-17 00:00:00",
-  "seconds": 42,
+  "seconds": 16,
   "model_cache": {
-   "hit": 0,
-   "miss": 18,
+   "hit": 18,
+   "miss": 0,
    "on": true
   },
   "top": {
@@ -123,7 +123,7 @@
     ],
     [
      "Josh Allen",
-     62.6
+     62.8
     ],
     [
      "Brock Purdy",
@@ -133,7 +133,7 @@
    "RB": [
     [
      "Christian McCaffrey",
-     63.2
+     64.0
     ],
     [
      "Jahmyr Gibbs",
@@ -141,7 +141,7 @@
     ],
     [
      "Kenneth Walker III",
-     57.9
+     57.6
     ]
    ],
    "TE": [
@@ -155,7 +155,7 @@
     ],
     [
      "Brock Bowers",
-     37.9
+     37.6
     ]
    ],
    "WR": [
@@ -179,9 +179,9 @@
   "nfl_rows": 278,
   "nfl_matched": 278,
   "nfl_unmatched": [],
-  "espn_out": 65,
+  "espn_out": 75,
   "espn_unmatched": [],
-  "hash": "4433151a3a2e",
+  "hash": "aa3eb100807c",
   "manual_out": [
    "Colston Loveland",
    "Xavier Legette",
@@ -199,7 +199,7 @@
    "Travis Homer",
    "Jadarian Price"
   ],
-  "rows_added": 34,
+  "rows_added": 43,
   "values_updated": 1
  }
 }
