@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-18T02:03:34+00:00",
+ "updated": "2026-12-18T08:02:18+00:00",
  "season": 2026,
  "projection_week": 15,
- "results_week": 14,
+ "results_week": 15,
  "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,expert_rankings,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 34,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 37,
+   "seconds": 165,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 17,
+   "seconds": 70,
    "ok": true
   }
  ],
@@ -52,24 +52,24 @@
   "season": 2026,
   "week": 15,
   "inactives": {
-   "nflverse_roster": 0,
-   "total": 0
+   "nflverse_roster": 6,
+   "total": 6
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.968,
+    "sleeper": 0.979,
     "espn": 1.0
    },
    "availability": {
-    "designated": 3,
+    "designated": 1,
     "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 418,
-  "upcoming": 418,
+  "players": 415,
+  "upcoming": 391,
   "season_scoreboard": {
    "model": 0.3986,
    "experts": 0.3955,
@@ -86,102 +86,104 @@
   "mode": "ros",
   "season": 2026,
   "week": 15,
-  "next_frames": [],
+  "next_frames": [
+   16
+  ],
   "last_week": 17,
   "players": 463,
-  "out_this_week": 46,
+  "out_this_week": 49,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 0,
+  "next_game_rows": 23,
   "freshness": {
-   "checked": 417,
+   "checked": 414,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 6,
    "not_expected_next_game": [],
-   "out_last_row": 25,
+   "out_last_row": 28,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 74,
-   "WR/TE": 50
+   "RB": 198,
+   "WR/TE": 56
   },
-  "experts_ros_date": "2026-12-17 00:00:00",
-  "seconds": 16,
+  "experts_ros_date": "2026-12-18 00:00:00",
+  "seconds": 69,
   "model_cache": {
-   "hit": 18,
-   "miss": 0,
+   "hit": 0,
+   "miss": 27,
    "on": true
   },
   "top": {
    "QB": [
     [
-     "Joe Burrow",
-     64.1
-    ],
-    [
      "Josh Allen",
-     62.8
+     63.6
     ],
     [
-     "Brock Purdy",
-     61.2
+     "Joe Burrow",
+     60.5
+    ],
+    [
+     "Jordan Love",
+     56.5
     ]
    ],
    "RB": [
     [
-     "Christian McCaffrey",
-     64.0
-    ],
-    [
      "Jahmyr Gibbs",
-     60.1
+     59.9
     ],
     [
      "Kenneth Walker III",
-     57.6
+     57.1
+    ],
+    [
+     "James Cook",
+     56.5
     ]
    ],
    "TE": [
     [
-     "Trey McBride",
-     43.5
-    ],
-    [
-     "George Kittle",
-     40.9
-    ],
-    [
      "Brock Bowers",
-     37.6
+     43.7
+    ],
+    [
+     "Trey McBride",
+     39.9
+    ],
+    [
+     "Harold Fannin Jr.",
+     35.9
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     63.8
+     63.4
     ],
     [
      "Jaxon Smith-Njigba",
-     57.3
+     57.6
     ],
     [
      "CeeDee Lamb",
-     55.5
+     56.0
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 15,
-  "nfl_rows": 278,
-  "nfl_matched": 278,
+  "nfl_rows": 333,
+  "nfl_matched": 333,
   "nfl_unmatched": [],
-  "espn_out": 75,
+  "espn_out": 74,
   "espn_unmatched": [],
-  "hash": "aa3eb100807c",
+  "hash": "e43a060f0f97",
   "manual_out": [
    "Colston Loveland",
    "Xavier Legette",
@@ -199,7 +201,7 @@
    "Travis Homer",
    "Jadarian Price"
   ],
-  "rows_added": 43,
-  "values_updated": 1
+  "rows_added": 39,
+  "values_updated": 0
  }
 }
