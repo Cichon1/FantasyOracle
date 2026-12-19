@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-18T23:05:05+00:00",
+ "updated": "2026-12-19T02:00:19+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "schedule_and_lines,fp_rankings,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 42,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 28,
+   "seconds": 22,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 32,
+   "seconds": 35,
    "ok": true
   }
  ],
@@ -111,17 +111,17 @@
    "WR/TE": 56
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 32,
+  "seconds": 35,
   "model_cache": {
-   "hit": 27,
-   "miss": 0,
+   "hit": 18,
+   "miss": 9,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     64.1
+     65.1
     ],
     [
      "Joe Burrow",
@@ -129,7 +129,7 @@
     ],
     [
      "Jordan Love",
-     56.0
+     56.5
     ]
    ],
    "RB": [
@@ -143,7 +143,7 @@
     ],
     [
      "James Cook",
-     55.7
+     56.0
     ]
    ],
    "TE": [
@@ -185,7 +185,7 @@
   "espn_unmatched": [
    "Drew Ogletree (IND)"
   ],
-  "hash": "b2b44e20e2a0",
+  "hash": "9fb0fe24eec3",
   "manual_out": [
    "Colston Loveland",
    "Xavier Legette",
@@ -203,7 +203,7 @@
    "Travis Homer",
    "Jadarian Price"
   ],
-  "rows_added": 60,
+  "rows_added": 59,
   "values_updated": 183
  }
 }
