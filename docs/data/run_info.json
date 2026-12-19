@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T18:14:00+00:00",
+ "updated": "2026-12-19T21:40:00+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 35,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 31,
    "ok": true
   },
   {
@@ -99,7 +99,7 @@
    "checked": 400,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 6,
+   "manual_out_skipped": 8,
    "not_expected_next_game": [],
    "out_last_row": 41,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
@@ -125,11 +125,11 @@
     ],
     [
      "Joe Burrow",
-     59.8
+     60.0
     ],
     [
      "Jordan Love",
-     56.3
+     56.0
     ]
    ],
    "RB": [
@@ -156,22 +156,22 @@
      40.1
     ],
     [
-     "Harold Fannin Jr.",
-     36.0
+     "Isaiah Likely",
+     35.4
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     62.1
+     62.6
     ],
     [
      "Jaxon Smith-Njigba",
-     58.1
+     58.4
     ],
     [
      "CeeDee Lamb",
-     56.2
+     56.5
     ]
    ]
   }
@@ -181,13 +181,15 @@
   "nfl_rows": 353,
   "nfl_matched": 353,
   "nfl_unmatched": [],
-  "espn_out": 107,
+  "espn_out": 110,
   "espn_unmatched": [
    "Drew Ogletree (IND)"
   ],
-  "hash": "be0a3a17f6b3",
+  "hash": "2b69ec4f57bf",
   "manual_out": [
    "Colston Loveland",
+   "Devontez Walker",
+   "Feleipe Franks",
    "Xavier Legette",
    "Cole Kmet",
    "Stephen Carlson",
@@ -202,9 +204,9 @@
    "A.J. Brown",
    "Jaxson Dart",
    "Travis Homer",
-   "Jadarian Price"
+   "Dyami Brown"
   ],
-  "rows_added": 38,
+  "rows_added": 43,
   "values_updated": 0
  }
 }
