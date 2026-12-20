@@ -1,71 +1,71 @@
 {
- "pulled_at": "2026-12-18T15:19-05:00",
+ "pulled_at": "2026-12-20T18:05-05:00",
  "pages": 8,
  "expert_pages": 45,
  "errors": [],
- "expert_pages_waiting": 35,
+ "expert_pages_waiting": 45,
  "cutoff_ros": "2026-12-14T23:35-05:00",
- "cutoff_weekly": "2026-12-14T23:35-05:00",
+ "cutoff_weekly": "2026-12-18T16:00-05:00",
  "panels": {
   "weekly|QB": {
    "default": 44,
-   "recent": 58,
+   "recent": 43,
    "recent_acc": 20,
-   "listed": 147,
-   "public_pages": 75,
+   "listed": 165,
+   "public_pages": 81,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 75,
-    "recent": 36,
-    "recent_acc": 36
+    "default": 65,
+    "recent": 34,
+    "recent_acc": 32
    },
    "agree_recent": 0.997,
-   "agree_recent_acc": 0.996
+   "agree_recent_acc": 0.997
   },
   "weekly|RB": {
-   "default": 39,
-   "recent": 46,
+   "default": 38,
+   "recent": 40,
    "recent_acc": 20,
-   "listed": 137,
-   "public_pages": 68,
+   "listed": 154,
+   "public_pages": 74,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 126,
-    "recent": 100,
-    "recent_acc": 98
+    "default": 116,
+    "recent": 91,
+    "recent_acc": 93
    },
-   "agree_recent": 0.99,
-   "agree_recent_acc": 0.994
+   "agree_recent": 0.979,
+   "agree_recent_acc": 0.984
   },
   "weekly|WR": {
-   "default": 39,
-   "recent": 45,
+   "default": 38,
+   "recent": 40,
    "recent_acc": 20,
-   "listed": 137,
-   "public_pages": 68,
+   "listed": 154,
+   "public_pages": 74,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 194,
-    "recent": 111,
-    "recent_acc": 137
+    "default": 172,
+    "recent": 109,
+    "recent_acc": 111
    },
-   "agree_recent": 0.986,
-   "agree_recent_acc": 0.988
+   "agree_recent": 0.983,
+   "agree_recent_acc": 0.985
   },
   "weekly|TE": {
-   "default": 39,
-   "recent": 50,
+   "default": 34,
+   "recent": 37,
    "recent_acc": 20,
-   "listed": 137,
-   "public_pages": 68,
+   "listed": 154,
+   "public_pages": 74,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 114,
-    "recent": 45,
-    "recent_acc": 59
+    "default": 111,
+    "recent": 39,
+    "recent_acc": 42
    },
-   "agree_recent": 0.994,
-   "agree_recent_acc": 0.994
+   "agree_recent": 0.989,
+   "agree_recent_acc": 0.988
   },
   "ros|QB": {
    "default": 3,
@@ -128,5 +128,5 @@
    "agree_recent_acc": 0.932
   }
  },
- "stamp": "4ffe1d8e7f85"
+ "stamp": "f56b6a458d3c"
 }
