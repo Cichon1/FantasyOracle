@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T10:28:18+00:00",
+ "updated": "2026-12-20T15:52:19+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "schedule_and_lines,snap_counts,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 33,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 6,
+   "seconds": 4,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 232,
+   "seconds": 167,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 90,
+   "seconds": 66,
    "ok": true
   }
  ],
@@ -58,12 +58,12 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.985,
+    "sleeper": 0.98,
     "espn": 1.0
    },
    "availability": {
     "designated": 14,
-    "news_unlikely": 2,
+    "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
@@ -104,14 +104,14 @@
    "out_last_row": 38,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47937,
+  "training_snapshots": 47938,
   "rounds": {
    "QB": 50,
-   "RB": 82,
-   "WR/TE": 72
+   "RB": 74,
+   "WR/TE": 53
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 89,
+  "seconds": 65,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -121,25 +121,25 @@
    "QB": [
     [
      "Joe Burrow",
-     60.5
+     60.1
     ],
     [
      "Jordan Love",
-     57.0
+     57.4
     ],
     [
-     "Patrick Mahomes",
-     53.8
+     "Cam Ward",
+     53.6
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     60.8
+     61.2
     ],
     [
      "Kenneth Walker III",
-     59.1
+     59.2
     ],
     [
      "Bijan Robinson",
@@ -149,15 +149,15 @@
    "TE": [
     [
      "Brock Bowers",
-     44.0
+     43.7
     ],
     [
      "Trey McBride",
-     40.5
+     40.0
     ],
     [
      "Isaiah Likely",
-     35.7
+     36.2
     ]
    ],
    "WR": [
@@ -167,11 +167,11 @@
     ],
     [
      "CeeDee Lamb",
-     56.4
+     56.1
     ],
     [
      "Amon-Ra St. Brown",
-     53.2
+     53.0
     ]
    ]
   }
@@ -181,11 +181,11 @@
   "nfl_rows": 354,
   "nfl_matched": 354,
   "nfl_unmatched": [],
-  "espn_out": 123,
+  "espn_out": 122,
   "espn_unmatched": [
    "Drew Ogletree (IND)"
   ],
-  "hash": "f5e175257583",
+  "hash": "cbc22b2b8bfb",
   "manual_out": [
    "Colston Loveland",
    "Devontez Walker",
@@ -204,7 +204,7 @@
    "Travis Homer",
    "Dyami Brown"
   ],
-  "rows_added": 48,
+  "rows_added": 47,
   "values_updated": 0
  }
 }
