@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T21:41:26+00:00",
+ "at": "2026-12-20T23:24:46+00:00",
  "week": 15,
  "candidates": {
   "api|league/{lk}/players;player_keys={keys};out=stats;stats.type=projected_week;stats.week={w}": {
@@ -21,7 +21,7 @@
   "pub|league/{gk}.l.public/players;player_keys={keys};out=stats;stats.type=week;stats.week={w}": {
    "ok": true,
    "players": 25,
-   "nonzero": 2,
+   "nonzero": 17,
    "coverage": [
     "week"
    ],
@@ -33,7 +33,7 @@
     ],
     [
      "Travis Etienne Jr.",
-     0.0
+     12.9
     ],
     [
      "Rhamondre Stevenson",
@@ -41,7 +41,7 @@
     ],
     [
      "Emeka Egbuka",
-     0.0
+     3.1
     ],
     [
      "Rashee Rice",

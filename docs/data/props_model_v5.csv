@@ -1431,17 +1431,17 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 15,Dak Prescott (DAL),Dak Prescott,QB,DAL,DAL@LA,pass_yds,256.0,0.53,6,243.0,,2026-12-20T21:25:00Z
 15,Fernando Mendoza (LV),Fernando Mendoza,QB,LV,DEN@LV,pass_yds,191.5,0.5236,6,208.0,,2026-12-20T21:25:00Z
 15,Geno Smith (NYJ),Geno Smith,QB,NYJ,NYJ@ARI,pass_yds,226.5,0.5271,6,206.0,,2026-12-20T21:05:00Z
-15,Jared Goff (DET),Jared Goff,QB,DET,DET@MIN,pass_yds,239.0,0.5288,6,251.0,,2026-12-21T01:20:00Z
+15,Jared Goff (DET),Jared Goff,QB,DET,DET@MIN,pass_yds,239.0,0.5288,6,255.0,,2026-12-21T01:20:00Z
 15,Justin Herbert (LAC),Justin Herbert,QB,LAC,SF@LAC,pass_yds,209.0,0.5011,2,221.0,291.0,2026-12-18T01:15:00Z
 15,Kedon Slovis (ARI),Kedon Slovis,QB,ARI,NYJ@ARI,pass_yds,199.5,0.5264,6,176.0,,2026-12-20T21:05:00Z
-15,Kirk Cousins (MIN),Kirk Cousins,QB,MIN,DET@MIN,pass_yds,248.0,0.5286,6,246.0,,2026-12-21T01:20:00Z
+15,Kirk Cousins (MIN),Kirk Cousins,QB,MIN,DET@MIN,pass_yds,248.0,0.5286,6,249.0,,2026-12-21T01:20:00Z
 15,Matthew Stafford (LA),Matthew Stafford,QB,LA,DAL@LA,pass_yds,228.5,0.5355,6,263.0,,2026-12-20T21:25:00Z
-15,Patrick Mahomes (KC),Patrick Mahomes,QB,KC,NE@KC,pass_yds,227.5,0.5284,6,220.0,,2026-12-22T01:15:00Z
-15,Tommy DeVito (NE),Tommy DeVito,QB,NE,NE@KC,pass_yds,159.5,0.5298,6,94.0,,2026-12-22T01:15:00Z
+15,Patrick Mahomes (KC),Patrick Mahomes,QB,KC,NE@KC,pass_yds,227.5,0.5284,6,214.0,,2026-12-22T01:15:00Z
+15,Tommy DeVito (NE),Tommy DeVito,QB,NE,NE@KC,pass_yds,159.5,0.5298,6,83.0,,2026-12-22T01:15:00Z
 15,Aaron Jones (MIN),Aaron Jones,RB,MIN,DET@MIN,rec_yds,13.5,0.5047,6,17.0,,2026-12-21T01:20:00Z
 15,Adam Trautman (DEN),Adam Trautman,TE,DEN,DEN@LV,rec_yds,7.5,0.5041,5,12.0,,2026-12-20T21:25:00Z
 15,Adonai Mitchell (NYJ),Adonai Mitchell,WR,NYJ,NYJ@ARI,rec_yds,38.0,0.528,6,42.0,,2026-12-20T21:05:00Z
-15,Amon-Ra St. Brown (DET),Amon-Ra St. Brown,WR,DET,DET@MIN,rec_yds,75.5,0.5315,6,85.0,,2026-12-21T01:20:00Z
+15,Amon-Ra St. Brown (DET),Amon-Ra St. Brown,WR,DET,DET@MIN,rec_yds,75.5,0.5315,6,91.0,,2026-12-21T01:20:00Z
 15,Ashton Jeanty (LV),Ashton Jeanty,RB,LV,DEN@LV,rec_yds,28.5,0.5028,6,36.0,,2026-12-20T21:25:00Z
 15,Ben Yurosek (MIN),Ben Yurosek,TE,MIN,DET@MIN,rec_yds,6.5,0.4978,6,9.0,,2026-12-21T01:20:00Z
 15,Blake Corum (LA),Blake Corum,RB,LA,DAL@LA,rec_yds,12.5,0.4996,6,13.0,,2026-12-20T21:25:00Z
@@ -1454,31 +1454,31 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 15,Cody White (MIN),Cody White,WR,MIN,DET@MIN,rec_yds,0.5,0.4294,3,9.0,,2026-12-21T01:20:00Z
 15,Colby Parkinson (LA),Colby Parkinson,TE,LA,DAL@LA,rec_yds,27.0,0.5061,6,28.0,,2026-12-20T21:25:00Z
 15,Courtland Sutton (DEN),Courtland Sutton,WR,DEN,DEN@LV,rec_yds,22.5,0.5085,6,31.0,,2026-12-20T21:25:00Z
-15,Cyrus Allen (KC),Cyrus Allen,WR,KC,NE@KC,rec_yds,19.5,0.5039,6,20.0,,2026-12-22T01:15:00Z
+15,Cyrus Allen (KC),Cyrus Allen,WR,KC,NE@KC,rec_yds,19.5,0.5039,6,19.0,,2026-12-22T01:15:00Z
 15,David Njoku (LAC),David Njoku,TE,LAC,SF@LAC,rec_yds,23.0,0.5042,2,24.0,48.0,2026-12-18T01:15:00Z
-15,DeMario Douglas (NE),DeMario Douglas,WR,NE,NE@KC,rec_yds,23.5,0.5029,6,26.0,,2026-12-22T01:15:00Z
+15,DeMario Douglas (NE),DeMario Douglas,WR,NE,NE@KC,rec_yds,23.5,0.5029,6,28.0,,2026-12-22T01:15:00Z
 15,Deebo Samuel Sr. (SF),Deebo Samuel Sr.,WR,SF,SF@LAC,rec_yds,34.5,0.5,2,33.0,51.0,2026-12-18T01:15:00Z
 15,Eli Raridon (NE),Eli Raridon,TE,NE,NE@KC,rec_yds,17.5,0.5037,5,24.0,,2026-12-22T01:15:00Z
 15,Elijah Higgins (ARI),Elijah Higgins,TE,ARI,NYJ@ARI,rec_yds,7.5,0.5085,4,9.0,,2026-12-20T21:05:00Z
-15,Emmett Johnson (KC),Emmett Johnson,RB,KC,NE@KC,rec_yds,13.5,0.5,6,15.0,,2026-12-22T01:15:00Z
+15,Emmett Johnson (KC),Emmett Johnson,RB,KC,NE@KC,rec_yds,13.5,0.5,6,14.0,,2026-12-22T01:15:00Z
 15,Evan Engram (DEN),Evan Engram,TE,DEN,DEN@LV,rec_yds,19.5,0.506,6,21.0,,2026-12-20T21:25:00Z
 15,Garrett Wilson (NYJ),Garrett Wilson,WR,NYJ,NYJ@ARI,rec_yds,58.5,0.5196,6,69.0,,2026-12-20T21:05:00Z
 15,George Kittle (SF),George Kittle,TE,SF,SF@LAC,rec_yds,53.5,0.4979,2,55.0,38.0,2026-12-18T01:15:00Z
 15,George Pickens (DAL),George Pickens,WR,DAL,DAL@LA,rec_yds,60.5,0.5193,6,71.0,,2026-12-20T21:25:00Z
 15,Harrison Wallace III (ARI),Harrison Wallace III,WR,ARI,NYJ@ARI,rec_yds,43.5,0.5189,6,39.0,,2026-12-20T21:05:00Z
 15,Hunter Henry (NE),Hunter Henry,TE,NE,NE@KC,rec_yds,26.5,0.4992,6,30.0,,2026-12-22T01:15:00Z
-15,Isaac TeSlaa (DET),Isaac TeSlaa,WR,DET,DET@MIN,rec_yds,12.5,0.505,6,18.0,,2026-12-21T01:20:00Z
-15,Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,DET@MIN,rec_yds,27.5,0.4972,6,36.0,,2026-12-21T01:20:00Z
+15,Isaac TeSlaa (DET),Isaac TeSlaa,WR,DET,DET@MIN,rec_yds,12.5,0.505,6,17.0,,2026-12-21T01:20:00Z
+15,Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,DET@MIN,rec_yds,27.5,0.4972,6,34.0,,2026-12-21T01:20:00Z
 15,Jameson Williams (DET),Jameson Williams,WR,DET,DET@MIN,rec_yds,48.0,0.5233,6,70.0,,2026-12-21T01:20:00Z
 15,Javonte Williams (DAL),Javonte Williams,RB,DAL,DAL@LA,rec_yds,10.5,0.4997,6,16.0,,2026-12-20T21:25:00Z
 15,Jaylen Waddle (DEN),Jaylen Waddle,WR,DEN,DEN@LV,rec_yds,44.0,0.5232,6,43.0,,2026-12-20T21:25:00Z
 15,Jonah Coleman (DEN),Jonah Coleman,RB,DEN,DEN@LV,rec_yds,8.5,0.5073,6,17.0,,2026-12-20T21:25:00Z
-15,Jordan Addison (MIN),Jordan Addison,WR,MIN,DET@MIN,rec_yds,42.0,0.5238,6,43.0,,2026-12-21T01:20:00Z
+15,Jordan Addison (MIN),Jordan Addison,WR,MIN,DET@MIN,rec_yds,42.0,0.5238,6,42.0,,2026-12-21T01:20:00Z
 15,Jordan Mason (MIN),Jordan Mason,RB,MIN,DET@MIN,rec_yds,2.5,0.4946,4,8.0,,2026-12-21T01:20:00Z
-15,Josh Downs (KC),Josh Downs,WR,KC,NE@KC,rec_yds,40.5,0.5219,6,42.0,,2026-12-22T01:15:00Z
-15,Justin Jefferson (MIN),Justin Jefferson,WR,MIN,DET@MIN,rec_yds,88.5,0.5283,6,88.0,,2026-12-21T01:20:00Z
+15,Josh Downs (KC),Josh Downs,WR,KC,NE@KC,rec_yds,40.5,0.5219,6,36.0,,2026-12-22T01:15:00Z
+15,Justin Jefferson (MIN),Justin Jefferson,WR,MIN,DET@MIN,rec_yds,88.5,0.5283,6,84.0,,2026-12-21T01:20:00Z
 15,Keenan Allen (SF),Keenan Allen,WR,SF,SF@LAC,rec_yds,29.5,0.5021,2,39.0,13.0,2026-12-18T01:15:00Z
-15,Kenneth Walker III (KC),Kenneth Walker III,RB,KC,NE@KC,rec_yds,17.5,0.4992,6,21.0,,2026-12-22T01:15:00Z
+15,Kenneth Walker III (KC),Kenneth Walker III,RB,KC,NE@KC,rec_yds,17.5,0.4992,6,20.0,,2026-12-22T01:15:00Z
 15,Kenyon Sadiq (NYJ),Kenyon Sadiq,TE,NYJ,NYJ@ARI,rec_yds,15.5,0.5158,6,24.0,,2026-12-20T21:05:00Z
 15,Konata Mumpfield (LA),Konata Mumpfield,WR,LA,DAL@LA,rec_yds,50.5,0.5212,6,47.0,,2026-12-20T21:25:00Z
 15,Kyren Williams (LA),Kyren Williams,RB,LA,DAL@LA,rec_yds,17.5,0.5046,6,23.0,,2026-12-20T21:25:00Z
@@ -1488,27 +1488,27 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 15,Max Klare (LA),Max Klare,TE,LA,DAL@LA,rec_yds,7.5,0.504,5,11.0,,2026-12-20T21:25:00Z
 15,Michael Mayer (LV),Michael Mayer,TE,LV,DEN@LV,rec_yds,22.0,0.5082,6,38.0,,2026-12-20T21:25:00Z
 15,Mike Evans (SF),Mike Evans,WR,SF,SF@LAC,rec_yds,56.0,0.5,2,54.0,106.0,2026-12-18T01:15:00Z
-15,Noah Gray (KC),Noah Gray,TE,KC,NE@KC,rec_yds,10.5,0.4991,5,19.0,,2026-12-22T01:15:00Z
+15,Noah Gray (KC),Noah Gray,TE,KC,NE@KC,rec_yds,10.5,0.4991,5,18.0,,2026-12-22T01:15:00Z
 15,Omar Cooper Jr. (NYJ),Omar Cooper Jr.,WR,NYJ,NYJ@ARI,rec_yds,34.5,0.5292,6,41.0,,2026-12-20T21:05:00Z
 15,Omarion Hampton (LAC),Omarion Hampton,RB,LAC,SF@LAC,rec_yds,6.5,0.511,2,14.0,22.0,2026-12-18T01:15:00Z
 15,Pat Bryant (DEN),Pat Bryant,WR,DEN,DEN@LV,rec_yds,44.0,0.5337,6,47.0,,2026-12-20T21:25:00Z
 15,RJ Harvey (DEN),RJ Harvey,RB,DEN,DEN@LV,rec_yds,27.5,0.5057,6,30.0,,2026-12-20T21:25:00Z
-15,Rashee Rice (KC),Rashee Rice,WR,KC,NE@KC,rec_yds,34.5,0.5231,6,48.0,,2026-12-22T01:15:00Z
+15,Rashee Rice (KC),Rashee Rice,WR,KC,NE@KC,rec_yds,34.5,0.5231,6,44.0,,2026-12-22T01:15:00Z
 15,Reggie Virgil (ARI),Reggie Virgil,WR,ARI,NYJ@ARI,rec_yds,20.5,0.5258,5,21.0,,2026-12-20T21:05:00Z
 15,Rhamondre Stevenson (NE),Rhamondre Stevenson,RB,NE,NE@KC,rec_yds,18.5,0.4988,5,20.0,,2026-12-22T01:15:00Z
 15,Romeo Doubs (NE),Romeo Doubs,WR,NE,NE@KC,rec_yds,27.5,0.4962,6,37.0,,2026-12-22T01:15:00Z
 15,Ryan Flournoy (DAL),Ryan Flournoy,WR,DAL,DAL@LA,rec_yds,30.0,0.503,6,30.0,,2026-12-20T21:25:00Z
-15,Sam LaPorta (DET),Sam LaPorta,TE,DET,DET@MIN,rec_yds,36.5,0.5234,6,44.0,,2026-12-21T01:20:00Z
+15,Sam LaPorta (DET),Sam LaPorta,TE,DET,DET@MIN,rec_yds,36.5,0.5234,6,43.0,,2026-12-21T01:20:00Z
 15,Simi Fehoko (ARI),Simi Fehoko,WR,ARI,NYJ@ARI,rec_yds,19.5,0.5086,6,13.0,,2026-12-20T21:05:00Z
-15,T.J. Hockenson (MIN),T.J. Hockenson,TE,MIN,DET@MIN,rec_yds,43.5,0.5215,6,34.0,,2026-12-21T01:20:00Z
-15,Travis Kelce (KC),Travis Kelce,TE,KC,NE@KC,rec_yds,41.5,0.5263,6,48.0,,2026-12-22T01:15:00Z
+15,T.J. Hockenson (MIN),T.J. Hockenson,TE,MIN,DET@MIN,rec_yds,43.5,0.5215,6,32.0,,2026-12-21T01:20:00Z
+15,Travis Kelce (KC),Travis Kelce,TE,KC,NE@KC,rec_yds,41.5,0.5263,6,47.0,,2026-12-22T01:15:00Z
 15,Tre Tucker (LV),Tre Tucker,WR,LV,DEN@LV,rec_yds,28.5,0.5135,6,45.0,,2026-12-20T21:25:00Z
 15,Trey McBride (ARI),Trey McBride,TE,ARI,NYJ@ARI,rec_yds,60.5,0.5204,6,61.0,,2026-12-20T21:05:00Z
 15,Tutu Atwell (LA),Tutu Atwell,WR,LA,DAL@LA,rec_yds,18.5,0.4996,5,27.0,,2026-12-20T21:25:00Z
 15,Tyler Allgeier (ARI),Tyler Allgeier,RB,ARI,NYJ@ARI,rec_yds,9.0,0.4912,6,12.0,,2026-12-20T21:05:00Z
 15,Tyler Higbee (LA),Tyler Higbee,TE,LA,DAL@LA,rec_yds,36.5,0.5296,6,30.0,,2026-12-20T21:25:00Z
-15,Xavier Worthy (KC),Xavier Worthy,WR,KC,NE@KC,rec_yds,14.5,0.5031,6,28.0,,2026-12-22T01:15:00Z
-15,Aaron Jones (MIN),Aaron Jones,RB,MIN,DET@MIN,rush_yds,32.5,0.5333,6,44.0,,2026-12-21T01:20:00Z
+15,Xavier Worthy (KC),Xavier Worthy,WR,KC,NE@KC,rec_yds,14.5,0.5031,6,24.0,,2026-12-22T01:15:00Z
+15,Aaron Jones (MIN),Aaron Jones,RB,MIN,DET@MIN,rush_yds,32.5,0.5333,6,45.0,,2026-12-21T01:20:00Z
 15,Ashton Jeanty (LV),Ashton Jeanty,RB,LV,DEN@LV,rush_yds,43.5,0.5272,6,47.0,,2026-12-20T21:25:00Z
 15,Bam Knight (ARI),Bam Knight,RB,ARI,NYJ@ARI,rush_yds,22.5,0.6009,2,26.0,,2026-12-20T21:05:00Z
 15,Blake Corum (LA),Blake Corum,RB,LA,DAL@LA,rush_yds,93.5,0.532,6,83.0,,2026-12-20T21:25:00Z
@@ -1522,7 +1522,7 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 15,Fernando Mendoza (LV),Fernando Mendoza,QB,LV,DEN@LV,rush_yds,17.5,0.4976,6,18.0,,2026-12-20T21:25:00Z
 15,Geno Smith (NYJ),Geno Smith,QB,NYJ,NYJ@ARI,rush_yds,4.5,0.4939,6,8.0,,2026-12-20T21:05:00Z
 15,Jacob Saylors (DET),Jacob Saylors,RB,DET,DET@MIN,rush_yds,3.5,0.5117,3,5.0,,2026-12-21T01:20:00Z
-15,Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,DET@MIN,rush_yds,85.0,0.536,6,85.0,,2026-12-21T01:20:00Z
+15,Jahmyr Gibbs (DET),Jahmyr Gibbs,RB,DET,DET@MIN,rush_yds,85.0,0.536,6,87.0,,2026-12-21T01:20:00Z
 15,Jared Goff (DET),Jared Goff,QB,DET,DET@MIN,rush_yds,1.5,0.5086,3,12.0,,2026-12-21T01:20:00Z
 15,Javonte Williams (DAL),Javonte Williams,RB,DAL,DAL@LA,rush_yds,61.0,0.5214,6,56.0,,2026-12-20T21:25:00Z
 15,Jonah Coleman (DEN),Jonah Coleman,RB,DEN,DEN@LV,rush_yds,71.5,0.5372,6,58.0,,2026-12-20T21:25:00Z
@@ -1538,6 +1538,6 @@ week,key,player,pos,team,game,market,line,p_over,books,model,actual,kickoff
 15,Omarion Hampton (LAC),Omarion Hampton,RB,LAC,SF@LAC,rush_yds,61.5,0.5011,2,63.0,44.0,2026-12-18T01:15:00Z
 15,Patrick Mahomes (KC),Patrick Mahomes,QB,KC,NE@KC,rush_yds,7.5,0.5098,5,14.0,,2026-12-22T01:15:00Z
 15,RJ Harvey (DEN),RJ Harvey,RB,DEN,DEN@LV,rush_yds,16.0,0.4983,6,21.0,,2026-12-20T21:25:00Z
-15,Rhamondre Stevenson (NE),Rhamondre Stevenson,RB,NE,NE@KC,rush_yds,50.5,0.5314,6,53.0,,2026-12-22T01:15:00Z
+15,Rhamondre Stevenson (NE),Rhamondre Stevenson,RB,NE,NE@KC,rush_yds,50.5,0.5314,6,52.0,,2026-12-22T01:15:00Z
 15,Tommy DeVito (NE),Tommy DeVito,QB,NE,NE@KC,rush_yds,14.5,0.5058,6,11.0,,2026-12-22T01:15:00Z
 15,Tyler Allgeier (ARI),Tyler Allgeier,RB,ARI,NYJ@ARI,rush_yds,54.5,0.5173,6,68.0,,2026-12-20T21:05:00Z
