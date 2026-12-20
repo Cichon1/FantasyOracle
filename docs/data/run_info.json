@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T15:52:19+00:00",
+ "updated": "2026-12-20T19:56:09+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "schedule_and_lines,snap_counts,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,ftn_charting,injury_news,inactives",
  "steps": [
   {
    "step": "bash",
-   "seconds": 33,
+   "seconds": 37,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 167,
+   "seconds": 30,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 66,
+   "seconds": 49,
    "ok": true
   }
  ],
@@ -52,24 +52,29 @@
   "season": 2026,
   "week": 15,
   "inactives": {
-   "nflverse_roster": 15,
-   "total": 15
+   "nflverse_roster": 46,
+   "file": "ref/inactives_2026_wk15.csv",
+   "matched": 35,
+   "unmatched": [
+    "Teagan Quintoriano (ARI)"
+   ],
+   "total": 50
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.98,
+    "sleeper": 0.985,
     "espn": 1.0
    },
    "availability": {
-    "designated": 14,
-    "news_unlikely": 1,
+    "designated": 12,
+    "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
-  "inactive_rows": 0,
+  "inactive_rows": 2,
   "players": 400,
-  "upcoming": 326,
+  "upcoming": 324,
   "season_scoreboard": {
    "model": 0.4175,
    "experts": 0.4136,
@@ -90,18 +95,18 @@
    16
   ],
   "last_week": 17,
-  "players": 462,
-  "out_this_week": 60,
+  "players": 464,
+  "out_this_week": 74,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 76,
   "freshness": {
-   "checked": 402,
+   "checked": 390,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 8,
    "not_expected_next_game": [],
-   "out_last_row": 38,
+   "out_last_row": 44,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47938,
@@ -111,10 +116,10 @@
    "WR/TE": 53
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 65,
+  "seconds": 48,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 18,
+   "miss": 9,
    "on": true
   },
   "top": {
@@ -128,18 +133,18 @@
      57.4
     ],
     [
-     "Cam Ward",
+     "Patrick Mahomes",
      53.6
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     61.2
+     61.5
     ],
     [
      "Kenneth Walker III",
-     59.2
+     59.4
     ],
     [
      "Bijan Robinson",
@@ -181,11 +186,11 @@
   "nfl_rows": 354,
   "nfl_matched": 354,
   "nfl_unmatched": [],
-  "espn_out": 122,
+  "espn_out": 205,
   "espn_unmatched": [
    "Drew Ogletree (IND)"
   ],
-  "hash": "cbc22b2b8bfb",
+  "hash": "c677e98770ca",
   "manual_out": [
    "Colston Loveland",
    "Devontez Walker",
@@ -200,11 +205,10 @@
    "Gavin Bartholomew",
    "Josh Oliver",
    "A.J. Brown",
-   "Jaxson Dart",
    "Travis Homer",
    "Dyami Brown"
   ],
-  "rows_added": 47,
+  "rows_added": 118,
   "values_updated": 0
  }
 }
