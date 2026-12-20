@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T04:36:46+00:00",
+ "updated": "2026-12-20T10:28:18+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 35,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 30,
+   "seconds": 232,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 36,
+   "seconds": 90,
    "ok": true
   }
  ],
@@ -52,34 +52,34 @@
   "season": 2026,
   "week": 15,
   "inactives": {
-   "nflverse_roster": 6,
-   "total": 6
+   "nflverse_roster": 15,
+   "total": 15
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.987,
+    "sleeper": 0.985,
     "espn": 1.0
    },
    "availability": {
-    "designated": 15,
+    "designated": 14,
     "news_unlikely": 2,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
   "players": 400,
-  "upcoming": 376,
+  "upcoming": 326,
   "season_scoreboard": {
-   "model": 0.3986,
-   "experts": 0.3955,
-   "official": 0.4112
+   "model": 0.4175,
+   "experts": 0.4136,
+   "official": 0.4282
   },
   "latest_week_scoreboard": {
-   "week": 14,
-   "model": 0.3487,
-   "experts": 0.3569,
-   "official": 0.3788
+   "week": 15,
+   "model": 0.7695,
+   "experts": 0.7501,
+   "official": 0.7445
   }
  },
  "ros_info": {
@@ -91,59 +91,59 @@
   ],
   "last_week": 17,
   "players": 462,
-  "out_this_week": 62,
+  "out_this_week": 60,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 51,
+  "next_game_rows": 76,
   "freshness": {
-   "checked": 400,
+   "checked": 402,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 8,
    "not_expected_next_game": [],
-   "out_last_row": 40,
+   "out_last_row": 38,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 198,
-   "WR/TE": 56
+   "RB": 82,
+   "WR/TE": 72
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 35,
+  "seconds": 89,
   "model_cache": {
-   "hit": 27,
-   "miss": 0,
+   "hit": 0,
+   "miss": 27,
    "on": true
   },
   "top": {
    "QB": [
     [
-     "Josh Allen",
-     64.1
-    ],
-    [
      "Joe Burrow",
-     60.0
+     60.5
     ],
     [
      "Jordan Love",
-     56.5
+     57.0
+    ],
+    [
+     "Patrick Mahomes",
+     53.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     61.1
+     60.8
     ],
     [
      "Kenneth Walker III",
-     57.2
+     59.1
     ],
     [
-     "James Cook",
-     57.1
+     "Bijan Robinson",
+     55.9
     ]
    ],
    "TE": [
@@ -153,25 +153,25 @@
     ],
     [
      "Trey McBride",
-     40.1
+     40.5
     ],
     [
      "Isaiah Likely",
-     35.4
+     35.7
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     62.4
+     59.1
     ],
     [
      "CeeDee Lamb",
-     56.5
+     56.4
     ],
     [
      "Amon-Ra St. Brown",
-     53.0
+     53.2
     ]
    ]
   }
@@ -181,18 +181,16 @@
   "nfl_rows": 354,
   "nfl_matched": 354,
   "nfl_unmatched": [],
-  "espn_out": 124,
+  "espn_out": 123,
   "espn_unmatched": [
    "Drew Ogletree (IND)"
   ],
-  "hash": "b2860aeb72b9",
+  "hash": "f5e175257583",
   "manual_out": [
    "Colston Loveland",
    "Devontez Walker",
    "Feleipe Franks",
    "Xavier Legette",
-   "Cole Kmet",
-   "Stephen Carlson",
    "Caleb Lohner",
    "Tucker Kraft",
    "Josh Whyle",
@@ -206,7 +204,7 @@
    "Travis Homer",
    "Dyami Brown"
   ],
-  "rows_added": 50,
-  "values_updated": 17
+  "rows_added": 48,
+  "values_updated": 0
  }
 }
