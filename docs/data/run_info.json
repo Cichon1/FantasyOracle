@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T02:37:15+00:00",
+ "updated": "2026-12-21T09:36:33+00:00",
  "season": 2026,
  "projection_week": 15,
  "results_week": 15,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,expected_points,injury_news,inactives",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 41,
+   "seconds": 49,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -28,22 +28,22 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 2,
-   "ok": true
-  },
-  {
-   "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
    "seconds": 1,
    "ok": true
   },
   {
+   "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
+   "seconds": 0,
+   "ok": true
+  },
+  {
    "step": "cloud_run.py project",
-   "seconds": 211,
+   "seconds": 230,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 86,
+   "seconds": 92,
    "ok": true
   }
  ],
@@ -52,36 +52,36 @@
   "season": 2026,
   "week": 15,
   "inactives": {
-   "nflverse_roster": 46,
+   "nflverse_roster": 68,
    "file": "ref/inactives_2026_wk15.csv",
    "matched": 52,
    "unmatched": [
     "Teagan Quintoriano (ARI)"
    ],
-   "total": 67
+   "total": 68
   },
   "weekly_blend": {
    "blend": "model+FantasyPros",
    "reason": "site files: Invalid value '<ArrowStringArray>\n[]\nLength: 0, dtype: str' for dtype 'float64'",
    "availability": {
-    "designated": 3,
+    "designated": 2,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
   "players": 400,
-  "upcoming": 47,
+  "upcoming": 25,
   "season_scoreboard": {
-   "model": 0.3996,
-   "experts": 0.392,
-   "official": 0.4099
+   "model": 0.4026,
+   "experts": 0.3967,
+   "official": 0.4131
   },
   "latest_week_scoreboard": {
    "week": 15,
-   "model": 0.4138,
-   "experts": 0.3431,
-   "official": 0.3911
+   "model": 0.4585,
+   "experts": 0.4133,
+   "official": 0.4388
   }
  },
  "ros_info": {
@@ -93,27 +93,27 @@
   ],
   "last_week": 17,
   "players": 463,
-  "out_this_week": 64,
+  "out_this_week": 60,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 354,
+  "next_game_rows": 378,
   "freshness": {
-   "checked": 399,
+   "checked": 403,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 8,
    "not_expected_next_game": [],
-   "out_last_row": 31,
+   "out_last_row": 28,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47938,
+  "training_snapshots": 47937,
   "rounds": {
-   "QB": 50,
+   "QB": 55,
    "RB": 104,
-   "WR/TE": 59
+   "WR/TE": 62
   },
   "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 85,
+  "seconds": 91,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -122,58 +122,58 @@
   "top": {
    "QB": [
     [
-     "Patrick Mahomes",
-     47.5
+     "Josh Allen",
+     46.7
     ],
     [
      "Joe Burrow",
-     44.7
+     42.2
     ],
     [
-     "Josh Allen",
-     44.3
+     "Patrick Mahomes",
+     39.9
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     62.0
+     52.6
     ],
     [
      "Christian McCaffrey",
-     52.5
+     46.9
     ],
     [
      "Kenneth Walker III",
-     37.5
+     38.3
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     33.5
+     33.0
     ],
     [
      "Trey McBride",
-     29.3
+     28.3
     ],
     [
-     "Travis Kelce",
-     28.5
+     "George Kittle",
+     27.1
     ]
    ],
    "WR": [
     [
-     "Amon-Ra St. Brown",
-     53.6
-    ],
-    [
      "Ja'Marr Chase",
-     52.1
+     40.0
     ],
     [
-     "Justin Jefferson",
-     39.7
+     "Jaxon Smith-Njigba",
+     37.0
+    ],
+    [
+     "Amon-Ra St. Brown",
+     36.5
     ]
    ]
   }
@@ -190,11 +190,9 @@
   "hash": "88115a5db09b",
   "manual_out": [
    "Colston Loveland",
-   "Gavin Bartholomew",
-   "Josh Oliver",
    "A.J. Brown"
   ],
-  "rows_added": 136,
+  "rows_added": 135,
   "values_updated": 0
  }
 }
