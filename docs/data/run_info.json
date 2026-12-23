@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T01:49:22+00:00",
+ "updated": "2026-12-23T06:45:13+00:00",
  "season": 2026,
- "projection_week": 15,
+ "projection_week": 16,
  "results_week": 15,
- "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "games_started": false,
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,ftn_charting,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 39,
+   "seconds": 38,
    "ok": true
   },
   {
@@ -33,169 +33,176 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 38,
+   "seconds": 372,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 64,
+   "seconds": 43,
    "ok": true
   }
  ],
  "run_info": {
   "mode": "project",
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "inactives": {
-   "nflverse_roster": 68,
-   "file": "ref/inactives_2026_wk15.csv",
-   "matched": 52,
-   "unmatched": [
-    "Teagan Quintoriano (ARI)"
-   ],
-   "total": 68
+   "nflverse_roster": 0,
+   "total": 0
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 1.0,
+    "sleeper": 0.977,
     "espn": 1.0
    },
    "availability": {
-    "designated": 2,
+    "designated": 0,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 400,
-  "upcoming": 25,
+  "players": 410,
+  "upcoming": 410,
   "season_scoreboard": {
-   "model": 0.4026,
-   "experts": 0.3967,
-   "official": 0.4131
+   "model": 0.4029,
+   "experts": 0.3975,
+   "official": 0.4137
   },
   "latest_week_scoreboard": {
    "week": 15,
-   "model": 0.4585,
-   "experts": 0.4133,
-   "official": 0.4388
+   "model": 0.4633,
+   "experts": 0.425,
+   "official": 0.4488
   }
  },
  "ros_info": {
   "mode": "ros",
   "season": 2026,
-  "week": 15,
-  "next_frames": [
-   16
-  ],
+  "week": 16,
+  "next_frames": [],
   "last_week": 17,
-  "players": 463,
-  "out_this_week": 57,
+  "players": 457,
+  "out_this_week": 47,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 381,
+  "next_game_rows": 0,
   "freshness": {
-   "checked": 406,
+   "checked": 410,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 1,
+   "manual_out_skipped": 10,
    "not_expected_next_game": [],
-   "out_last_row": 28,
+   "out_last_row": 22,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
-   "QB": 55,
-   "RB": 104,
-   "WR/TE": 62
+   "QB": 50,
+   "RB": 89,
+   "WR/TE": 55
   },
-  "experts_ros_date": "2026-12-18 00:00:00",
-  "seconds": 63,
+  "experts_ros_date": "2026-12-20 00:00:00",
+  "seconds": 41,
   "model_cache": {
-   "hit": 18,
-   "miss": 9,
+   "hit": 0,
+   "miss": 18,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     46.5
+     44.0
+    ],
+    [
+     "Joe Burrow",
+     40.2
     ],
     [
      "Brock Purdy",
-     41.8
-    ],
-    [
-     "Patrick Mahomes",
-     40.2
+     38.4
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     52.6
-    ],
-    [
-     "Kenneth Walker III",
-     47.4
+     50.5
     ],
     [
      "Christian McCaffrey",
-     34.9
+     39.1
+    ],
+    [
+     "Kenneth Walker III",
+     37.5
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     33.0
+     33.1
     ],
     [
      "Trey McBride",
-     29.1
+     29.7
     ],
     [
-     "Travis Kelce",
-     26.6
+     "George Kittle",
+     26.2
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     39.5
+     41.4
     ],
     [
      "Jaxon Smith-Njigba",
-     36.7
+     38.6
     ],
     [
      "CeeDee Lamb",
-     35.7
+     37.8
     ]
    ]
   }
  },
  "injuries_live": {
-  "nfl_week": 15,
-  "nfl_rows": 354,
-  "nfl_matched": 354,
+  "nfl_week": 16,
+  "nfl_rows": 126,
+  "nfl_matched": 126,
   "nfl_unmatched": [],
-  "espn_out": 133,
-  "espn_unmatched": [
-   "Drew Ogletree (IND)"
-  ],
-  "hash": "2b0ae63c515f",
+  "espn_out": 16,
+  "espn_unmatched": [],
+  "hash": "939592f760f1",
   "manual_out": [
    "Colston Loveland",
-   "A.J. Brown"
+   "Teagan Quitoriano",
+   "Kedon Slovis",
+   "Jeremiyah Love",
+   "Rashod Bateman",
+   "Devontez Walker",
+   "Feleipe Franks",
+   "Xavier Legette",
+   "Caleb Lohner",
+   "Tucker Kraft",
+   "Josh Whyle",
+   "Will Mallory",
+   "Puka Nacua",
+   "Gavin Bartholomew",
+   "CJ Donaldson",
+   "Mason Rudolph",
+   "Travis Homer",
+   "Kameron Johnson"
   ],
-  "rows_added": 34,
+  "rows_added": 152,
   "values_updated": 0
  }
 }
