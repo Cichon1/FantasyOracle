@@ -95,9 +95,9 @@ def future_neutral(up, f, S, W):
     seen = f[(f.season == S) & (f.week < W)].drop_duplicates(["team", "week"])
     avg = seen.groupby("team").implied.mean()
     lg = float(seen.implied.mean())
-    miss = later & up.total_line.isna()
-    ti = up.loc[miss, "team"].map(avg).fillna(lg)
-    oi = up.loc[miss, "opp"].map(avg).fillna(lg)
+    miss = later & up.total_line.isna()     # empty once every line is posted: astype(float) keeps the empty maps numeric
+    ti = up.loc[miss, "team"].map(avg).astype(float).fillna(lg)
+    oi = up.loc[miss, "opp"].map(avg).astype(float).fillna(lg)
     up.loc[miss, "implied"], up.loc[miss, "opp_implied"] = ti.values, oi.values
     up.loc[miss, "total_line"] = (ti + oi).values
     up.loc[miss, "team_spread"] = (ti - oi).values
