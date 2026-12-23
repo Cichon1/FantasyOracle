@@ -636,7 +636,8 @@ def project_live(df, ctx, season, week, cfg_all, store=None, log=print, next_fra
         snap.at[i, "_manual_tot0"] = old
         pcv = snap.at[i, "_pcurve"] if "_pcurve" in snap else None
         if pcv is not None and len(pcv) == n:
-            pcv = np.array(pcv, dtype=float).copy(); pcv[:miss] = 0.0; snap.at[i, "_pcurve"] = pcv
+            pcv = np.array(pcv, dtype=float).copy(); pcv[:miss] = 0.0
+            snap["_pcurve"] = set_arrays(snap["_pcurve"], {i: pcv})
         log(f"manual out: {snap.at[i, 'player_display_name'] if 'player_display_name' in snap else snap.at[i, 'player_id']} "
             f"misses {miss} of {n} games after week {week}: ROS {old:.1f} -> {new:.1f}")
     info = {"season": season, "week": week, "last_week": last_week(season), "players": int(len(snap)),
@@ -710,6 +711,12 @@ def _fill_curve(shape, total):
     return c
 
 
+def set_arrays(col, new):
+    """col (object Series of arrays / None) with the arrays in new {row index: array} put in. Not col.at[i] = array:
+    pandas squeezes a one-item array to a bare number there, which broke every Week 16 run (one game left after it)."""
+    return pd.Series([new.get(i, v) for i, v in zip(col.index, col)], index=col.index, dtype=object)
+
+
 def player_curves(s, ctx, season, week, cfg):
     """Each active player's chance to play each of his team's games after this week (avail.py), as a Series of arrays
     (None for players out now or when the player inputs can't be built)."""
@@ -732,9 +739,7 @@ def player_curves(s, ctx, season, week, cfg):
     r = pd.DataFrame(rows, columns=["idx", "player_id", "position", "k"]).join(inp, on="player_id")
     r["curve"] = [pc["curve"].get(p, pc["curve"]["WR"])[min(k, 13)] for p, k in zip(r["position"], r["k"])]
     r["p"] = np.clip(AV.predict(r, pc).values, 0.0, 0.995)
-    for i, g in r.groupby("idx", sort=False):
-        res.at[i] = g.sort_values("k")["p"].values
-    return res
+    return set_arrays(res, {i: g.sort_values("k")["p"].values for i, g in r.groupby("idx", sort=False)})
 
 
 def depth_inputs(s, ctx, season, week, cfg):
