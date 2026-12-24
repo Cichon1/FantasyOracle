@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T15:55:38+00:00",
+ "updated": "2026-12-24T21:14:25+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 15,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
@@ -28,7 +28,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 26,
+   "seconds": 31,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 12,
+   "seconds": 14,
    "ok": true
   }
  ],
@@ -58,12 +58,12 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.984,
+    "sleeper": 0.98,
     "espn": 1.0
    },
    "availability": {
     "designated": 1,
-    "news_unlikely": 0,
+    "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
@@ -109,7 +109,7 @@
    "WR/TE": 53
   },
   "experts_ros_date": "2026-12-23 00:00:00",
-  "seconds": 11,
+  "seconds": 14,
   "model_cache": {
    "hit": 18,
    "miss": 0,
@@ -119,7 +119,7 @@
    "QB": [
     [
      "Josh Allen",
-     43.8
+     43.3
     ],
     [
      "Joe Burrow",
@@ -179,9 +179,9 @@
   "nfl_rows": 306,
   "nfl_matched": 306,
   "nfl_unmatched": [],
-  "espn_out": 48,
+  "espn_out": 62,
   "espn_unmatched": [],
-  "hash": "37ddae0c339d",
+  "hash": "5cec728ab741",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
@@ -203,7 +203,7 @@
    "Kameron Johnson",
    "Wan'Dale Robinson"
   ],
-  "rows_added": 35,
+  "rows_added": 29,
   "values_updated": 3
  }
 }
