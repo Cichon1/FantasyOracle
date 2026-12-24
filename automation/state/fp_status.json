@@ -1,132 +1,132 @@
 {
- "pulled_at": "2026-12-20T18:05-05:00",
+ "pulled_at": "2026-12-23T21:15-05:00",
  "pages": 8,
  "expert_pages": 45,
  "errors": [],
- "expert_pages_waiting": 45,
- "cutoff_ros": "2026-12-14T23:35-05:00",
- "cutoff_weekly": "2026-12-18T16:00-05:00",
+ "expert_pages_waiting": 10,
+ "cutoff_ros": "2026-12-21T23:35-05:00",
+ "cutoff_weekly": "2026-12-21T23:35-05:00",
  "panels": {
   "weekly|QB": {
-   "default": 44,
-   "recent": 43,
+   "default": 20,
+   "recent": 40,
    "recent_acc": 20,
-   "listed": 165,
-   "public_pages": 81,
+   "listed": 74,
+   "public_pages": 41,
    "recent_rule": "since cutoff",
    "players": {
     "default": 65,
-    "recent": 34,
-    "recent_acc": 32
+    "recent": 33,
+    "recent_acc": 34
    },
-   "agree_recent": 0.997,
-   "agree_recent_acc": 0.997
+   "agree_recent": 0.994,
+   "agree_recent_acc": 0.995
   },
   "weekly|RB": {
-   "default": 38,
-   "recent": 40,
-   "recent_acc": 20,
-   "listed": 154,
-   "public_pages": 74,
-   "recent_rule": "since cutoff",
-   "players": {
-    "default": 116,
-    "recent": 91,
-    "recent_acc": 93
-   },
-   "agree_recent": 0.979,
-   "agree_recent_acc": 0.984
-  },
-  "weekly|WR": {
-   "default": 38,
-   "recent": 40,
-   "recent_acc": 20,
-   "listed": 154,
-   "public_pages": 74,
-   "recent_rule": "since cutoff",
-   "players": {
-    "default": 172,
-    "recent": 109,
-    "recent_acc": 111
-   },
-   "agree_recent": 0.983,
-   "agree_recent_acc": 0.985
-  },
-  "weekly|TE": {
-   "default": 34,
+   "default": 18,
    "recent": 37,
    "recent_acc": 20,
-   "listed": 154,
-   "public_pages": 74,
+   "listed": 69,
+   "public_pages": 38,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 111,
-    "recent": 39,
-    "recent_acc": 42
+    "default": 106,
+    "recent": 99,
+    "recent_acc": 100
    },
-   "agree_recent": 0.989,
-   "agree_recent_acc": 0.988
+   "agree_recent": 0.986,
+   "agree_recent_acc": 0.98
+  },
+  "weekly|WR": {
+   "default": 18,
+   "recent": 36,
+   "recent_acc": 20,
+   "listed": 69,
+   "public_pages": 38,
+   "recent_rule": "since cutoff",
+   "players": {
+    "default": 128,
+    "recent": 110,
+    "recent_acc": 114
+   },
+   "agree_recent": 0.99,
+   "agree_recent_acc": 0.979
+  },
+  "weekly|TE": {
+   "default": 18,
+   "recent": 36,
+   "recent_acc": 20,
+   "listed": 69,
+   "public_pages": 38,
+   "recent_rule": "since cutoff",
+   "players": {
+    "default": 70,
+    "recent": 40,
+    "recent_acc": 53
+   },
+   "agree_recent": 0.995,
+   "agree_recent_acc": 0.994
   },
   "ros|QB": {
    "default": 3,
-   "recent": 3,
-   "recent_acc": 3,
+   "recent": 5,
+   "recent_acc": 5,
    "listed": 30,
    "public_pages": 16,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 66,
-    "recent": 48,
-    "recent_acc": 48
+    "recent": 46,
+    "recent_acc": 46
    },
-   "agree_recent": 0.961,
-   "agree_recent_acc": 0.961
+   "agree_recent": 0.981,
+   "agree_recent_acc": 0.981
   },
   "ros|RB": {
    "default": 3,
-   "recent": 3,
-   "recent_acc": 3,
+   "recent": 5,
+   "recent_acc": 5,
    "listed": 24,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
-    "default": 109,
-    "recent": 110,
-    "recent_acc": 110
+    "default": 108,
+    "recent": 104,
+    "recent_acc": 104
    },
-   "agree_recent": 0.788,
-   "agree_recent_acc": 0.788
+   "agree_recent": 0.936,
+   "agree_recent_acc": 0.936
   },
   "ros|WR": {
    "default": 3,
-   "recent": 3,
-   "recent_acc": 3,
+   "recent": 5,
+   "recent_acc": 5,
    "listed": 25,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
-    "default": 134,
-    "recent": 133,
-    "recent_acc": 133
+    "default": 135,
+    "recent": 127,
+    "recent_acc": 127
    },
-   "agree_recent": 0.9,
-   "agree_recent_acc": 0.9
+   "agree_recent": 0.928,
+   "agree_recent_acc": 0.928
   },
   "ros|TE": {
    "default": 3,
-   "recent": 3,
-   "recent_acc": 3,
+   "recent": 5,
+   "recent_acc": 5,
    "listed": 25,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 63,
-    "recent": 63,
-    "recent_acc": 63
+    "recent": 49,
+    "recent_acc": 49
    },
-   "agree_recent": 0.932,
-   "agree_recent_acc": 0.932
+   "agree_recent": 0.97,
+   "agree_recent_acc": 0.97
   }
  },
- "stamp": "f56b6a458d3c"
+ "stamp": "486c97e0ff53"
 }
