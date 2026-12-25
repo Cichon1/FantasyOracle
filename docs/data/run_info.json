@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-24T21:14:25+00:00",
+ "updated": "2026-12-25T01:41:19+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 15,
- "games_started": false,
- "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "games_started": true,
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 45,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -28,22 +28,22 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 31,
+   "seconds": 33,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 14,
+   "seconds": 15,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.98,
+    "sleeper": 0.984,
     "espn": 1.0
    },
    "availability": {
-    "designated": 1,
+    "designated": 4,
     "news_unlikely": 1,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 405,
-  "upcoming": 405,
+  "players": 402,
+  "upcoming": 402,
   "season_scoreboard": {
    "model": 0.4029,
    "experts": 0.3975,
@@ -89,17 +89,17 @@
   "next_frames": [],
   "last_week": 17,
   "players": 456,
-  "out_this_week": 51,
+  "out_this_week": 55,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 405,
+   "checked": 401,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 9,
    "not_expected_next_game": [],
-   "out_last_row": 27,
+   "out_last_row": 31,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47948,
@@ -141,47 +141,47 @@
     ],
     [
      "Christian McCaffrey",
-     35.9
+     36.1
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     31.9
+     32.7
     ],
     [
      "Trey McBride",
-     28.6
+     29.8
     ],
     [
      "George Kittle",
-     26.3
+     26.5
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     41.4
+     41.6
     ],
     [
      "Jaxon Smith-Njigba",
-     38.8
+     38.5
     ],
     [
      "CeeDee Lamb",
-     37.9
+     37.2
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 16,
-  "nfl_rows": 306,
-  "nfl_matched": 306,
+  "nfl_rows": 339,
+  "nfl_matched": 339,
   "nfl_unmatched": [],
-  "espn_out": 62,
+  "espn_out": 76,
   "espn_unmatched": [],
-  "hash": "5cec728ab741",
+  "hash": "4356ed17067a",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
@@ -195,6 +195,7 @@
    "Josh Whyle",
    "Will Mallory",
    "Puka Nacua",
+   "Josh Oliver",
    "Gavin Bartholomew",
    "Jaxson Dart",
    "Joe Milton III",
@@ -203,7 +204,7 @@
    "Kameron Johnson",
    "Wan'Dale Robinson"
   ],
-  "rows_added": 29,
-  "values_updated": 3
+  "rows_added": 66,
+  "values_updated": 111
  }
 }
