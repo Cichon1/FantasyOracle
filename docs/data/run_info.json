@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-25T08:54:38+00:00",
+ "updated": "2026-12-25T16:31:05+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,expert_rankings,fp_rankings",
+ "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 31,
+   "seconds": 41,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 167,
+   "seconds": 229,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 67,
+   "seconds": 91,
    "ok": true
   }
  ],
@@ -91,27 +91,27 @@
   ],
   "last_week": 17,
   "players": 456,
-  "out_this_week": 53,
+  "out_this_week": 52,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 24,
+  "next_game_rows": 25,
   "freshness": {
-   "checked": 403,
+   "checked": 404,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 9,
+   "manual_out_skipped": 8,
    "not_expected_next_game": [],
-   "out_last_row": 29,
+   "out_last_row": 28,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47948,
+  "training_snapshots": 47947,
   "rounds": {
    "QB": 50,
-   "RB": 110,
-   "WR/TE": 64
+   "RB": 96,
+   "WR/TE": 80
   },
   "experts_ros_date": "2026-12-25 00:00:00",
-  "seconds": 66,
+  "seconds": 90,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -121,35 +121,35 @@
    "QB": [
     [
      "Josh Allen",
-     43.6
+     44.0
     ],
     [
      "Joe Burrow",
-     41.5
+     41.4
     ],
     [
      "Brock Purdy",
-     38.9
+     39.2
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     51.3
-    ],
-    [
-     "Christian McCaffrey",
-     39.1
+     51.1
     ],
     [
      "Kenneth Walker III",
-     36.1
+     39.1
+    ],
+    [
+     "Christian McCaffrey",
+     36.3
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     33.3
+     33.1
     ],
     [
      "Trey McBride",
@@ -157,13 +157,13 @@
     ],
     [
      "George Kittle",
-     26.9
+     26.8
     ]
    ],
    "WR": [
     [
      "Ja'Marr Chase",
-     41.6
+     41.8
     ],
     [
      "Jaxon Smith-Njigba",
@@ -171,7 +171,7 @@
     ],
     [
      "CeeDee Lamb",
-     37.2
+     37.7
     ]
    ]
   }
@@ -181,9 +181,9 @@
   "nfl_rows": 339,
   "nfl_matched": 339,
   "nfl_unmatched": [],
-  "espn_out": 76,
+  "espn_out": 75,
   "espn_unmatched": [],
-  "hash": "4356ed17067a",
+  "hash": "a340ee6a8687",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
