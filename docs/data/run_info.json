@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T14:53:52+00:00",
+ "updated": "2026-12-26T19:23:00+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 49,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 164,
+   "seconds": 28,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 68,
+   "seconds": 33,
    "ok": true
   }
  ],
@@ -58,7 +58,7 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.989,
+    "sleeper": 0.984,
     "espn": 1.0
    },
    "availability": {
@@ -111,17 +111,17 @@
    "WR/TE": 58
   },
   "experts_ros_date": "2026-12-25 00:00:00",
-  "seconds": 67,
+  "seconds": 33,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 27,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     42.4
+     42.2
     ],
     [
      "Brock Purdy",
@@ -167,7 +167,7 @@
     ],
     [
      "CeeDee Lamb",
-     38.3
+     38.1
     ],
     [
      "Justin Jefferson",
@@ -181,9 +181,9 @@
   "nfl_rows": 340,
   "nfl_matched": 340,
   "nfl_unmatched": [],
-  "espn_out": 134,
+  "espn_out": 135,
   "espn_unmatched": [],
-  "hash": "a2713a303f75",
+  "hash": "dc56d5ec4625",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
@@ -191,6 +191,7 @@
    "Devontez Walker",
    "Feleipe Franks",
    "Xavier Legette",
+   "Camden Brown",
    "Jake Ferguson",
    "Will Mallory",
    "Josh Oliver",
