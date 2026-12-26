@@ -1,13 +1,13 @@
 pos,source,spearman,pairwise,topk,key
-QB,FantasyPros experts,0.3406,0.6185,0.6352,QB · FantasyPros experts
-QB,Model v5,0.366,0.6269,0.638,QB · Model v5
-QB,Official (model + experts),0.3627,0.6251,0.638,QB · Official (model + experts)
-RB,FantasyPros experts,0.552,0.6967,0.7152,RB · FantasyPros experts
-RB,Model v5,0.5683,0.7025,0.707,RB · Model v5
-RB,Official (model + experts),0.569,0.7026,0.7145,RB · Official (model + experts)
-TE,FantasyPros experts,0.3305,0.6171,0.5902,TE · FantasyPros experts
-TE,Model v5,0.341,0.6227,0.6038,TE · Model v5
-TE,Official (model + experts),0.3471,0.6225,0.6052,TE · Official (model + experts)
-WR,FantasyPros experts,0.4404,0.6546,0.6011,WR · FantasyPros experts
-WR,Model v5,0.4485,0.6567,0.6011,WR · Model v5
-WR,Official (model + experts),0.4543,0.6585,0.6052,WR · Official (model + experts)
+QB,FantasyPros experts,0.3487,0.6221,0.6384,QB · FantasyPros experts
+QB,Model v5,0.3738,0.6307,0.6411,QB · Model v5
+QB,Official (model + experts),0.3706,0.629,0.6411,QB · Official (model + experts)
+RB,FantasyPros experts,0.5553,0.6981,0.7164,RB · FantasyPros experts
+RB,Model v5,0.5717,0.7042,0.7083,RB · Model v5
+RB,Official (model + experts),0.572,0.7041,0.7157,RB · Official (model + experts)
+TE,FantasyPros experts,0.3345,0.6203,0.5927,TE · FantasyPros experts
+TE,Model v5,0.3435,0.6248,0.6075,TE · Model v5
+TE,Official (model + experts),0.3511,0.6257,0.6102,TE · Official (model + experts)
+WR,FantasyPros experts,0.447,0.6575,0.6062,WR · FantasyPros experts
+WR,Model v5,0.4546,0.6593,0.6055,WR · Model v5
+WR,Official (model + experts),0.46,0.661,0.6089,WR · Official (model + experts)
