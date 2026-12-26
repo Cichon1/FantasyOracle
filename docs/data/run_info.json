@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T01:34:36+00:00",
+ "updated": "2026-12-26T07:46:52+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "schedule_and_lines,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,fp_rankings,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 39,
+   "seconds": 34,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 31,
+   "seconds": 94,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 37,
+   "seconds": 50,
    "ok": true
   }
  ],
@@ -52,8 +52,8 @@
   "season": 2026,
   "week": 16,
   "inactives": {
-   "nflverse_roster": 8,
-   "total": 8
+   "nflverse_roster": 15,
+   "total": 15
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
@@ -62,14 +62,14 @@
     "espn": 1.0
    },
    "availability": {
-    "designated": 10,
+    "designated": 9,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 393,
-  "upcoming": 370,
+  "players": 392,
+  "upcoming": 369,
   "season_scoreboard": {
    "model": 0.4029,
    "experts": 0.3975,
@@ -91,73 +91,75 @@
   ],
   "last_week": 17,
   "players": 456,
-  "out_this_week": 61,
+  "out_this_week": 62,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 75,
+  "next_game_rows": 99,
   "freshness": {
-   "checked": 395,
+   "checked": 394,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 6,
-   "not_expected_next_game": [],
+   "not_expected_next_game": [
+    "Jalen Milroe"
+   ],
    "out_last_row": 34,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47946,
+  "training_snapshots": 47948,
   "rounds": {
    "QB": 50,
-   "RB": 85,
-   "WR/TE": 57
+   "RB": 97,
+   "WR/TE": 50
   },
   "experts_ros_date": "2026-12-25 00:00:00",
-  "seconds": 36,
+  "seconds": 49,
   "model_cache": {
-   "hit": 27,
-   "miss": 0,
+   "hit": 6,
+   "miss": 21,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Joe Burrow",
-     41.7
+     41.8
     ],
     [
      "Brock Purdy",
-     39.4
+     39.3
     ],
     [
      "Trevor Lawrence",
-     38.6
+     37.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     51.5
+     51.4
     ],
     [
      "Christian McCaffrey",
-     40.9
+     41.0
     ],
     [
      "Kenneth Walker III",
-     37.5
+     37.2
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     33.2
+     33.3
     ],
     [
      "Trey McBride",
-     29.8
+     29.9
     ],
     [
      "George Kittle",
-     27.0
+     26.9
     ]
    ],
    "WR": [
@@ -166,12 +168,12 @@
      41.5
     ],
     [
-     "Jaxon Smith-Njigba",
-     38.9
+     "CeeDee Lamb",
+     37.4
     ],
     [
-     "CeeDee Lamb",
-     37.6
+     "Justin Jefferson",
+     35.3
     ]
    ]
   }
@@ -181,9 +183,9 @@
   "nfl_rows": 340,
   "nfl_matched": 340,
   "nfl_unmatched": [],
-  "espn_out": 131,
+  "espn_out": 134,
   "espn_unmatched": [],
-  "hash": "aea71453a106",
+  "hash": "a2713a303f75",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
@@ -193,7 +195,6 @@
    "Xavier Legette",
    "Jake Ferguson",
    "Will Mallory",
-   "Puka Nacua",
    "Josh Oliver",
    "Gavin Bartholomew",
    "Jaxson Dart",
@@ -201,7 +202,7 @@
    "Kameron Johnson",
    "Wan'Dale Robinson"
   ],
-  "rows_added": 56,
-  "values_updated": 138
+  "rows_added": 54,
+  "values_updated": 1
  }
 }
