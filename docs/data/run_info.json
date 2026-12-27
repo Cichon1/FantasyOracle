@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T16:32:50+00:00",
+ "updated": "2026-12-27T21:00:08+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,fp_rankings,injury_news,inactives",
  "steps": [
   {
    "step": "bash",
-   "seconds": 35,
+   "seconds": 34,
    "ok": true
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 35,
+   "seconds": 196,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 50,
+   "seconds": 51,
    "ok": true
   }
  ],
@@ -52,17 +52,22 @@
   "season": 2026,
   "week": 16,
   "inactives": {
-   "nflverse_roster": 23,
-   "total": 23
+   "nflverse_roster": 55,
+   "file": "ref/inactives_2026_wk16.csv",
+   "matched": 38,
+   "unmatched": [
+    "Joey Agiuilar (ARI)"
+   ],
+   "total": 62
   },
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.987,
+    "sleeper": 0.981,
     "espn": 1.0
    },
    "availability": {
-    "designated": 9,
+    "designated": 8,
     "news_unlikely": 0,
     "unlikely_play": 0.15
    }
@@ -90,18 +95,18 @@
    17
   ],
   "last_week": 17,
-  "players": 458,
-  "out_this_week": 64,
+  "players": 457,
+  "out_this_week": 67,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 151,
   "freshness": {
-   "checked": 393,
+   "checked": 389,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 8,
+   "manual_out_skipped": 7,
    "not_expected_next_game": [],
-   "out_last_row": 36,
+   "out_last_row": 38,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47948,
@@ -111,17 +116,17 @@
    "WR/TE": 74
   },
   "experts_ros_date": "2026-12-26 00:00:00",
-  "seconds": 49,
+  "seconds": 50,
   "model_cache": {
-   "hit": 24,
-   "miss": 3,
+   "hit": 18,
+   "miss": 9,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Brock Purdy",
-     39.8
+     40.0
     ],
     [
      "Trevor Lawrence",
@@ -135,15 +140,15 @@
    "RB": [
     [
      "Jahmyr Gibbs",
-     50.6
+     51.0
     ],
     [
      "Christian McCaffrey",
-     40.9
+     41.1
     ],
     [
      "Kenneth Walker III",
-     37.4
+     37.6
     ]
    ],
    "TE": [
@@ -157,7 +162,7 @@
     ],
     [
      "George Kittle",
-     26.8
+     27.3
     ]
    ],
    "WR": [
@@ -181,15 +186,14 @@
   "nfl_rows": 343,
   "nfl_matched": 343,
   "nfl_unmatched": [],
-  "espn_out": 165,
+  "espn_out": 235,
   "espn_unmatched": [],
-  "hash": "39cdef2a540e",
+  "hash": "68bb21dea098",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
    "Lamar Jackson",
    "Rashod Bateman",
-   "Devontez Walker",
    "Feleipe Franks",
    "Xavier Legette",
    "Camden Brown",
@@ -200,7 +204,7 @@
    "Kameron Johnson",
    "Wan'Dale Robinson"
   ],
-  "rows_added": 69,
+  "rows_added": 126,
   "values_updated": 1
  }
 }
