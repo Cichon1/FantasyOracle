@@ -1,132 +1,132 @@
 {
- "pulled_at": "2026-12-26T18:24-05:00",
+ "pulled_at": "2026-12-27T15:23-05:00",
  "pages": 8,
  "expert_pages": 45,
  "errors": [],
- "expert_pages_waiting": 31,
+ "expert_pages_waiting": 35,
  "cutoff_ros": "2026-12-21T23:35-05:00",
  "cutoff_weekly": "2026-12-25T16:00-05:00",
  "panels": {
   "weekly|QB": {
-   "default": 38,
-   "recent": 35,
+   "default": 37,
+   "recent": 44,
    "recent_acc": 20,
-   "listed": 154,
-   "public_pages": 79,
+   "listed": 162,
+   "public_pages": 82,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 80,
+    "default": 67,
     "recent": 33,
     "recent_acc": 33
    },
-   "agree_recent": 0.994,
-   "agree_recent_acc": 0.997
+   "agree_recent": 0.992,
+   "agree_recent_acc": 0.998
   },
   "weekly|RB": {
-   "default": 36,
-   "recent": 48,
+   "default": 35,
+   "recent": 50,
    "recent_acc": 20,
-   "listed": 144,
-   "public_pages": 73,
+   "listed": 152,
+   "public_pages": 76,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 127,
-    "recent": 89,
-    "recent_acc": 86
+    "default": 118,
+    "recent": 92,
+    "recent_acc": 92
    },
-   "agree_recent": 0.99,
-   "agree_recent_acc": 0.991
+   "agree_recent": 0.986,
+   "agree_recent_acc": 0.988
   },
   "weekly|WR": {
-   "default": 36,
-   "recent": 48,
+   "default": 35,
+   "recent": 50,
    "recent_acc": 20,
-   "listed": 144,
-   "public_pages": 73,
+   "listed": 152,
+   "public_pages": 76,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 175,
-    "recent": 105,
-    "recent_acc": 107
+    "default": 172,
+    "recent": 103,
+    "recent_acc": 106
    },
-   "agree_recent": 0.983,
-   "agree_recent_acc": 0.987
+   "agree_recent": 0.968,
+   "agree_recent_acc": 0.974
   },
   "weekly|TE": {
-   "default": 35,
-   "recent": 42,
+   "default": 34,
+   "recent": 48,
    "recent_acc": 20,
-   "listed": 144,
-   "public_pages": 73,
+   "listed": 152,
+   "public_pages": 76,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 113,
-    "recent": 46,
-    "recent_acc": 51
+    "default": 110,
+    "recent": 40,
+    "recent_acc": 41
    },
-   "agree_recent": 0.99,
-   "agree_recent_acc": 0.993
+   "agree_recent": 0.991,
+   "agree_recent_acc": 0.989
   },
   "ros|QB": {
    "default": 4,
-   "recent": 6,
-   "recent_acc": 6,
+   "recent": 7,
+   "recent_acc": 7,
    "listed": 29,
    "public_pages": 16,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 66,
-    "recent": 46,
-    "recent_acc": 46
+    "recent": 44,
+    "recent_acc": 44
    },
-   "agree_recent": 0.988,
-   "agree_recent_acc": 0.988
+   "agree_recent": 0.986,
+   "agree_recent_acc": 0.986
   },
   "ros|RB": {
    "default": 4,
-   "recent": 6,
-   "recent_acc": 6,
+   "recent": 7,
+   "recent_acc": 7,
    "listed": 23,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 109,
-    "recent": 106,
-    "recent_acc": 106
+    "recent": 101,
+    "recent_acc": 101
    },
-   "agree_recent": 0.947,
-   "agree_recent_acc": 0.947
+   "agree_recent": 0.942,
+   "agree_recent_acc": 0.942
   },
   "ros|WR": {
    "default": 4,
-   "recent": 6,
-   "recent_acc": 6,
+   "recent": 7,
+   "recent_acc": 7,
    "listed": 24,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 137,
-    "recent": 130,
-    "recent_acc": 130
+    "recent": 127,
+    "recent_acc": 127
    },
-   "agree_recent": 0.925,
-   "agree_recent_acc": 0.925
+   "agree_recent": 0.919,
+   "agree_recent_acc": 0.919
   },
   "ros|TE": {
    "default": 4,
-   "recent": 6,
-   "recent_acc": 6,
+   "recent": 7,
+   "recent_acc": 7,
    "listed": 24,
    "public_pages": 15,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 63,
-    "recent": 49,
-    "recent_acc": 49
+    "recent": 47,
+    "recent_acc": 47
    },
-   "agree_recent": 0.98,
-   "agree_recent_acc": 0.98
+   "agree_recent": 0.951,
+   "agree_recent_acc": 0.951
   }
  },
- "stamp": "9a0bb340fde1"
+ "stamp": "cde2ae251e9b"
 }
