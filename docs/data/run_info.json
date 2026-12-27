@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T09:23:40+00:00",
+ "updated": "2026-12-27T16:32:50+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,snap_counts,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 35,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 187,
+   "seconds": 35,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 72,
+   "seconds": 50,
    "ok": true
   }
  ],
@@ -94,12 +94,12 @@
   "out_this_week": 64,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 152,
+  "next_game_rows": 151,
   "freshness": {
-   "checked": 394,
+   "checked": 393,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 5,
+   "manual_out_skipped": 8,
    "not_expected_next_game": [],
    "out_last_row": 36,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
@@ -111,25 +111,25 @@
    "WR/TE": 74
   },
   "experts_ros_date": "2026-12-26 00:00:00",
-  "seconds": 71,
+  "seconds": 49,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 24,
+   "miss": 3,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Brock Purdy",
-     39.5
+     39.8
     ],
     [
      "Trevor Lawrence",
-     38.6
+     38.8
     ],
     [
      "Dak Prescott",
-     37.9
+     38.1
     ]
    ],
    "RB": [
@@ -139,11 +139,11 @@
     ],
     [
      "Christian McCaffrey",
-     40.8
+     40.9
     ],
     [
      "Kenneth Walker III",
-     37.2
+     37.4
     ]
    ],
    "TE": [
@@ -153,7 +153,7 @@
     ],
     [
      "Trey McBride",
-     29.9
+     29.7
     ],
     [
      "George Kittle",
@@ -163,7 +163,7 @@
    "WR": [
     [
      "CeeDee Lamb",
-     38.7
+     38.9
     ],
     [
      "Chris Olave",
@@ -181,12 +181,13 @@
   "nfl_rows": 343,
   "nfl_matched": 343,
   "nfl_unmatched": [],
-  "espn_out": 163,
+  "espn_out": 165,
   "espn_unmatched": [],
-  "hash": "4e2f97b90f71",
+  "hash": "39cdef2a540e",
   "manual_out": [
    "Colston Loveland",
    "Teagan Quitoriano",
+   "Lamar Jackson",
    "Rashod Bateman",
    "Devontez Walker",
    "Feleipe Franks",
@@ -195,10 +196,11 @@
    "Jake Ferguson",
    "Jaxson Dart",
    "Mason Rudolph",
+   "Bucky Irving",
    "Kameron Johnson",
    "Wan'Dale Robinson"
   ],
-  "rows_added": 67,
+  "rows_added": 69,
   "values_updated": 1
  }
 }
