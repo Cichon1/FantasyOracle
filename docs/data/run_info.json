@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-28T00:56:00+00:00",
+ "updated": "2026-12-28T08:01:37+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_news,inactives",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 41,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 166,
+   "seconds": 238,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 66,
+   "seconds": 89,
    "ok": true
   }
  ],
@@ -52,20 +52,17 @@
   "season": 2026,
   "week": 16,
   "inactives": {
-   "nflverse_roster": 55,
+   "nflverse_roster": 64,
    "file": "ref/inactives_2026_wk16.csv",
    "matched": 39,
    "unmatched": [
     "Joey Agiuilar (ARI)"
    ],
-   "total": 63
+   "total": 64
   },
   "weekly_blend": {
-   "blend": "model+Sleeper+ESPN",
-   "coverage": {
-    "sleeper": 1.0,
-    "espn": 1.0
-   },
+   "blend": "model+FantasyPros",
+   "reason": "site files: Invalid value '<ArrowStringArray>\n[]\nLength: 0, dtype: str' for dtype 'float64'",
    "availability": {
     "designated": 2,
     "news_unlikely": 0,
@@ -74,17 +71,17 @@
   },
   "inactive_rows": 0,
   "players": 392,
-  "upcoming": 97,
+  "upcoming": 25,
   "season_scoreboard": {
-   "model": 0.4048,
-   "experts": 0.4059,
-   "official": 0.4178
+   "model": 0.3999,
+   "experts": 0.3958,
+   "official": 0.4084
   },
   "latest_week_scoreboard": {
    "week": 16,
-   "model": 0.4335,
-   "experts": 0.5321,
-   "official": 0.4797
+   "model": 0.3539,
+   "experts": 0.3697,
+   "official": 0.329
   }
  },
  "ros_info": {
@@ -96,31 +93,27 @@
   ],
   "last_week": 17,
   "players": 457,
-  "out_this_week": 58,
+  "out_this_week": 56,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 348,
+  "next_game_rows": 375,
   "freshness": {
-   "checked": 398,
+   "checked": 400,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 7,
-   "not_expected_next_game": [
-    "Jack Bech",
-    "Aidan O'Connell",
-    "Kylen Granson"
-   ],
-   "out_last_row": 26,
+   "manual_out_skipped": 8,
+   "not_expected_next_game": [],
+   "out_last_row": 25,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47948,
+  "training_snapshots": 47946,
   "rounds": {
    "QB": 50,
-   "RB": 93,
-   "WR/TE": 61
+   "RB": 96,
+   "WR/TE": 50
   },
   "experts_ros_date": "2026-12-26 00:00:00",
-  "seconds": 65,
+  "seconds": 88,
   "model_cache": {
    "hit": 0,
    "miss": 27,
@@ -130,57 +123,57 @@
    "QB": [
     [
      "Josh Allen",
-     38.4
+     37.6
     ],
     [
-     "Trevor Lawrence",
-     38.1
+     "Brock Purdy",
+     29.4
     ],
     [
-     "Dak Prescott",
-     35.2
+     "Joe Burrow",
+     20.3
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     50.9
+     49.1
     ],
     [
      "Christian McCaffrey",
-     31.3
+     26.0
     ],
     [
      "Kenneth Walker III",
-     29.4
+     20.9
     ]
    ],
    "TE": [
     [
-     "Isaiah Likely",
-     25.4
+     "Brock Bowers",
+     24.1
     ],
     [
-     "Brock Bowers",
-     20.4
+     "Isaiah Likely",
+     20.9
     ],
     [
      "Trey McBride",
-     15.5
+     14.7
     ]
    ],
    "WR": [
     [
-     "CeeDee Lamb",
-     39.2
-    ],
-    [
      "Jaxon Smith-Njigba",
-     31.6
+     31.3
     ],
     [
      "Ja'Marr Chase",
-     30.1
+     30.5
+    ],
+    [
+     "CeeDee Lamb",
+     27.1
     ]
    ]
   }
@@ -190,16 +183,14 @@
   "nfl_rows": 343,
   "nfl_matched": 343,
   "nfl_unmatched": [],
-  "espn_out": 246,
+  "espn_out": 247,
   "espn_unmatched": [],
-  "hash": "ed25cd331994",
+  "hash": "3063bac47a82",
   "manual_out": [
    "Colston Loveland",
-   "Camden Brown",
-   "Jake Ferguson",
    "Jaxson Dart"
   ],
-  "rows_added": 131,
+  "rows_added": 132,
   "values_updated": 1
  }
 }
