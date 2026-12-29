@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-28T18:54:51+00:00",
+ "updated": "2026-12-29T02:19:12+00:00",
  "season": 2026,
  "projection_week": 16,
  "results_week": 16,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,ftn_charting,expected_points,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 34,
+   "seconds": 37,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 149,
+   "seconds": 37,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 58,
+   "seconds": 61,
    "ok": true
   }
  ],
@@ -93,17 +93,17 @@
   ],
   "last_week": 17,
   "players": 457,
-  "out_this_week": 52,
+  "out_this_week": 53,
   "on_bye": 0,
   "this_week_source": "official",
-  "next_game_rows": 378,
+  "next_game_rows": 381,
   "freshness": {
-   "checked": 403,
+   "checked": 404,
    "stale": 0,
    "stale_players": [],
-   "manual_out_skipped": 10,
+   "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 24,
+   "out_last_row": 25,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47948,
@@ -113,10 +113,10 @@
    "WR/TE": 64
   },
   "experts_ros_date": "2026-12-26 00:00:00",
-  "seconds": 57,
+  "seconds": 60,
   "model_cache": {
-   "hit": 0,
-   "miss": 27,
+   "hit": 18,
+   "miss": 9,
    "on": true
   },
   "top": {
@@ -130,8 +130,8 @@
      29.8
     ],
     [
-     "Brock Purdy",
-     20.4
+     "Dak Prescott",
+     20.0
     ]
    ],
    "RB": [
@@ -145,7 +145,7 @@
     ],
     [
      "Kenneth Walker III",
-     21.8
+     20.2
     ]
    ],
    "TE": [
@@ -159,7 +159,7 @@
     ],
     [
      "Trey McBride",
-     15.2
+     15.5
     ]
    ],
    "WR": [
@@ -183,9 +183,9 @@
   "nfl_rows": 343,
   "nfl_matched": 343,
   "nfl_unmatched": [],
-  "espn_out": 150,
+  "espn_out": 151,
   "espn_unmatched": [],
-  "hash": "34a4a8ac9c8d",
+  "hash": "51fc4c6f0036",
   "manual_out": [
    "Colston Loveland",
    "Jaxson Dart"
