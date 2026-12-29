@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29T17:58:33+00:00",
+ "updated": "2026-12-29T23:23:11+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 16,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,expected_points,injury_news",
+ "reason": "schedule_and_lines,ftn_charting,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 36,
+   "seconds": 39,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 385,
+   "seconds": 36,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 41,
+   "seconds": 17,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.96,
+    "sleeper": 0.972,
     "espn": 1.0
    },
    "availability": {
     "designated": 0,
-    "news_unlikely": 2,
+    "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 417,
-  "upcoming": 417,
+  "players": 413,
+  "upcoming": 413,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -89,17 +89,17 @@
   "next_frames": [],
   "last_week": 17,
   "players": 459,
-  "out_this_week": 42,
+  "out_this_week": 46,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 417,
+   "checked": 413,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 17,
+   "out_last_row": 21,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47946,
@@ -109,39 +109,39 @@
    "WR/TE": 50
   },
   "experts_ros_date": "2026-12-27 00:00:00",
-  "seconds": 40,
+  "seconds": 16,
   "model_cache": {
-   "hit": 0,
-   "miss": 18,
+   "hit": 18,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     23.8
+     24.1
     ],
     [
      "Joe Burrow",
-     22.7
+     22.9
     ],
     [
      "Brock Purdy",
-     21.1
+     21.2
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     24.0
+     23.8
     ],
     [
      "Christian McCaffrey",
-     21.9
+     21.7
     ],
     [
      "Kenneth Walker III",
-     20.7
+     20.5
     ]
    ],
    "TE": [
@@ -151,11 +151,11 @@
     ],
     [
      "Trey McBride",
-     15.2
+     15.4
     ],
     [
      "Isaiah Likely",
-     14.2
+     13.9
     ]
    ],
    "WR": [
@@ -165,11 +165,11 @@
     ],
     [
      "Ja'Marr Chase",
-     20.6
+     20.8
     ],
     [
      "CeeDee Lamb",
-     19.1
+     19.2
     ]
    ]
   }
@@ -177,10 +177,10 @@
  "injuries_live": {
   "nfl_week": 16,
   "nfl_rows": 343,
-  "espn_out": 3,
+  "espn_out": 19,
   "espn_unmatched": [],
-  "hash": "00fddce45c66",
-  "rows_added": 3,
+  "hash": "0b48a8473263",
+  "rows_added": 19,
   "values_updated": 0
  }
 }
