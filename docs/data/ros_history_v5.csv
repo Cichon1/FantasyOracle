@@ -7156,462 +7156,461 @@ week,source,snapshot_at,key,player,player_id,pos,team,status,injury,ros_rank,ros
 16,live,2026-12-29T02:19:15+00:00,Greg Dortch (BUF),Greg Dortch,00-0035500,WR,BUF,Played this week,,172,0.6,0.0,3.6,0.6,172,,1,0.59,0.05,14,,0.0,Low
 16,live,2026-12-29T02:19:15+00:00,Ke'Shawn Williams (ARI),Ke'Shawn Williams,00-0040534,WR,ARI,Played this week,Questionable,173,0.5,0.0,3.1,0.5,173,,1,0.54,0.0,3,,0.0,Low
 16,live,2026-12-29T02:19:15+00:00,Irvin Charles (SEA),Irvin Charles,00-0037156,WR,SEA,Inactive this week,Questionable,174,0.3,0.0,3.0,0.3,174,,1,0.31,0.0,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Josh Allen (BUF),Josh Allen,00-0034857,QB,BUF,Plays this week,,1,24.1,24.1,24.1,24.1,1,1.0,1,24.1,23.61,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Joe Burrow (CIN),Joe Burrow,00-0036442,QB,CIN,Plays this week,,2,22.9,22.9,22.9,22.9,2,2.0,1,22.9,22.26,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Brock Purdy (SF),Brock Purdy,00-0037834,QB,SF,Plays this week,,3,21.2,21.2,21.2,20.5,4,3.0,1,21.2,21.37,14,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Dak Prescott (DAL),Dak Prescott,00-0033077,QB,DAL,Plays this week,,4,20.5,20.5,20.5,21.2,3,6.0,1,20.5,21.27,15,,98.0,High
-17,live,2026-12-29T23:23:13+00:00,Caleb Williams (CHI),Caleb Williams,00-0039918,QB,CHI,Plays this week,,5,19.6,19.6,19.6,18.5,6,4.0,1,19.6,19.0,12,,96.0,High
-17,live,2026-12-29T23:23:13+00:00,Jordan Love (GB),Jordan Love,00-0036264,QB,GB,Plays this week,,6,18.5,18.5,18.5,17.8,7,5.0,1,18.5,20.0,15,,87.0,High
-17,live,2026-12-29T23:23:13+00:00,Patrick Mahomes (KC),Patrick Mahomes,00-0033873,QB,KC,Plays this week,,7,17.8,17.8,17.8,17.3,8,8.0,1,17.8,17.13,15,,79.0,High
-17,live,2026-12-29T23:23:13+00:00,Trevor Lawrence (JAX),Trevor Lawrence,00-0036971,QB,JAX,Plays this week,,8,17.3,17.3,17.3,17.0,9,7.0,1,17.3,16.75,14,,71.0,High
-17,live,2026-12-29T23:23:13+00:00,Fernando Mendoza (LV),Fernando Mendoza,00-0041562,QB,LV,Plays this week,,9,17.0,17.0,17.0,19.6,5,14.0,1,17.0,14.36,7,,66.0,High
-17,live,2026-12-29T23:23:13+00:00,Jared Goff (DET),Jared Goff,00-0033106,QB,DET,Plays this week,,10,16.6,16.6,16.6,15.8,13,11.0,1,16.6,17.65,15,,58.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Shedeur Sanders (CLE),Shedeur Sanders,00-0040668,QB,CLE,Plays this week,,11,16.2,16.2,16.2,16.6,10,16.0,1,16.2,9.94,8,,50.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Bryce Young (CAR),Bryce Young,00-0039150,QB,CAR,Plays this week,,12,16.2,16.2,16.2,15.6,15,13.0,1,16.2,18.86,15,,50.0,Medium
-17,live,2026-12-29T23:23:13+00:00,C.J. Stroud (HOU),C.J. Stroud,00-0039163,QB,HOU,Plays this week,,13,15.8,15.8,15.8,14.7,18,10.0,1,15.8,18.5,15,,42.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Bo Nix (DEN),Bo Nix,00-0039732,QB,DEN,Plays this week,,14,15.7,15.7,15.7,16.2,12,18.0,1,15.7,14.85,15,,40.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Anthony Richardson (IND),Anthony Richardson,00-0039164,QB,IND,Plays this week,,15,15.6,15.6,15.6,14.4,19,12.0,1,15.6,12.94,6,,38.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Cam Ward (TEN),Cam Ward,00-0040676,QB,TEN,Plays this week,,16,15.4,15.4,15.4,13.8,22,9.0,1,15.4,16.08,15,,34.0,Low
-17,live,2026-12-29T23:23:13+00:00,Sam Darnold (SEA),Sam Darnold,00-0034869,QB,SEA,Plays this week,,17,14.9,14.9,14.9,16.2,11,23.0,1,14.9,14.25,12,,26.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jayden Daniels (WAS),Jayden Daniels,00-0039910,QB,WAS,Plays this week,,18,14.7,14.7,14.7,14.3,20,17.0,1,14.7,15.57,13,,23.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kirk Cousins (MIN),Kirk Cousins,00-0029604,QB,MIN,Plays this week,,19,14.4,14.4,14.4,13.6,24,15.0,1,14.4,16.42,16,,18.0,Low
-17,live,2026-12-29T23:23:13+00:00,Spencer Rattler (NO),Spencer Rattler,00-0039376,QB,NO,Plays this week,,20,14.3,14.3,14.3,14.1,21,24.0,1,14.3,13.72,6,,17.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jacoby Brissett (BAL),Jacoby Brissett,00-0033119,QB,BAL,Plays this week,,21,14.1,14.1,14.1,13.8,23,22.0,1,14.1,13.57,14,,15.0,Low
-17,live,2026-12-29T23:23:13+00:00,Baker Mayfield (TB),Baker Mayfield,00-0034855,QB,TB,Plays this week,,22,13.8,13.8,13.8,12.0,27,20.0,1,13.8,12.54,12,,12.0,Low
-17,live,2026-12-29T23:23:13+00:00,Justin Herbert (LAC),Justin Herbert,00-0036355,QB,LAC,Plays this week,,23,13.8,13.8,13.8,13.2,25,21.0,1,13.8,14.23,14,,12.0,Low
-17,live,2026-12-29T23:23:13+00:00,Carson Beck (ARI),Carson Beck,00-0041561,QB,ARI,Plays this week,,24,13.6,13.6,13.6,15.4,16,32.0,1,13.6,4.33,3,,10.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jameis Winston (NYG),Jameis Winston,00-0031503,QB,NYG,Plays this week,,25,13.2,13.2,13.2,15.7,14,40.0,1,13.2,6.55,14,,7.0,Low
-17,live,2026-12-29T23:23:13+00:00,Matthew Stafford (LA),Matthew Stafford,00-0026498,QB,LA,Plays this week,,26,12.4,12.4,12.4,11.7,28,27.0,1,12.4,13.34,15,,3.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tommy DeVito (NE),Tommy DeVito,00-0038476,QB,NE,Plays this week,,27,12.0,12.0,12.0,11.0,29,29.0,1,12.0,8.37,8,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Geno Smith (NYJ),Geno Smith,00-0030565,QB,NYJ,Plays this week,,28,11.7,11.7,11.7,4.6,34,25.0,1,11.7,13.37,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Drake Maye (NE),Drake Maye,00-0039851,QB,NE,Plays this week,,29,11.0,11.0,11.0,10.9,30,30.0,1,11.0,18.22,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Shough (NO),Tyler Shough,00-0040743,QB,NO,Plays this week,,30,10.9,10.9,10.9,12.4,26,37.0,1,10.9,16.65,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Andy Dalton (ATL),Andy Dalton,00-0027973,QB,ATL,Plays this week,,31,9.9,9.9,9.9,3.3,35,28.0,1,9.9,12.67,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Drew Allar (PIT),Drew Allar,00-0041565,QB,PIT,Plays this week,,32,6.4,6.4,6.4,14.9,17,59.0,1,6.4,6.78,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tanner McKee (PHI),Tanner McKee,00-0038400,QB,PHI,Plays this week,,33,4.8,4.8,4.8,4.8,33,33.0,1,4.8,6.34,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Will Howard (PIT),Will Howard,00-0040203,QB,PIT,Plays this week,,34,4.6,4.6,4.6,2.1,37,31.0,1,4.6,-3.36,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kyle McCord (MIA),Kyle McCord,00-0040014,QB,MIA,Plays this week,,35,3.3,3.3,3.3,6.4,32,38.0,1,3.3,10.89,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,J.J. McCarthy (NYG),J.J. McCarthy,00-0039923,QB,NYG,Not projected this week,Out,36,2.3,2.3,2.3,0.0,53,19.0,0,,11.31,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kedon Slovis (ARI),Kedon Slovis,00-0039577,QB,ARI,Plays this week,,37,2.1,2.1,2.1,1.6,39,35.0,1,2.1,10.29,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cade Klubnik (NYJ),Cade Klubnik,00-0041056,QB,NYJ,Plays this week,,38,1.9,1.9,1.9,9.9,31,57.0,1,1.9,10.29,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mason Rudolph (PIT),Mason Rudolph,00-0034771,QB,PIT,Plays this week,,39,1.6,1.6,1.6,1.9,38,41.0,1,1.6,6.06,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Malik Willis (MIA),Malik Willis,00-0038128,QB,MIA,Not projected this week,Out,40,1.4,1.4,1.4,0.0,52,26.0,0,,12.26,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Riley Leonard (IND),Riley Leonard,00-0040206,QB,IND,Plays this week,,41,1.1,1.1,1.1,1.4,40,44.0,1,1.1,0.48,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mac Jones (SF),Mac Jones,00-0036972,QB,SF,Plays this week,,42,0.6,0.6,0.6,0.5,45,39.0,1,0.6,3.24,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Marcus Mariota (WAS),Marcus Mariota,00-0032268,QB,WAS,Plays this week,,43,0.6,0.6,0.6,1.1,41,42.0,1,0.6,9.1,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Lamar Jackson (BAL),Lamar Jackson,00-0034796,QB,BAL,IR / reserve,,44,0.6,0.6,0.6,0.0,48,36.0,0,,15.82,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Joe Flacco (CIN),Joe Flacco,00-0026158,QB,CIN,Plays this week,,45,0.5,0.5,0.5,0.6,43,52.0,1,0.5,0.42,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Joe Fagnano (BAL),Joe Fagnano,00-0040981,QB,BAL,Plays this week,,46,0.5,0.5,0.5,0.6,44,50.0,1,0.5,-0.12,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyrod Taylor (GB),Tyrod Taylor,00-0028118,QB,GB,Plays this week,,47,0.4,0.4,0.4,0.5,46,58.0,1,0.4,0.09,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Behren Morton (NE),Behren Morton,00-0041123,QB,NE,Plays this week,,48,0.0,0.0,0.0,2.3,36,,1,0.0,-0.15,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Quinn Ewers (JAX),Quinn Ewers,00-0040234,QB,JAX,Plays this week,,49,0.0,0.0,0.0,0.4,47,63.0,1,0.0,0.74,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kenny Pickett (CAR),Kenny Pickett,00-0038102,QB,CAR,Plays this week,,50,0.0,0.0,0.0,0.6,42,,1,0.0,1.46,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,DJ Uiagalelei (LAC),DJ Uiagalelei,00-0040464,QB,LAC,Not projected this week,,51,0.0,0.0,0.0,0.0,49,56.0,0,,4.33,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Joe Milton III (PHI),Joe Milton III,00-0039398,QB,PHI,IR / reserve,Out (Wk 16) · Ankle,52,0.0,0.0,0.0,0.0,50,,0,,14.13,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jarrett Stidham (DEN),Jarrett Stidham,00-0035264,QB,DEN,Not projected this week,,53,0.0,0.0,0.0,0.0,51,,0,,0.36,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Josh Johnson (ARI),Josh Johnson,00-0026300,QB,ARI,Not projected this week,,54,0.0,0.0,0.0,0.0,54,45.0,0,,3.26,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Sam Howell (DAL),Sam Howell,00-0037077,QB,DAL,Not projected this week,,55,0.0,0.0,0.0,0.0,55,64.0,0,,0.8,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Aidan O'Connell (LV),Aidan O'Connell,00-0038579,QB,LV,Not projected this week,,56,0.0,0.0,0.0,0.0,56,,0,,7.68,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen Milroe (SEA),Jalen Milroe,00-0040673,QB,SEA,Not projected this week,,57,0.0,0.0,0.0,0.0,57,,0,,0.0,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jahmyr Gibbs (DET),Jahmyr Gibbs,00-0039139,RB,DET,Plays this week,,1,23.8,23.8,23.8,23.8,1,1.0,1,23.8,29.11,14,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Christian McCaffrey (SF),Christian McCaffrey,00-0033280,RB,SF,Plays this week,,2,21.7,21.7,21.7,21.7,2,2.0,1,21.7,21.51,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Kenneth Walker III (KC),Kenneth Walker III,00-0038134,RB,KC,Plays this week,,3,20.5,20.5,20.5,20.5,3,4.0,1,20.5,22.32,12,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Bijan Robinson (ATL),Bijan Robinson,00-0038542,RB,ATL,Plays this week,,4,18.7,18.7,18.7,18.7,4,6.0,1,18.7,18.94,14,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Chuba Hubbard (CAR),Chuba Hubbard,00-0036555,RB,CAR,Plays this week,,5,18.0,18.0,18.0,17.7,6,5.0,1,18.0,23.15,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,James Cook (BUF),James Cook,00-0037248,RB,BUF,Plays this week,,6,17.7,17.7,17.7,16.9,8,3.0,1,17.7,18.19,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Ashton Jeanty (LV),Ashton Jeanty,00-0040122,RB,LV,Plays this week,,7,17.3,17.3,17.3,18.0,5,10.0,1,17.3,16.81,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Blake Corum (LA),Blake Corum,00-0039738,RB,LA,Plays this week,,8,16.9,16.9,16.9,16.2,9,9.0,1,16.9,13.87,15,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Tony Pollard (TEN),Tony Pollard,00-0035261,RB,TEN,Plays this week,,9,16.2,16.2,16.2,15.4,11,7.0,1,16.2,16.03,15,,98.0,High
-17,live,2026-12-29T23:23:13+00:00,Javonte Williams (DAL),Javonte Williams,00-0036997,RB,DAL,Plays this week,,10,15.8,15.8,15.8,15.8,10,11.0,1,15.8,16.53,15,,97.0,High
-17,live,2026-12-29T23:23:13+00:00,D'Andre Swift (CHI),D'Andre Swift,00-0036275,RB,CHI,Plays this week,,11,15.4,15.4,15.4,17.3,7,16.0,1,15.4,16.92,14,,96.0,High
-17,live,2026-12-29T23:23:13+00:00,Jonathan Taylor (IND),Jonathan Taylor,00-0036223,RB,IND,Plays this week,,12,14.8,14.8,14.8,14.2,15,8.0,1,14.8,16.81,15,,93.0,High
-17,live,2026-12-29T23:23:13+00:00,Josh Jacobs (GB),Josh Jacobs,00-0035700,RB,GB,Plays this week,,13,14.7,14.7,14.7,14.8,12,14.0,1,14.7,13.67,7,,92.0,High
-17,live,2026-12-29T23:23:13+00:00,Zach Charbonnet (SEA),Zach Charbonnet,00-0039165,RB,SEA,Plays this week,,14,14.5,14.5,14.5,14.7,13,15.0,1,14.5,12.29,7,,90.0,High
-17,live,2026-12-29T23:23:13+00:00,Bhayshul Tuten (JAX),Bhayshul Tuten,00-0040719,RB,JAX,Plays this week,,15,14.2,14.2,14.2,12.8,18,12.0,1,14.2,15.01,13,,87.0,High
-17,live,2026-12-29T23:23:13+00:00,Jonah Coleman (DEN),Jonah Coleman,00-0041496,RB,DEN,Plays this week,,16,13.7,13.7,13.7,12.6,19,13.0,1,13.7,15.15,11,,82.0,High
-17,live,2026-12-29T23:23:13+00:00,Rhamondre Stevenson (NE),Rhamondre Stevenson,00-0036875,RB,NE,Plays this week,,17,13.1,13.1,13.1,14.5,14,20.0,1,13.1,13.67,15,,73.0,High
-17,live,2026-12-29T23:23:13+00:00,Chase Brown (CIN),Chase Brown,00-0038597,RB,CIN,Plays this week,,18,12.8,12.8,12.8,13.7,16,19.0,1,12.8,13.19,14,,67.0,High
-17,live,2026-12-29T23:23:13+00:00,Omarion Hampton (LAC),Omarion Hampton,00-0040666,RB,LAC,Plays this week,,19,12.6,12.6,12.6,12.5,20,17.0,1,12.6,10.21,15,,64.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Jaylen Warren (PIT),Jaylen Warren,00-0037228,RB,PIT,Plays this week,,20,12.5,12.5,12.5,12.3,22,18.0,1,12.5,12.7,15,,62.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Derrick Henry (BAL),Derrick Henry,00-0032764,RB,BAL,Plays this week,,21,12.4,12.4,12.4,12.1,23,21.0,1,12.4,14.16,15,,60.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Sean Tucker (TB),Sean Tucker,00-0038951,RB,TB,Plays this week,,22,12.3,12.3,12.3,13.1,17,30.0,1,12.3,6.14,11,,58.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Cam Skattebo (NYG),Cam Skattebo,00-0040715,RB,NYG,Plays this week,,23,12.1,12.1,12.1,11.5,26,22.0,1,12.1,10.8,13,,54.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Ollie Gordon II (MIA),Ollie Gordon II,00-0040198,RB,MIA,Plays this week,,24,11.9,11.9,11.9,11.7,25,25.0,1,11.9,11.04,13,,50.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Travis Etienne (NO),Travis Etienne,00-0036973,RB,NO,Plays this week,,25,11.7,11.7,11.7,11.9,24,27.0,1,11.7,10.62,10,,46.0,Medium
-17,live,2026-12-29T23:23:13+00:00,RJ Harvey (DEN),RJ Harvey,00-0040730,RB,DEN,Plays this week,,26,11.5,11.5,11.5,11.3,28,26.0,1,11.5,12.5,10,,42.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Jeremiyah Love (ARI),Jeremiyah Love,00-0041027,RB,ARI,Plays this week,,27,11.5,11.5,11.5,12.4,21,31.0,1,11.5,9.6,7,,42.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Breece Hall (NYJ),Breece Hall,00-0038120,RB,NYJ,Plays this week,,28,11.3,11.3,11.3,10.6,31,29.0,1,11.3,11.28,10,,38.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Braelon Allen (NYJ),Braelon Allen,00-0039794,RB,NYJ,Plays this week,,29,10.8,10.8,10.8,9.7,37,24.0,1,10.8,11.82,15,,29.0,Low
-17,live,2026-12-29T23:23:13+00:00,Aaron Jones (MIN),Aaron Jones,00-0033293,RB,MIN,Plays this week,,30,10.7,10.7,10.7,10.8,29,36.0,1,10.7,11.27,15,,27.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jacory Croskey-Merritt (WAS),Jacory Croskey-Merritt,00-0040242,RB,WAS,Plays this week,,31,10.6,10.6,10.6,9.4,39,28.0,1,10.6,11.38,11,,26.0,Low
-17,live,2026-12-29T23:23:13+00:00,Quinshon Judkins (CLE),Quinshon Judkins,00-0040784,RB,CLE,Plays this week,,32,10.5,10.5,10.5,9.9,35,33.0,1,10.5,11.02,12,,24.0,Low
-17,live,2026-12-29T23:23:13+00:00,Woody Marks (HOU),Woody Marks,00-0040583,RB,HOU,Plays this week,,33,10.4,10.4,10.4,9.8,36,32.0,1,10.4,8.44,14,,23.0,Low
-17,live,2026-12-29T23:23:13+00:00,Justice Hill (BAL),Justice Hill,00-0034975,RB,BAL,Plays this week,,34,10.3,10.3,10.3,11.5,27,42.0,1,10.3,9.68,15,,21.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kyren Williams (LA),Kyren Williams,00-0037840,RB,LA,Plays this week,,35,9.9,9.9,9.9,10.7,30,40.0,1,9.9,14.09,15,,16.0,Low
-17,live,2026-12-29T23:23:13+00:00,Samaje Perine (CIN),Samaje Perine,00-0033526,RB,CIN,Plays this week,,36,9.8,9.8,9.8,10.3,34,37.0,1,9.8,8.19,15,,15.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dylan Sampson (CLE),Dylan Sampson,00-0040162,RB,CLE,Plays this week,,37,9.7,9.7,9.7,9.5,38,35.0,1,9.7,8.82,10,,14.0,Low
-17,live,2026-12-29T23:23:13+00:00,Audric Estime (NO),Audric Estime,00-0039373,RB,NO,Plays this week,,38,9.5,9.5,9.5,10.5,32,45.0,1,9.5,10.4,8,,12.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jordan Mason (MIN),Jordan Mason,00-0037525,RB,MIN,Plays this week,,39,9.4,9.4,9.4,7.6,43,34.0,1,9.4,7.8,11,,11.0,Low
-17,live,2026-12-29T23:23:13+00:00,Emanuel Wilson (SEA),Emanuel Wilson,00-0038797,RB,SEA,Plays this week,,40,9.1,9.1,9.1,9.1,40,39.0,1,9.1,10.79,11,,8.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Allgeier (ARI),Tyler Allgeier,00-0037263,RB,ARI,Plays this week,,41,8.9,8.9,8.9,8.4,42,38.0,1,8.9,10.31,15,,7.0,Low
-17,live,2026-12-29T23:23:13+00:00,Rico Dowdle (PIT),Rico Dowdle,00-0036139,RB,PIT,Plays this week,,42,8.4,8.4,8.4,8.9,41,43.0,1,8.4,6.62,12,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,Emmett Johnson (KC),Emmett Johnson,00-0041013,RB,KC,Plays this week,,43,7.6,7.6,7.6,7.4,44,41.0,1,7.6,10.23,15,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyrone Tracy Jr. (NYG),Tyrone Tracy Jr.,00-0039384,RB,NYG,Plays this week,,44,7.4,7.4,7.4,10.4,33,53.0,1,7.4,5.4,10,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kaelon Black (SF),Kaelon Black,00-0041052,RB,SF,Plays this week,,45,7.0,7.0,7.0,5.4,50,44.0,1,7.0,5.51,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tank Bigsby (PHI),Tank Bigsby,00-0038555,RB,PHI,Plays this week,,46,6.7,6.7,6.7,6.7,46,49.0,1,6.7,4.66,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,J.K. Dobbins (JAX),J.K. Dobbins,00-0036158,RB,JAX,Plays this week,,47,6.2,6.2,6.2,5.6,49,47.0,1,6.2,6.9,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mike Washington Jr. (LV),Mike Washington Jr.,00-0040878,RB,LV,Plays this week,,48,6.0,6.0,6.0,6.2,47,50.0,1,6.0,4.22,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brian Robinson (ATL),Brian Robinson,00-0037746,RB,ATL,Plays this week,,49,5.6,5.6,5.6,6.0,48,51.0,1,5.6,8.14,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jonathon Brooks (CAR),Jonathon Brooks,00-0039344,RB,CAR,Plays this week,,50,5.4,5.4,5.4,4.7,56,46.0,1,5.4,5.67,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Austin Ekeler (WAS),Austin Ekeler,00-0033699,RB,WAS,Plays this week,,51,5.2,5.2,5.2,5.2,51,57.0,1,5.2,5.3,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Raheim Sanders (CLE),Raheim Sanders,00-0040466,RB,CLE,Plays this week,,52,5.2,5.2,5.2,3.4,62,48.0,1,5.2,6.03,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kaytron Allen (MIA),Kaytron Allen,00-0041096,RB,MIA,Plays this week,,53,5.0,5.0,5.0,4.0,59,52.0,1,5.0,2.5,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Seth McGowan (IND),Seth McGowan,00-0041125,RB,IND,Plays this week,,54,5.0,5.0,5.0,5.0,53,60.0,1,5.0,4.91,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Sione Vaki (DET),Sione Vaki,00-0039364,RB,DET,Plays this week,,55,4.7,4.7,4.7,3.7,60,58.0,1,4.7,4.0,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ty Johnson (BUF),Ty Johnson,00-0035537,RB,BUF,Plays this week,,56,4.7,4.7,4.7,5.2,52,65.0,1,4.7,5.38,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Will Shipley (PHI),Will Shipley,00-0039746,RB,PHI,Plays this week,,57,4.5,4.5,4.5,3.1,63,61.0,1,4.5,3.01,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jaylen Wright (MIA),Jaylen Wright,00-0039874,RB,MIA,Plays this week,,58,4.2,4.2,4.2,2.0,69,55.0,1,4.2,2.44,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Rachaad White (WAS),Rachaad White,00-0037256,RB,WAS,Plays this week,,59,4.0,4.0,4.0,3.6,61,66.0,1,4.0,6.61,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Brooks (GB),Chris Brooks,00-0038685,RB,GB,Plays this week,,60,3.7,3.7,3.7,4.7,55,73.0,1,3.7,4.41,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Alvin Kamara (NO),Alvin Kamara,00-0033906,RB,NO,Plays this week,,61,3.6,3.6,3.6,3.0,64,64.0,1,3.6,8.2,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kyle Monangai (CHI),Kyle Monangai,00-0040236,RB,CHI,Not projected this week,Out,62,3.4,3.4,3.4,0.0,104,23.0,0,,12.22,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Emari Demercado (HOU),Emari Demercado,00-0038705,RB,HOU,Plays this week,,63,3.1,3.1,3.1,7.0,45,89.0,1,3.1,2.44,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Corey Kiner (NE),Corey Kiner,00-0040556,RB,NE,Plays this week,,64,3.0,3.0,3.0,3.0,65,69.0,1,3.0,2.97,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Bam Knight (ARI),Bam Knight,00-0037157,RB,ARI,Plays this week,,65,3.0,3.0,3.0,1.6,73,59.0,1,3.0,3.75,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Rodriguez Jr. (JAX),Chris Rodriguez Jr.,00-0038611,RB,JAX,Plays this week,,66,2.7,2.7,2.7,2.4,67,68.0,1,2.7,6.2,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ray Davis (BUF),Ray Davis,00-0039875,RB,BUF,Plays this week,,67,2.4,2.4,2.4,1.8,71,67.0,1,2.4,1.02,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Keaton Mitchell (LAC),Keaton Mitchell,00-0038454,RB,LAC,Plays this week,,68,2.2,2.2,2.2,2.2,68,71.0,1,2.2,4.04,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kimani Vidal (LAC),Kimani Vidal,00-0039391,RB,LAC,Plays this week,,69,2.0,2.0,2.0,2.7,66,77.0,1,2.0,5.12,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Devin Singletary (NYG),Devin Singletary,00-0035250,RB,NYG,Plays this week,,70,2.0,2.0,2.0,2.0,70,72.0,1,2.0,4.84,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Goodson (DAL),Tyler Goodson,00-0037120,RB,DAL,Plays this week,,71,1.8,1.8,1.8,4.2,58,94.0,1,1.8,3.28,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kaleb Johnson (GB),Kaleb Johnson,00-0040142,RB,GB,Plays this week,,72,1.7,1.7,1.7,0.6,82,70.0,1,1.7,2.76,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Roschon Johnson (CHI),Roschon Johnson,00-0039021,RB,CHI,Plays this week,,73,1.6,1.6,1.6,1.4,74,81.0,1,1.6,2.66,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,TreVeyon Henderson (NE),TreVeyon Henderson,00-0040734,RB,NE,IR / reserve,Out (Wk 16) · Illness,74,1.4,1.4,1.4,0.0,99,54.0,0,,5.63,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Bucky Irving (TB),Bucky Irving,00-0039361,RB,TB,Not projected this week,Out (Wk 16) · Ankle,75,1.3,1.3,1.3,0.0,101,56.0,0,,18.34,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nicholas Singleton (TEN),Nicholas Singleton,00-0040886,RB,TEN,Plays this week,,76,1.2,1.2,1.2,0.8,78,82.0,1,1.2,0.49,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ameer Abdullah (JAX),Ameer Abdullah,00-0032104,RB,JAX,Plays this week,,77,0.9,0.9,0.9,0.7,80,83.0,1,0.9,2.78,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,LeQuint Allen Jr. (JAX),LeQuint Allen Jr.,00-0040238,RB,JAX,Plays this week,,78,0.8,0.8,0.8,0.7,81,87.0,1,0.8,0.65,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kenny Gainwell (TB),Kenny Gainwell,00-0036919,RB,TB,IR / reserve,,79,0.8,0.8,0.8,0.0,100,63.0,0,,7.25,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Trevor Etienne (CAR),Trevor Etienne,00-0040644,RB,CAR,Plays this week,,80,0.7,0.7,0.7,0.5,88,78.0,1,0.7,1.15,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tahj Brooks (CIN),Tahj Brooks,00-0040208,RB,CIN,Plays this week,,81,0.7,0.7,0.7,0.6,83,104.0,1,0.7,0.53,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jacob Saylors (DET),Jacob Saylors,00-0038896,RB,DET,Plays this week,,82,0.6,0.6,0.6,0.3,92,84.0,1,0.6,0.21,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jordan James (SF),Jordan James,00-0040177,RB,SF,Plays this week,,83,0.6,0.6,0.6,0.4,90,91.0,1,0.6,0.67,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,MarShawn Lloyd (GB),MarShawn Lloyd,00-0039811,RB,GB,Not projected this week,,84,0.6,0.6,0.6,0.0,102,76.0,0,,6.13,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Isaiah Davis (NYJ),Isaiah Davis,00-0039798,RB,NYJ,Plays this week,,85,0.5,0.5,0.5,0.2,96,85.0,1,0.5,1.25,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Salvon Ahmed (CHI),Salvon Ahmed,00-0036020,RB,CHI,Not projected this week,,86,0.5,0.5,0.5,0.0,105,74.0,0,,3.5,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Isiah Pacheco (DET),Isiah Pacheco,00-0037197,RB,DET,Not projected this week,Questionable (Wk 16) · Ankle,87,0.5,0.5,0.5,0.0,106,75.0,0,,8.7,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,DJ Giddens (IND),DJ Giddens,00-0040179,RB,IND,Not projected this week,,88,0.5,0.5,0.5,0.0,107,80.0,0,,1.78,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Josh Williams (TB),Josh Williams,00-0040429,RB,TB,Plays this week,,89,0.4,0.4,0.4,4.5,57,,1,0.4,3.28,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,AJ Dillon (PHI),AJ Dillon,00-0036265,RB,PHI,Plays this week,,90,0.4,0.4,0.4,5.0,54,,1,0.4,2.83,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Khalil Herbert (ATL),Khalil Herbert,00-0036906,RB,ATL,Plays this week,,91,0.4,0.4,0.4,1.7,72,,1,0.4,2.77,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Lan Larison (NE),Lan Larison,00-0040568,RB,NE,Plays this week,,92,0.3,0.3,0.3,1.2,76,,1,0.3,1.89,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,DeeJay Dallas (MIN),DeeJay Dallas,00-0036425,RB,MIN,Plays this week,,93,0.3,0.3,0.3,1.3,75,,1,0.3,1.2,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Velus Jones Jr. (SEA),Velus Jones Jr.,00-0037745,RB,SEA,Plays this week,,94,0.3,0.3,0.3,0.9,77,,1,0.3,0.89,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dylan Laube (LV),Dylan Laube,00-0039407,RB,LV,Plays this week,,95,0.2,0.2,0.2,0.5,85,,1,0.2,1.47,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ronnie Rivers (LA),Ronnie Rivers,00-0037557,RB,LA,Plays this week,,96,0.2,0.2,0.2,0.5,86,,1,0.2,1.64,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Badie (DEN),Tyler Badie,00-0037085,RB,DEN,Plays this week,,97,0.2,0.2,0.2,0.8,79,,1,0.2,2.04,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jam Miller (ATL),Jam Miller,00-0041129,RB,ATL,Plays this week,,98,0.2,0.2,0.2,0.6,84,,1,0.2,1.33,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jaydn Ott (KC),Jaydn Ott,00-0040959,RB,KC,Plays this week,,99,0.0,0.0,0.0,0.5,87,,1,0.0,0.44,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Julius Chestnut (TEN),Julius Chestnut,00-0037594,RB,TEN,Plays this week,,100,0.0,0.0,0.0,0.3,93,,1,0.0,0.0,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Craig Reynolds (TB),Craig Reynolds,00-0035567,RB,TB,Plays this week,,101,0.0,0.0,0.0,0.4,89,,1,0.0,0.2,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Evan Hull (ARI),Evan Hull,00-0038397,RB,ARI,Plays this week,,102,0.0,0.0,0.0,0.2,95,,1,0.0,0.52,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Anthony Tyus III (CAR),Anthony Tyus III,00-0040394,RB,CAR,Plays this week,,103,0.0,0.0,0.0,0.2,97,,1,0.0,0.69,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kene Nwangwu (NYJ),Kene Nwangwu,00-0036842,RB,NYJ,Plays this week,,104,0.0,0.0,0.0,0.2,98,,1,0.0,0.0,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Lew Nichols III (PIT),Lew Nichols III,00-0038409,RB,PIT,Plays this week,,105,0.0,0.0,0.0,0.3,94,,1,0.0,0.52,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Rasheen Ali (BAL),Rasheen Ali,00-0039796,RB,BAL,Plays this week,,106,0.0,0.0,0.0,0.4,91,,1,0.0,0.2,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Saquon Barkley (PHI),Saquon Barkley,00-0034844,RB,PHI,IR / reserve,Out (Wk 16) · Neck,107,0.0,0.0,0.0,0.0,103,,0,,9.2,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brock Bowers (LV),Brock Bowers,00-0039338,TE,LV,Plays this week,,1,17.5,17.5,17.5,17.5,1,1.0,1,17.5,17.94,11,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Trey McBride (ARI),Trey McBride,00-0037744,TE,ARI,Plays this week,,2,15.4,15.4,15.4,15.4,2,3.0,1,15.4,15.71,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Isaiah Likely (NYG),Isaiah Likely,00-0037838,TE,NYG,Plays this week,,3,13.9,13.9,13.9,13.9,3,4.0,1,13.9,15.33,15,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,George Kittle (SF),George Kittle,00-0033288,TE,SF,Plays this week,,4,13.3,13.3,13.3,12.4,5,2.0,1,13.3,13.59,15,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Travis Kelce (KC),Travis Kelce,00-0030506,TE,KC,Plays this week,,5,12.4,12.4,12.4,13.3,4,7.0,1,12.4,12.89,15,,96.0,High
-17,live,2026-12-29T23:23:13+00:00,Harold Fannin Jr. (CLE),Harold Fannin Jr.,00-0040663,TE,CLE,Plays this week,,6,11.8,11.8,11.8,11.8,6,5.0,1,11.8,12.41,15,,93.0,High
-17,live,2026-12-29T23:23:13+00:00,T.J. Hockenson (MIN),T.J. Hockenson,00-0035229,TE,MIN,Plays this week,,7,11.5,11.5,11.5,11.5,7,6.0,1,11.5,11.49,14,,90.0,High
-17,live,2026-12-29T23:23:13+00:00,Tyler Warren (IND),Tyler Warren,00-0040128,TE,IND,Plays this week,,8,10.5,10.5,10.5,10.5,8,8.0,1,10.5,10.94,13,,79.0,High
-17,live,2026-12-29T23:23:13+00:00,Sam LaPorta (DET),Sam LaPorta,00-0039065,TE,DET,Plays this week,,9,9.8,9.8,9.8,9.7,10,9.0,1,9.8,9.48,15,,67.0,High
-17,live,2026-12-29T23:23:13+00:00,Kyle Pitts (ATL),Kyle Pitts,00-0036970,TE,ATL,Plays this week,,10,9.7,9.7,9.7,9.0,11,11.0,1,9.7,8.09,15,,66.0,High
-17,live,2026-12-29T23:23:13+00:00,Dalton Kincaid (BUF),Dalton Kincaid,00-0038933,TE,BUF,Plays this week,,11,9.0,9.0,9.0,8.9,12,10.0,1,9.0,9.83,14,,52.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Colston Loveland (CHI),Colston Loveland,00-0040126,TE,CHI,Plays this week,,12,8.9,8.9,8.9,9.8,9,16.0,1,8.9,8.33,12,,50.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Juwan Johnson (NO),Juwan Johnson,00-0036040,TE,NO,Plays this week,,13,8.8,8.8,8.8,8.2,16,12.0,1,8.8,8.62,14,,48.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Brenton Strange (JAX),Brenton Strange,00-0038935,TE,JAX,Plays this week,,14,8.4,8.4,8.4,8.0,17,14.0,1,8.4,7.67,14,,40.0,Medium
-17,live,2026-12-29T23:23:13+00:00,AJ Barner (SEA),AJ Barner,00-0039793,TE,SEA,Plays this week,,15,8.3,8.3,8.3,8.8,13,19.0,1,8.3,7.35,15,,38.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Hunter Henry (NE),Hunter Henry,00-0033090,TE,NE,Plays this week,,16,8.2,8.2,8.2,7.8,19,13.0,1,8.2,8.69,15,,36.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Pat Freiermuth (PIT),Pat Freiermuth,00-0036894,TE,PIT,Plays this week,,17,8.0,8.0,8.0,8.4,14,20.0,1,8.0,9.43,14,,33.0,Low
-17,live,2026-12-29T23:23:13+00:00,Michael Mayer (LV),Michael Mayer,00-0039066,TE,LV,Plays this week,,18,7.9,7.9,7.9,8.3,15,21.0,1,7.9,8.2,14,,31.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cade Otton (TB),Cade Otton,00-0038129,TE,TB,Plays this week,,19,7.8,7.8,7.8,7.2,21,15.0,1,7.8,6.53,15,,29.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tommy Tremble (CAR),Tommy Tremble,00-0037005,TE,CAR,Plays this week,,20,7.3,7.3,7.3,7.3,20,18.0,1,7.3,8.04,15,,21.0,Low
-17,live,2026-12-29T23:23:13+00:00,Colby Parkinson (LA),Colby Parkinson,00-0036244,TE,LA,Plays this week,,21,7.2,7.2,7.2,7.9,18,30.0,1,7.2,5.99,13,,20.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chig Okonkwo (WAS),Chig Okonkwo,00-0037809,TE,WAS,Plays this week,,22,7.2,7.2,7.2,6.3,29,17.0,1,7.2,6.35,13,,20.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mike Gesicki (CIN),Mike Gesicki,00-0034829,TE,CIN,Plays this week,,23,7.1,7.1,7.1,7.0,24,24.0,1,7.1,7.54,15,,18.0,Low
-17,live,2026-12-29T23:23:13+00:00,Gunnar Helm (TEN),Gunnar Helm,00-0040584,TE,TEN,Plays this week,,24,7.0,7.0,7.0,6.7,27,22.0,1,7.0,5.59,15,,17.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mark Andrews (BAL),Mark Andrews,00-0034753,TE,BAL,Plays this week,,25,6.9,6.9,6.9,6.9,25,26.0,1,6.9,6.56,15,,16.0,Low
-17,live,2026-12-29T23:23:13+00:00,Greg Dulcich (MIA),Greg Dulcich,00-0037252,TE,MIA,Plays this week,,26,6.8,6.8,6.8,6.3,28,25.0,1,6.8,6.15,15,,15.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Higbee (LA),Tyler Higbee,00-0033110,TE,LA,Plays this week,,27,6.7,6.7,6.7,6.2,30,23.0,1,6.7,5.97,15,,14.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dallas Goedert (PHI),Dallas Goedert,00-0034351,TE,PHI,Plays this week,,28,6.3,6.3,6.3,7.1,23,33.0,1,6.3,8.76,10,,10.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dalton Schultz (HOU),Dalton Schultz,00-0034383,TE,HOU,Plays this week,,29,6.3,6.3,6.3,6.8,26,31.0,1,6.3,7.29,15,,10.0,Low
-17,live,2026-12-29T23:23:13+00:00,Eli Raridon (NE),Eli Raridon,00-0041395,TE,NE,Plays this week,,30,6.2,6.2,6.2,5.9,31,28.0,1,6.2,6.61,14,,9.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mason Taylor (NYJ),Mason Taylor,00-0040736,TE,NYJ,Plays this week,,31,5.9,5.9,5.9,5.6,33,29.0,1,5.9,7.06,13,,7.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brevyn Spann-Ford (DAL),Brevyn Spann-Ford,00-0039530,TE,DAL,Plays this week,,32,5.7,5.7,5.7,7.2,22,44.0,1,5.7,4.8,15,,5.0,Low
-17,live,2026-12-29T23:23:13+00:00,David Njoku (LAC),David Njoku,00-0033885,TE,LAC,Plays this week,,33,5.6,5.6,5.6,5.3,34,32.0,1,5.6,4.99,9,,5.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kenyon Sadiq (NYJ),Kenyon Sadiq,00-0041032,TE,NYJ,Plays this week,,34,5.3,5.3,5.3,5.1,35,35.0,1,5.3,6.08,15,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,Evan Engram (DEN),Evan Engram,00-0033881,TE,DEN,Plays this week,,35,5.1,5.1,5.1,4.7,36,36.0,1,5.1,4.54,15,,3.0,Low
-17,live,2026-12-29T23:23:13+00:00,Darnell Washington (PIT),Darnell Washington,00-0038558,TE,PIT,Plays this week,,36,4.7,4.7,4.7,4.6,37,37.0,1,4.7,5.67,15,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jonnu Smith (GB),Jonnu Smith,00-0033858,TE,GB,Plays this week,,37,4.6,4.6,4.6,5.7,32,45.0,1,4.6,1.94,14,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Sam Roush (CHI),Sam Roush,00-0041558,TE,CHI,Plays this week,,38,4.5,4.5,4.5,3.7,43,34.0,1,4.5,2.27,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Charlie Kolar (LAC),Charlie Kolar,00-0038046,TE,LAC,Plays this week,,39,4.3,4.3,4.3,4.5,38,43.0,1,4.3,4.35,13,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Noah Fant (NO),Noah Fant,00-0035644,TE,NO,Plays this week,,40,4.1,4.1,4.1,3.8,42,42.0,1,4.1,4.55,14,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jack Endries (CIN),Jack Endries,00-0041116,TE,CIN,Plays this week,,41,3.9,3.9,3.9,3.0,48,40.0,1,3.9,2.97,11,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mitchell Evans (CAR),Mitchell Evans,00-0040187,TE,CAR,Plays this week,,42,3.8,3.8,3.8,3.9,41,49.0,1,3.8,4.31,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Max Klare (LA),Max Klare,00-0041510,TE,LA,Plays this week,,43,3.7,3.7,3.7,3.1,47,46.0,1,3.7,1.9,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Eli Stowers (PHI),Eli Stowers,00-0041483,TE,PHI,Plays this week,,44,3.6,3.6,3.6,2.4,53,41.0,1,3.6,2.6,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Noah Gray (KC),Noah Gray,00-0036637,TE,KC,Plays this week,,45,3.4,3.4,3.4,4.1,40,57.0,1,3.4,4.37,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Josh Cuevas (BAL),Josh Cuevas,00-0040887,TE,BAL,Plays this week,,46,3.4,3.4,3.4,3.4,46,50.0,1,3.4,3.76,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Oronde Gadsden II (LAC),Oronde Gadsden II,00-0040189,TE,LAC,Plays this week,,47,3.1,3.1,3.1,2.8,49,47.0,1,3.1,4.06,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dawson Knox (BUF),Dawson Knox,00-0035689,TE,BUF,Plays this week,,48,3.0,3.0,3.0,3.6,44,55.0,1,3.0,2.62,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nate Boerkircher (JAX),Nate Boerkircher,00-0041503,TE,JAX,Plays this week,,49,2.8,2.8,2.8,2.6,51,51.0,1,2.8,3.13,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Oscar Delp (NO),Oscar Delp,00-0041041,TE,NO,Plays this week,,50,2.7,2.7,2.7,2.0,56,48.0,1,2.7,0.84,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ben Sinnott (WAS),Ben Sinnott,00-0039912,TE,WAS,Plays this week,,51,2.6,2.6,2.6,2.2,54,54.0,1,2.6,1.71,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Daniel Bellinger (TEN),Daniel Bellinger,00-0038115,TE,TEN,Plays this week,,52,2.5,2.5,2.5,2.1,55,61.0,1,2.5,2.31,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Will Kacmarek (MIA),Will Kacmarek,00-0041524,TE,MIA,Plays this week,,53,2.4,2.4,2.4,1.8,59,60.0,1,2.4,0.99,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Zach Ertz (PHI),Zach Ertz,00-0030061,TE,PHI,Plays this week,,54,2.2,2.2,2.2,1.1,69,52.0,1,2.2,1.82,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,John Bates (WAS),John Bates,00-0036628,TE,WAS,Plays this week,,55,2.1,2.1,2.1,1.4,66,58.0,1,2.1,1.01,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Theo Johnson (NYG),Theo Johnson,00-0039847,TE,NYG,Plays this week,,56,2.0,2.0,2.0,1.5,65,62.0,1,2.0,1.98,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ja'Tavion Sanders (CAR),Ja'Tavion Sanders,00-0039356,TE,CAR,Plays this week,,57,1.9,1.9,1.9,0.7,81,53.0,1,1.9,0.0,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Marlin Klein (HOU),Marlin Klein,00-0041472,TE,HOU,Not projected this week,Out (Wk 16) · Concussion,58,1.8,1.8,1.8,0.0,113,39.0,0,,3.38,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Darren Waller (CAR),Darren Waller,00-0031610,TE,CAR,Not projected this week,Doubtful (Wk 16) · Knee,59,1.8,1.8,1.8,0.0,118,27.0,0,,8.58,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jake Ferguson (DAL),Jake Ferguson,00-0038041,TE,DAL,IR / reserve,,60,1.7,1.7,1.7,0.0,115,38.0,0,,6.07,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Drew Sample (CIN),Drew Sample,00-0035631,TE,CIN,Plays this week,,61,1.6,1.6,1.6,3.4,45,,1,1.6,2.73,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Matthew Hibner (BAL),Matthew Hibner,00-0040879,TE,BAL,Plays this week,,62,1.6,1.6,1.6,4.3,39,,1,1.6,3.05,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mark Redman (GB),Mark Redman,00-0040598,TE,GB,Plays this week,,63,1.5,1.5,1.5,1.9,57,,1,1.5,0.44,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Adam Trautman (DEN),Adam Trautman,00-0036422,TE,DEN,Plays this week,,64,1.5,1.5,1.5,2.7,50,,1,1.5,2.43,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Elijah Higgins (ARI),Elijah Higgins,00-0039041,TE,ARI,Plays this week,,65,1.5,1.5,1.5,2.5,52,,1,1.5,2.99,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ian Thomas (LV),Ian Thomas,00-0034365,TE,LV,Plays this week,,66,1.4,1.4,1.4,1.8,58,,1,1.4,3.07,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brock Wright (DET),Brock Wright,00-0036754,TE,DET,Plays this week,,67,1.3,1.3,1.3,1.6,61,,1,1.3,1.33,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Austin Hooper (ATL),Austin Hooper,00-0032392,TE,ATL,Plays this week,,68,1.3,1.3,1.3,1.7,60,,1,1.3,1.96,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Foster Moreau (HOU),Foster Moreau,00-0034981,TE,HOU,Plays this week,,69,1.1,1.1,1.1,1.5,63,,1,1.1,3.11,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nate Adkins (DEN),Nate Adkins,00-0038783,TE,DEN,Plays this week,,70,1.1,1.1,1.1,1.5,64,,1,1.1,2.33,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Eric Saubert (SEA),Eric Saubert,00-0033576,TE,SEA,Plays this week,,71,1.1,1.1,1.1,1.6,62,,1,1.1,0.95,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ben Yurosek (MIN),Ben Yurosek,00-0040509,TE,MIN,Plays this week,,72,1.0,1.0,1.0,1.3,67,,1,1.0,1.65,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jeremy Ruckert (NYJ),Jeremy Ruckert,00-0037805,TE,NYJ,Plays this week,,73,0.9,0.9,0.9,1.0,72,,1,0.9,1.79,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Luke Farrell (SF),Luke Farrell,00-0036887,TE,SF,Plays this week,,74,0.9,0.9,0.9,1.1,70,,1,0.9,1.29,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Blake Whiteheart (CLE),Blake Whiteheart,00-0038710,TE,CLE,Plays this week,,75,0.9,0.9,0.9,1.1,71,,1,0.9,1.09,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Charlie Woerner (ATL),Charlie Woerner,00-0036429,TE,ATL,Plays this week,,76,0.9,0.9,0.9,1.3,68,,1,0.9,1.32,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tanner Koziol (JAX),Tanner Koziol,00-0041084,TE,JAX,Plays this week,,77,0.8,0.8,0.8,0.9,73,,1,0.8,0.84,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Andrew Ogletree (IND),Andrew Ogletree,00-0037292,TE,IND,Plays this week,,78,0.8,0.8,0.8,0.9,74,,1,0.8,0.44,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Bauer Sharp (TB),Bauer Sharp,00-0041094,TE,TB,Plays this week,,79,0.8,0.8,0.8,0.9,75,,1,0.8,1.29,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jackson Hawes (BUF),Jackson Hawes,00-0040194,TE,BUF,Plays this week,,80,0.7,0.7,0.7,0.8,77,,1,0.7,0.23,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,James Mitchell (DAL),James Mitchell,00-0037282,TE,DAL,Plays this week,,81,0.7,0.7,0.7,0.9,76,,1,0.7,0.91,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jake Briningstool (KC),Jake Briningstool,00-0040081,TE,KC,Plays this week,,82,0.6,0.6,0.6,0.6,82,,1,0.6,0.52,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyler Conklin (DET),Tyler Conklin,00-0034270,TE,DET,Plays this week,,83,0.6,0.6,0.6,0.6,83,,1,0.6,0.95,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nick Kallerup (SEA),Nick Kallerup,00-0040058,TE,SEA,Plays this week,,84,0.6,0.6,0.6,0.7,80,,1,0.6,0.14,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Luke Schoonmaker (DAL),Luke Schoonmaker,00-0038547,TE,DAL,Plays this week,,85,0.6,0.6,0.6,0.8,78,,1,0.6,1.18,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cam Grandy (CIN),Cam Grandy,00-0039631,TE,CIN,Plays this week,,86,0.6,0.6,0.6,0.8,79,,1,0.6,0.01,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Robert Tonyan (PIT),Robert Tonyan,00-0033757,TE,PIT,Plays this week,,87,0.5,0.5,0.5,0.6,84,,1,0.5,0.29,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Carsen Ryan (CLE),Carsen Ryan,00-0041131,TE,CLE,Plays this week,,88,0.5,0.5,0.5,0.6,85,,1,0.5,0.5,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Carter Runyon (LV),Carter Runyon,00-0040488,TE,LV,Plays this week,,89,0.3,0.3,0.3,0.5,87,,1,0.3,0.32,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cade Stover (HOU),Cade Stover,00-0039359,TE,HOU,Plays this week,,90,0.3,0.3,0.3,0.3,89,,1,0.3,0.55,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Quintin Morris (JAX),Quintin Morris,00-0036590,TE,JAX,Plays this week,,91,0.3,0.3,0.3,0.3,90,,1,0.3,0.11,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Pharaoh Brown (IND),Pharaoh Brown,00-0033439,TE,IND,Plays this week,,92,0.3,0.3,0.3,0.3,91,,1,0.3,0.21,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Colson Yankoff (WAS),Colson Yankoff,00-0039686,TE,WAS,Plays this week,,93,0.3,0.3,0.3,0.3,92,,1,0.3,0.4,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Payne Durham (TB),Payne Durham,00-0039050,TE,TB,Plays this week,,94,0.3,0.3,0.3,0.5,88,,1,0.3,0.31,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Hayden Large (CHI),Hayden Large,00-0041170,TE,CHI,Plays this week,,95,0.3,0.3,0.3,0.3,93,,1,0.3,2.6,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Hunter Long (ARI),Hunter Long,00-0037004,TE,ARI,Plays this week,,96,0.3,0.3,0.3,0.6,86,,1,0.3,0.93,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cameron Latu (NE),Cameron Latu,00-0038564,TE,NE,Plays this week,,97,0.2,0.2,0.2,0.2,97,,1,0.2,0.0,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Devin Culp (MIN),Devin Culp,00-0039754,TE,MIN,Plays this week,,98,0.2,0.2,0.2,0.2,98,,1,0.2,0.0,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brevin Jordan (HOU),Brevin Jordan,00-0036556,TE,HOU,Plays this week,,99,0.2,0.2,0.2,0.2,99,,1,0.2,0.46,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tanner Arkin (GB),Tanner Arkin,00-0041314,TE,GB,Plays this week,,100,0.2,0.2,0.2,0.2,100,,1,0.2,0.0,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Harrison Bryant (IND),Harrison Bryant,00-0036232,TE,IND,Plays this week,,101,0.2,0.2,0.2,0.2,101,,1,0.2,0.0,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Grant Calcaterra (PHI),Grant Calcaterra,00-0037086,TE,PHI,Plays this week,,102,0.2,0.2,0.2,0.2,102,,1,0.2,0.27,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Thomas Fidone II (NYG),Thomas Fidone II,00-0040225,TE,NYG,Plays this week,,103,0.2,0.2,0.2,0.2,103,,1,0.2,0.95,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Manhertz (NYG),Chris Manhertz,00-0031484,TE,NYG,Plays this week,,104,0.2,0.2,0.2,0.2,104,,1,0.2,0.16,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Qadir Ismail (CHI),Qadir Ismail,00-0039843,TE,CHI,Plays this week,,105,0.2,0.2,0.2,0.3,94,,1,0.2,0.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Zaire Mitchell-Paden (CLE),Zaire Mitchell-Paden,00-0037340,TE,CLE,Plays this week,,106,0.2,0.2,0.2,0.3,95,,1,0.2,0.0,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nick Vannett (BAL),Nick Vannett,00-0032394,TE,BAL,Plays this week,,107,0.2,0.2,0.2,0.3,96,,1,0.2,0.0,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brayden Willis (SF),Brayden Willis,00-0038643,TE,SF,Plays this week,,108,0.1,0.1,0.1,0.2,105,,1,0.1,0.0,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Johnny Mundt (PHI),Johnny Mundt,00-0033246,TE,PHI,Plays this week,,109,0.1,0.1,0.1,0.2,106,,1,0.1,0.58,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ko Kieft (TB),Ko Kieft,00-0037311,TE,TB,Plays this week,,110,0.0,0.0,0.0,0.1,108,,1,0.0,0.0,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jack Stoll (LA),Jack Stoll,00-0036741,TE,LA,Plays this week,,111,0.0,0.0,0.0,0.1,109,,1,0.0,0.0,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nick Muse (ATL),Nick Muse,00-0037317,TE,ATL,Plays this week,,112,0.0,0.0,0.0,0.2,107,,1,0.0,0.59,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Stephen Carlson (CHI),Stephen Carlson,00-0035039,TE,CHI,IR / reserve,,113,0.0,0.0,0.0,0.0,110,,0,,1.33,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tucker Kraft (GB),Tucker Kraft,00-0038996,TE,GB,IR / reserve,,114,0.0,0.0,0.0,0.0,111,,0,,8.39,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Keleki Latu (BUF),Keleki Latu,00-0040363,TE,BUF,Not projected this week,Out (Wk 16) · Thumb,115,0.0,0.0,0.0,0.0,112,,0,,1.04,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Gavin Bartholomew (MIN),Gavin Bartholomew,00-0040215,TE,MIN,IR / reserve,,116,0.0,0.0,0.0,0.0,114,,0,,2.5,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Teagan Quitoriano (ARI),Teagan Quitoriano,00-0037277,TE,ARI,IR / reserve,,117,0.0,0.0,0.0,0.0,116,,0,,2.16,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,David Martin-Robinson (TEN),David Martin-Robinson,00-0039648,TE,TEN,Not projected this week,Out,118,0.0,0.0,0.0,0.0,117,,0,,0.0,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kylen Granson (TEN),Kylen Granson,00-0036876,TE,TEN,Not projected this week,,119,0.0,0.0,0.0,0.0,119,,0,,0.0,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jaxon Smith-Njigba (SEA),Jaxon Smith-Njigba,00-0038543,WR,SEA,Plays this week,,1,22.8,22.8,22.8,22.8,1,1.0,1,22.8,25.46,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Ja'Marr Chase (CIN),Ja'Marr Chase,00-0036900,WR,CIN,Plays this week,,2,20.8,20.8,20.8,20.8,2,2.0,1,20.8,19.31,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,CeeDee Lamb (DAL),CeeDee Lamb,00-0036358,WR,DAL,Plays this week,,3,19.2,19.2,19.2,19.2,3,3.0,1,19.2,20.59,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Justin Jefferson (MIN),Justin Jefferson,00-0036322,WR,MIN,Plays this week,,4,18.4,18.4,18.4,17.7,5,4.0,1,18.4,16.3,14,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Amon-Ra St. Brown (DET),Amon-Ra St. Brown,00-0036963,WR,DET,Plays this week,,5,17.7,17.7,17.7,18.4,4,7.0,1,17.7,18.59,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Tee Higgins (CIN),Tee Higgins,00-0036410,WR,CIN,Plays this week,,6,16.5,16.5,16.5,15.5,9,8.0,1,16.5,16.94,13,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Matthew Golden (GB),Matthew Golden,00-0040667,WR,GB,Plays this week,,7,16.1,16.1,16.1,15.0,11,6.0,1,16.1,17.11,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Malik Nabers (NYG),Malik Nabers,00-0039337,WR,NYG,Plays this week,,8,15.8,15.8,15.8,16.5,6,12.0,1,15.8,14.25,15,,100.0,High
-17,live,2026-12-29T23:23:13+00:00,Zay Flowers (BAL),Zay Flowers,00-0039064,WR,BAL,Plays this week,,9,15.5,15.5,15.5,15.8,8,10.0,1,15.5,15.53,14,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Chris Olave (NO),Chris Olave,00-0037239,WR,NO,Plays this week,,10,15.3,15.3,15.3,15.3,10,9.0,1,15.3,16.82,15,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Christian Watson (GB),Christian Watson,00-0038124,WR,GB,Plays this week,,11,15.0,15.0,15.0,14.3,14,5.0,1,15.0,17.66,15,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,George Pickens (DAL),George Pickens,00-0037247,WR,DAL,Plays this week,,12,14.9,14.9,14.9,16.1,7,16.0,1,14.9,16.71,14,,99.0,High
-17,live,2026-12-29T23:23:13+00:00,Tetairoa McMillan (CAR),Tetairoa McMillan,00-0040124,WR,CAR,Plays this week,,13,14.5,14.5,14.5,14.9,12,14.0,1,14.5,17.34,15,,98.0,High
-17,live,2026-12-29T23:23:13+00:00,Drake London (ATL),Drake London,00-0037238,WR,ATL,Plays this week,,14,14.3,14.3,14.3,14.5,13,13.0,1,14.3,14.62,14,,97.0,High
-17,live,2026-12-29T23:23:13+00:00,Parker Washington (JAX),Parker Washington,00-0038606,WR,JAX,Plays this week,,15,14.2,14.2,14.2,14.2,15,11.0,1,14.2,13.82,12,,97.0,High
-17,live,2026-12-29T23:23:13+00:00,Carnell Tate (TEN),Carnell Tate,00-0041438,WR,TEN,Plays this week,,16,14.1,14.1,14.1,14.1,16,15.0,1,14.1,14.35,12,,96.0,High
-17,live,2026-12-29T23:23:13+00:00,DJ Moore (BUF),DJ Moore,00-0034827,WR,BUF,Plays this week,,17,13.9,13.9,13.9,13.9,17,18.0,1,13.9,13.56,13,,96.0,High
-17,live,2026-12-29T23:23:13+00:00,DeVonta Smith (PHI),DeVonta Smith,00-0036912,WR,PHI,Plays this week,,18,13.8,13.8,13.8,13.8,18,21.0,1,13.8,16.44,10,,95.0,High
-17,live,2026-12-29T23:23:13+00:00,Nico Collins (HOU),Nico Collins,00-0036554,WR,HOU,Plays this week,,19,13.5,13.5,13.5,12.8,22,17.0,1,13.5,13.83,13,,93.0,High
-17,live,2026-12-29T23:23:13+00:00,Jameson Williams (DET),Jameson Williams,00-0037240,WR,DET,Plays this week,,20,13.3,13.3,13.3,13.5,19,22.0,1,13.3,14.18,15,,92.0,High
-17,live,2026-12-29T23:23:13+00:00,Garrett Wilson (NYJ),Garrett Wilson,00-0037740,WR,NYJ,Plays this week,,21,13.0,13.0,13.0,12.5,23,20.0,1,13.0,14.32,14,,89.0,High
-17,live,2026-12-29T23:23:13+00:00,Luther Burden III (CHI),Luther Burden III,00-0040735,WR,CHI,Plays this week,,22,12.8,12.8,12.8,12.5,24,19.0,1,12.8,13.07,15,,87.0,High
-17,live,2026-12-29T23:23:13+00:00,Rome Odunze (CHI),Rome Odunze,00-0039919,WR,CHI,Plays this week,,23,12.5,12.5,12.5,12.4,25,23.0,1,12.5,12.6,15,,84.0,High
-17,live,2026-12-29T23:23:13+00:00,Mike Evans (SF),Mike Evans,00-0031408,WR,SF,Plays this week,,24,12.5,12.5,12.5,13.3,20,28.0,1,12.5,13.24,11,,84.0,High
-17,live,2026-12-29T23:23:13+00:00,Khalil Shakir (BUF),Khalil Shakir,00-0037261,WR,BUF,Plays this week,,25,12.4,12.4,12.4,13.0,21,29.0,1,12.4,12.99,15,,83.0,High
-17,live,2026-12-29T23:23:13+00:00,Pat Bryant (DEN),Pat Bryant,00-0040134,WR,DEN,Plays this week,,26,12.2,12.2,12.2,12.2,26,24.0,1,12.2,14.53,11,,80.0,High
-17,live,2026-12-29T23:23:13+00:00,Ladd McConkey (LAC),Ladd McConkey,00-0039915,WR,LAC,Plays this week,,27,12.0,12.0,12.0,11.8,29,26.0,1,12.0,10.65,12,,77.0,High
-17,live,2026-12-29T23:23:13+00:00,KC Concepcion (CLE),KC Concepcion,00-0041547,WR,CLE,Plays this week,,28,11.9,11.9,11.9,11.5,30,25.0,1,11.9,10.45,15,,76.0,High
-17,live,2026-12-29T23:23:13+00:00,Harrison Wallace III (ARI),Harrison Wallace III,00-0041368,WR,ARI,Plays this week,,29,11.8,11.8,11.8,12.0,27,34.0,1,11.8,9.61,7,,74.0,High
-17,live,2026-12-29T23:23:13+00:00,Rashee Rice (KC),Rashee Rice,00-0039067,WR,KC,Plays this week,,30,11.5,11.5,11.5,11.9,28,33.0,1,11.5,10.12,13,,69.0,High
-17,live,2026-12-29T23:23:13+00:00,Jalen Coker (CAR),Jalen Coker,00-0039491,WR,CAR,Plays this week,,31,11.3,11.3,11.3,11.3,31,32.0,1,11.3,11.7,14,,66.0,High
-17,live,2026-12-29T23:23:13+00:00,DK Metcalf (PIT),DK Metcalf,00-0035640,WR,PIT,Plays this week,,32,11.2,11.2,11.2,11.2,33,36.0,1,11.2,10.03,15,,64.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Jakobi Meyers (JAX),Jakobi Meyers,00-0034960,WR,JAX,Plays this week,,33,11.2,11.2,11.2,9.9,39,31.0,1,11.2,10.88,15,,64.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Stefon Diggs (WAS),Stefon Diggs,00-0031588,WR,WAS,Plays this week,,34,11.0,11.0,11.0,9.8,40,30.0,1,11.0,11.54,14,,60.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Deebo Samuel Sr. (SF),Deebo Samuel Sr.,00-0035719,WR,SF,Plays this week,,35,10.8,10.8,10.8,11.0,34,37.0,1,10.8,13.46,10,,56.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Josh Downs (KC),Josh Downs,00-0038997,WR,KC,Plays this week,,36,10.5,10.5,10.5,8.7,48,27.0,1,10.5,8.17,16,,50.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Konata Mumpfield (LA),Konata Mumpfield,00-0040590,WR,LA,Plays this week,,37,10.3,10.3,10.3,11.2,32,46.0,1,10.3,6.76,15,,46.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Denzel Boston (CLE),Denzel Boston,00-0041037,WR,CLE,Plays this week,,38,10.3,10.3,10.3,10.8,35,41.0,1,10.3,9.49,14,,46.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Emeka Egbuka (TB),Emeka Egbuka,00-0040129,WR,TB,Plays this week,,39,9.9,9.9,9.9,9.7,41,38.0,1,9.9,11.45,13,,38.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Caleb Douglas (MIA),Caleb Douglas,00-0041523,WR,MIA,Plays this week,,40,9.8,9.8,9.8,10.5,36,44.0,1,9.8,11.38,12,,36.0,Medium
-17,live,2026-12-29T23:23:13+00:00,Jaylen Waddle (DEN),Jaylen Waddle,00-0036613,WR,DEN,Plays this week,,41,9.7,9.7,9.7,9.5,43,39.0,1,9.7,9.47,15,,34.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jordan Addison (MIN),Jordan Addison,00-0038994,WR,MIN,Plays this week,,42,9.6,9.6,9.6,10.3,38,47.0,1,9.6,9.16,11,,33.0,Low
-17,live,2026-12-29T23:23:13+00:00,Antonio Williams (WAS),Antonio Williams,00-0041040,WR,WAS,Plays this week,,43,9.5,9.5,9.5,10.3,37,50.0,1,9.5,10.53,13,,31.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jordyn Tyson (NO),Jordyn Tyson,00-0041029,WR,NO,Plays this week,,44,9.3,9.3,9.3,9.6,42,45.0,1,9.3,9.07,8,,27.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ted Hurst III (TB),Ted Hurst III,00-0041048,WR,TB,Plays this week,,45,9.2,9.2,9.2,8.3,50,42.0,1,9.2,7.28,15,,26.0,Low
-17,live,2026-12-29T23:23:13+00:00,Keenan Allen (SF),Keenan Allen,00-0030279,WR,SF,Plays this week,,46,9.1,9.1,9.1,8.0,52,40.0,1,9.1,9.95,15,,24.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tre Tucker (LV),Tre Tucker,00-0038563,WR,LV,Plays this week,,47,8.9,8.9,8.9,9.2,45,55.0,1,8.9,10.17,15,,21.0,Low
-17,live,2026-12-29T23:23:13+00:00,Elic Ayomanor (TEN),Elic Ayomanor,00-0040170,WR,TEN,Plays this week,,48,8.7,8.7,8.7,7.4,58,43.0,1,8.7,7.6,15,,18.0,Low
-17,live,2026-12-29T23:23:13+00:00,Makai Lemon (PHI),Makai Lemon,00-0040867,WR,PHI,Plays this week,,49,8.5,8.5,8.5,7.9,53,51.0,1,8.5,8.18,15,,16.0,Low
-17,live,2026-12-29T23:23:13+00:00,Marvin Harrison Jr. (HOU),Marvin Harrison Jr.,00-0039849,WR,HOU,Plays this week,,50,8.3,8.3,8.3,8.2,51,54.0,1,8.3,8.82,12,,14.0,Low
-17,live,2026-12-29T23:23:13+00:00,Malachi Fields (NYG),Malachi Fields,00-0041042,WR,NYG,Plays this week,,51,8.2,8.2,8.2,7.6,56,49.0,1,8.2,6.62,15,,13.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ja'Kobi Lane (BAL),Ja'Kobi Lane,00-0040870,WR,BAL,Plays this week,,52,8.0,8.0,8.0,9.3,44,63.0,1,8.0,5.55,11,,11.0,Low
-17,live,2026-12-29T23:23:13+00:00,Omar Cooper Jr. (NYJ),Omar Cooper Jr.,00-0041511,WR,NYJ,Plays this week,,53,7.9,7.9,7.9,7.3,59,52.0,1,7.9,9.57,9,,10.0,Low
-17,live,2026-12-29T23:23:13+00:00,Romeo Doubs (NE),Romeo Doubs,00-0037816,WR,NE,Plays this week,,54,7.7,7.7,7.7,7.7,54,58.0,1,7.7,7.88,10,,8.0,Low
-17,live,2026-12-29T23:23:13+00:00,Xavier Hutchinson (HOU),Xavier Hutchinson,00-0038618,WR,HOU,Plays this week,,55,7.6,7.6,7.6,6.7,66,48.0,1,7.6,8.43,15,,7.0,Low
-17,live,2026-12-29T23:23:13+00:00,Germie Bernard (PIT),Germie Bernard,00-0041489,WR,PIT,Plays this week,,56,7.6,7.6,7.6,8.5,49,64.0,1,7.6,7.36,15,,7.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tank Dell (HOU),Tank Dell,00-0038977,WR,HOU,Plays this week,,57,7.4,7.4,7.4,7.0,63,56.0,1,7.4,8.94,8,,6.0,Low
-17,live,2026-12-29T23:23:13+00:00,Quentin Johnston (LAC),Quentin Johnston,00-0038544,WR,LAC,Plays this week,,58,7.4,7.4,7.4,8.9,47,68.0,1,7.4,7.76,14,,6.0,Low
-17,live,2026-12-29T23:23:13+00:00,Xavier Restrepo (TEN),Xavier Restrepo,00-0040522,WR,TEN,Plays this week,,59,7.3,7.3,7.3,7.2,60,61.0,1,7.3,6.09,8,,5.0,Low
-17,live,2026-12-29T23:23:13+00:00,Adonai Mitchell (NYJ),Adonai Mitchell,00-0039890,WR,NYJ,Plays this week,,60,7.2,7.2,7.2,5.9,72,53.0,1,7.2,8.35,11,,5.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ryan Flournoy (DAL),Ryan Flournoy,00-0039410,WR,DAL,Plays this week,,61,7.2,7.2,7.2,7.1,62,59.0,1,7.2,8.03,15,,5.0,Low
-17,live,2026-12-29T23:23:13+00:00,Reggie Virgil (ARI),Reggie Virgil,00-0041070,WR,ARI,Plays this week,,62,7.1,7.1,7.1,9.1,46,80.0,1,7.1,5.2,11,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,DeMario Douglas (NE),DeMario Douglas,00-0038621,WR,NE,Plays this week,,63,7.0,7.0,7.0,6.9,64,62.0,1,7.0,8.55,15,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Bell (MIA),Chris Bell,00-0041525,WR,MIA,Plays this week,,64,6.9,6.9,6.9,6.4,68,60.0,1,6.9,4.85,14,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mack Hollins (NE),Mack Hollins,00-0033555,WR,NE,Plays this week,,65,6.9,6.9,6.9,7.2,61,67.0,1,6.9,8.3,11,,4.0,Low
-17,live,2026-12-29T23:23:13+00:00,Devaughn Vele (NO),Devaughn Vele,00-0039424,WR,NO,Plays this week,,66,6.7,6.7,6.7,6.9,65,65.0,1,6.7,9.39,15,,3.0,Low
-17,live,2026-12-29T23:23:13+00:00,Savion Williams (GB),Savion Williams,00-0040009,WR,GB,Plays this week,,67,6.6,6.6,6.6,7.6,55,79.0,1,6.6,8.61,10,,3.0,Low
-17,live,2026-12-29T23:23:13+00:00,Josh Cameron (JAX),Josh Cameron,00-0041100,WR,JAX,Plays this week,,68,6.4,6.4,6.4,4.7,82,57.0,1,6.4,5.67,15,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cooper Kupp (SEA),Cooper Kupp,00-0033908,WR,SEA,Plays this week,,69,6.2,6.2,6.2,6.6,67,75.0,1,6.2,7.35,15,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jahan Dotson (ATL),Jahan Dotson,00-0037741,WR,ATL,Plays this week,,70,6.2,6.2,6.2,7.4,57,83.0,1,6.2,8.08,13,,2.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kalif Raymond (CHI),Kalif Raymond,00-0032464,WR,CHI,Plays this week,,71,6.1,6.1,6.1,6.1,71,74.0,1,6.1,7.11,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Xavier Worthy (KC),Xavier Worthy,00-0039894,WR,KC,Plays this week,,72,5.9,5.9,5.9,5.3,78,70.0,1,5.9,5.97,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Anthony Gould (IND),Anthony Gould,00-0039816,WR,IND,Plays this week,,73,5.9,5.9,5.9,5.8,74,76.0,1,5.9,4.0,12,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Keon Coleman (BUF),Keon Coleman,00-0039901,WR,BUF,Plays this week,,74,5.8,5.8,5.8,6.2,69,84.0,1,5.8,6.66,14,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Courtland Sutton (DEN),Courtland Sutton,00-0034348,WR,DEN,Plays this week,,75,5.7,5.7,5.7,4.3,86,71.0,1,5.7,5.06,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jerry Jeudy (CLE),Jerry Jeudy,00-0036407,WR,CLE,Plays this week,,76,5.7,5.7,5.7,4.5,84,72.0,1,5.7,5.57,15,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Treylon Burks (WAS),Treylon Burks,00-0037742,WR,WAS,Plays this week,,77,5.5,5.5,5.5,5.5,77,81.0,1,5.5,6.9,12,,1.0,Low
-17,live,2026-12-29T23:23:13+00:00,Laquon Treadwell (IND),Laquon Treadwell,00-0032951,WR,IND,Plays this week,,78,5.3,5.3,5.3,5.9,73,88.0,1,5.3,4.61,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Godwin Jr. (TB),Chris Godwin Jr.,00-0033921,WR,TB,Plays this week,,79,5.1,5.1,5.1,5.7,75,85.0,1,5.1,6.09,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Isaac TeSlaa (DET),Isaac TeSlaa,00-0040669,WR,DET,Plays this week,,80,5.0,5.0,5.0,4.1,87,73.0,1,5.0,3.95,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cyrus Allen (KC),Cyrus Allen,00-0040890,WR,KC,Plays this week,,81,4.8,4.8,4.8,4.3,85,78.0,1,4.8,3.51,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jack Bech (LV),Jack Bech,00-0040729,WR,LV,Plays this week,,82,4.7,4.7,4.7,5.0,80,87.0,1,4.7,5.22,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Zachariah Branch (ATL),Zachariah Branch,00-0041044,WR,ATL,Plays this week,,83,4.7,4.7,4.7,6.2,70,97.0,1,4.7,4.47,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Rashid Shaheed (SEA),Rashid Shaheed,00-0037545,WR,SEA,Plays this week,,84,4.5,4.5,4.5,5.7,76,96.0,1,4.5,4.44,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kevin Coleman Jr. (MIA),Kevin Coleman Jr.,00-0041529,WR,MIA,Plays this week,,85,4.3,4.3,4.3,5.1,79,95.0,1,4.3,4.16,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brian Thomas Jr. (JAX),Brian Thomas Jr.,00-0039893,WR,JAX,Plays this week,,86,4.3,4.3,4.3,4.7,83,92.0,1,4.3,3.71,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jordan Watkins (SF),Jordan Watkins,00-0040172,WR,SF,Plays this week,,87,4.1,4.1,4.1,2.7,103,77.0,1,4.1,4.71,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Michael Pittman (PIT),Michael Pittman,00-0036252,WR,PIT,Plays this week,,88,4.0,4.0,4.0,2.9,100,82.0,1,4.0,3.31,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Simi Fehoko (ARI),Simi Fehoko,00-0036646,WR,ARI,Plays this week,,89,4.0,4.0,4.0,4.0,89,98.0,1,4.0,2.1,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Calvin Ridley (TEN),Calvin Ridley,00-0034837,WR,TEN,Plays this week,,90,3.9,3.9,3.9,4.8,81,112.0,1,3.9,3.79,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen Nailor (LV),Jalen Nailor,00-0037291,WR,LV,Plays this week,,91,3.7,3.7,3.7,4.0,88,105.0,1,3.7,2.78,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen McMillan (TB),Jalen McMillan,00-0039855,WR,TB,Plays this week,,92,3.6,3.6,3.6,3.0,99,94.0,1,3.6,2.62,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ashton Dulin (IND),Ashton Dulin,00-0035021,WR,IND,Plays this week,,93,3.5,3.5,3.5,3.9,90,104.0,1,3.5,3.5,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Andrei Iosivas (CIN),Andrei Iosivas,00-0038619,WR,CIN,Plays this week,,94,3.4,3.4,3.4,3.7,91,107.0,1,3.4,3.1,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,CJ Daniels (LA),CJ Daniels,00-0041399,WR,LA,Plays this week,,95,3.3,3.3,3.3,3.5,93,106.0,1,3.3,1.08,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Davante Adams (LA),Davante Adams,00-0031381,WR,LA,IR / reserve,Out (Wk 16) · Hamstring,96,3.2,3.2,3.2,0.0,161,35.0,0,,17.0,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tutu Atwell (LA),Tutu Atwell,00-0036849,WR,LA,Plays this week,,97,3.1,3.1,3.1,3.4,94,110.0,1,3.1,2.78,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dohnte Meyers (CIN),Dohnte Meyers,00-0040785,WR,CIN,Plays this week,,98,3.1,3.1,3.1,3.1,98,103.0,1,3.1,4.26,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Troy Franklin (DEN),Troy Franklin,00-0039868,WR,DEN,Plays this week,,99,3.0,3.0,3.0,3.1,97,108.0,1,3.0,3.2,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kayshon Boutte (HOU),Kayshon Boutte,00-0038608,WR,HOU,Plays this week,,100,2.9,2.9,2.9,2.1,113,90.0,1,2.9,6.81,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kyle Williams (NE),Kyle Williams,00-0040131,WR,NE,Plays this week,,101,2.8,2.8,2.8,2.3,109,100.0,1,2.8,2.95,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Myles Price (MIN),Myles Price,00-0040506,WR,MIN,Plays this week,,102,2.8,2.8,2.8,3.3,95,115.0,1,2.8,3.89,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Marvin Mims Jr. (DEN),Marvin Mims Jr.,00-0038976,WR,DEN,Plays this week,,103,2.7,2.7,2.7,2.8,102,113.0,1,2.7,2.85,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Demarcus Robinson (SF),Demarcus Robinson,00-0032775,WR,SF,Plays this week,,104,2.6,2.6,2.6,2.2,112,102.0,1,2.6,4.4,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Efton Chism III (NE),Efton Chism III,00-0040563,WR,NE,Plays this week,,105,2.5,2.5,2.5,1.4,122,99.0,1,2.5,3.72,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tez Johnson (TB),Tez Johnson,00-0040237,WR,TB,Plays this week,,106,2.5,2.5,2.5,2.5,105,118.0,1,2.5,3.92,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Max Hurleman (PIT),Max Hurleman,00-0040618,WR,PIT,Plays this week,,107,2.5,2.5,2.5,2.5,106,116.0,1,2.5,4.93,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,De'Zhaun Stribling (SF),De'Zhaun Stribling,00-0041035,WR,SF,IR / reserve,,108,2.4,2.4,2.4,0.0,160,66.0,0,,0.0,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen Tolbert (MIA),Jalen Tolbert,00-0037666,WR,MIA,Plays this week,,109,2.3,2.3,2.3,2.3,110,126.0,1,2.3,2.95,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Zavion Thomas (CHI),Zavion Thomas,00-0041051,WR,CHI,Plays this week,,110,2.3,2.3,2.3,2.5,107,133.0,1,2.3,2.69,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tory Horton (SEA),Tory Horton,00-0040648,WR,SEA,Plays this week,,111,2.2,2.2,2.2,1.4,124,114.0,1,2.2,2.24,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Elijah Sarratt (BAL),Elijah Sarratt,00-0040876,WR,BAL,Plays this week,,112,2.2,2.2,2.2,2.1,114,121.0,1,2.2,2.72,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Van Jefferson (WAS),Van Jefferson,00-0036415,WR,WAS,Plays this week,,113,2.1,2.1,2.1,1.3,127,117.0,1,2.1,2.19,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Colbie Young (CIN),Colbie Young,00-0041069,WR,CIN,Plays this week,,114,2.1,2.1,2.1,1.1,129,119.0,1,2.1,2.08,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tre Harris (LAC),Tre Harris,00-0040727,WR,LAC,Not projected this week,Out (Wk 16) · Back,115,2.1,2.1,2.1,0.0,173,69.0,0,,7.29,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Darnell Mooney (NYG),Darnell Mooney,00-0036309,WR,NYG,Not projected this week,Out (Wk 16) · Knee,116,2.0,2.0,2.0,0.0,162,89.0,0,,3.78,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tai Felton (MIN),Tai Felton,00-0040154,WR,MIN,Plays this week,,117,1.8,1.8,1.8,1.3,126,136.0,1,1.8,2.57,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Olamide Zaccheaus (ATL),Olamide Zaccheaus,00-0035208,WR,ATL,Plays this week,,118,1.7,1.7,1.7,0.8,135,127.0,1,1.7,1.25,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Malik Benson (LV),Malik Benson,00-0040894,WR,LV,Plays this week,,119,1.6,1.6,1.6,0.3,145,120.0,1,1.6,0.24,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brycen Tremayne (CAR),Brycen Tremayne,00-0038840,WR,CAR,Plays this week,,120,1.6,1.6,1.6,0.9,133,135.0,1,1.6,1.48,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Darius Cooper (PHI),Darius Cooper,00-0040024,WR,PHI,Not projected this week,Out (Wk 16) · Knee,121,1.5,1.5,1.5,0.0,164,101.0,0,,6.35,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cedric Tillman (NO),Cedric Tillman,00-0038979,WR,NO,Plays this week,,122,1.4,1.4,1.4,0.4,144,134.0,1,1.4,0.2,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Skyler Bell (BUF),Skyler Bell,00-0041443,WR,BUF,Not projected this week,,123,1.4,1.4,1.4,0.0,169,124.0,0,,0.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Bryce Lance (NO),Bryce Lance,00-0041067,WR,NO,Not projected this week,,124,1.4,1.4,1.4,0.0,174,111.0,0,,1.9,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Roman Wilson (PIT),Roman Wilson,00-0039739,WR,PIT,Plays this week,,125,1.3,1.3,1.3,3.6,92,,1,1.3,6.15,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,KaVontae Turpin (DAL),KaVontae Turpin,00-0037801,WR,DAL,Plays this week,,126,1.3,1.3,1.3,3.2,96,,1,1.3,3.73,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Isaiah Bond (CLE),Isaiah Bond,00-0040782,WR,CLE,Not projected this week,,127,1.3,1.3,1.3,0.0,170,129.0,0,,1.13,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,John Metchie III (CAR),John Metchie III,00-0037614,WR,CAR,Plays this week,,128,1.2,1.2,1.2,2.8,101,,1,1.2,4.38,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Xavier Smith (LA),Xavier Smith,00-0038359,WR,LA,Plays this week,,129,1.1,1.1,1.1,2.6,104,,1,1.1,3.03,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cedrick Wilson Jr. (DET),Cedrick Wilson Jr.,00-0034418,WR,DET,Plays this week,,130,1.0,1.0,1.0,2.2,111,,1,1.0,2.1,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Deion Burks (IND),Deion Burks,00-0041132,WR,IND,Plays this week,,131,1.0,1.0,1.0,2.4,108,,1,1.0,1.47,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Isaiah Williams (NYJ),Isaiah Williams,00-0039451,WR,NYJ,Plays this week,,132,0.9,0.9,0.9,2.0,116,,1,0.9,4.3,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Chris Blair (ATL),Chris Blair,00-0036463,WR,ATL,Plays this week,,133,0.9,0.9,0.9,2.1,115,,1,0.9,1.29,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Derius Davis (LAC),Derius Davis,00-0038573,WR,LAC,Plays this week,,134,0.8,0.8,0.8,1.7,118,,1,0.8,1.93,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Quez Watkins (IND),Quez Watkins,00-0036271,WR,IND,Plays this week,,135,0.8,0.8,0.8,1.8,117,,1,0.8,2.94,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Cody White (MIN),Cody White,00-0035891,WR,MIN,Plays this week,,136,0.7,0.7,0.7,1.6,119,,1,0.7,3.35,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Elijah Moore (PHI),Elijah Moore,00-0036980,WR,PHI,Plays this week,,137,0.7,0.7,0.7,1.5,121,,1,0.7,1.38,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tyrell Shavers (BUF),Tyrell Shavers,00-0038679,WR,BUF,Plays this week,,138,0.7,0.7,0.7,1.6,120,,1,0.7,1.67,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Bo Melton (GB),Bo Melton,00-0037091,WR,GB,Plays this week,,139,0.5,0.5,0.5,1.4,123,,1,0.5,1.68,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,KeAndre Lambert-Smith (LAC),KeAndre Lambert-Smith,00-0040184,WR,LAC,Plays this week,,140,0.4,0.4,0.4,1.3,125,,1,0.4,2.23,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jaden Bradley (WAS),Jaden Bradley,00-0041176,WR,WAS,Plays this week,,141,0.4,0.4,0.4,0.9,132,,1,0.4,1.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalin Hyatt (NYG),Jalin Hyatt,00-0038938,WR,NYG,Plays this week,,142,0.4,0.4,0.4,1.2,128,,1,0.4,0.88,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Xavier Gipson (NYG),Xavier Gipson,00-0038496,WR,NYG,Plays this week,,143,0.4,0.4,0.4,1.0,130,,1,0.4,4.18,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tylan Wallace (CLE),Tylan Wallace,00-0036630,WR,CLE,Plays this week,,144,0.4,0.4,0.4,1.0,131,,1,0.4,1.28,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jahdae Walker (CHI),Jahdae Walker,00-0040277,WR,CHI,Plays this week,,145,0.3,0.3,0.3,0.7,136,,1,0.3,0.95,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Mitchell Tinsley (CIN),Mitchell Tinsley,00-0038839,WR,CIN,Plays this week,,146,0.3,0.3,0.3,0.7,137,,1,0.3,1.38,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jonathan Mingo (DAL),Jonathan Mingo,00-0039062,WR,DAL,Plays this week,,147,0.3,0.3,0.3,0.8,134,,1,0.3,0.85,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Malachi Corley (CLE),Malachi Corley,00-0039920,WR,CLE,Plays this week,,148,0.3,0.3,0.3,0.7,138,,1,0.3,0.78,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Ke'Shawn Williams (ARI),Ke'Shawn Williams,00-0040534,WR,ARI,Plays this week,,149,0.3,0.3,0.3,0.5,139,,1,0.3,0.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dareke Young (LV),Dareke Young,00-0037093,WR,LV,Plays this week,,150,0.2,0.2,0.2,0.4,140,,1,0.2,0.37,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Andrew Armstrong (KC),Andrew Armstrong,00-0040298,WR,KC,Plays this week,,151,0.2,0.2,0.2,0.4,141,,1,0.2,1.56,11,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,J. Michael Sturdivant (GB),J. Michael Sturdivant,00-0040948,WR,GB,Plays this week,,152,0.2,0.2,0.2,0.4,142,,1,0.2,1.39,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Skyy Moore (GB),Skyy Moore,00-0038090,WR,GB,Plays this week,,153,0.2,0.2,0.2,0.3,146,,1,0.2,1.52,10,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Lucky Jackson (DET),Lucky Jackson,00-0038181,WR,DET,Plays this week,,154,0.2,0.2,0.2,0.3,147,,1,0.2,0.0,1,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brandin Cooks (SF),Brandin Cooks,00-0031236,WR,SF,Plays this week,,155,0.2,0.2,0.2,0.4,143,,1,0.2,2.8,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Britain Covey (PHI),Britain Covey,00-0037132,WR,PHI,Plays this week,,156,0.2,0.2,0.2,0.3,148,,1,0.2,0.43,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Greg Dortch (BUF),Greg Dortch,00-0035500,WR,BUF,Plays this week,,157,0.2,0.2,0.2,0.3,149,,1,0.2,0.05,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Nikko Remigio (HOU),Nikko Remigio,00-0038519,WR,HOU,Plays this week,,158,0.1,0.1,0.1,0.2,150,,1,0.1,0.09,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tay Martin (DET),Tay Martin,00-0037524,WR,DET,Plays this week,,159,0.1,0.1,0.1,0.2,151,,1,0.1,0.27,15,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen Cropper (NO),Jalen Cropper,00-0038740,WR,NO,Plays this week,,160,0.0,0.0,0.0,0.2,152,,1,0.0,0.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,C.J. Williams (JAX),C.J. Williams,00-0041106,WR,JAX,Plays this week,,161,0.0,0.0,0.0,0.2,153,,1,0.0,0.52,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,K.J. Osborn (TEN),K.J. Osborn,00-0036345,WR,TEN,Plays this week,,162,0.0,0.0,0.0,0.2,154,,1,0.0,0.0,4,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Irvin Charles (SEA),Irvin Charles,00-0037156,WR,SEA,Plays this week,,163,0.0,0.0,0.0,0.1,158,,1,0.0,0.0,8,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jacob Cowing (SF),Jacob Cowing,00-0039365,WR,SF,Plays this week,,164,0.0,0.0,0.0,0.2,155,,1,0.0,0.9,13,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Malik McClain (NYJ),Malik McClain,00-0041267,WR,NYJ,Plays this week,,165,0.0,0.0,0.0,0.1,159,,1,0.0,0.0,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dillon Bell (CLE),Dillon Bell,00-0041342,WR,CLE,Plays this week,,166,0.0,0.0,0.0,0.2,156,,1,0.0,0.0,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Devin Duvernay (BAL),Devin Duvernay,00-0036331,WR,BAL,Plays this week,,167,0.0,0.0,0.0,0.2,157,,1,0.0,0.84,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Devontez Walker (BAL),Devontez Walker,00-0039792,WR,BAL,IR / reserve,,168,0.0,0.0,0.0,0.0,163,,0,,3.08,12,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Dyami Brown (WAS),Dyami Brown,00-0036626,WR,WAS,IR / reserve,,169,0.0,0.0,0.0,0.0,165,,0,,2.32,9,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Kameron Johnson (TB),Kameron Johnson,00-0039589,WR,TB,IR / reserve,,170,0.0,0.0,0.0,0.0,166,,0,,0.09,14,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Camden Brown (DAL),Camden Brown,00-0040930,WR,DAL,IR / reserve,Out (Wk 16) · Collarbone,171,0.0,0.0,0.0,0.0,167,,0,,0.48,6,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jalen Reagor (MIA),Jalen Reagor,00-0036387,WR,MIA,Not projected this week,Out (Wk 16) · Groin,172,0.0,0.0,0.0,0.0,168,,0,,0.53,3,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,DeAndre Carter (DET),DeAndre Carter,00-0031763,WR,DET,Not projected this week,,173,0.0,0.0,0.0,0.0,171,,0,,0.21,7,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Brennan Presley (LA),Brennan Presley,00-0040597,WR,LA,Not projected this week,,174,0.0,0.0,0.0,0.0,172,,0,,0.0,2,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Tim Patrick (NYJ),Tim Patrick,00-0033375,WR,NYJ,Not projected this week,,175,0.0,0.0,0.0,0.0,175,,0,,1.72,5,,0.0,Low
-17,live,2026-12-29T23:23:13+00:00,Jeshaun Jones (MIN),Jeshaun Jones,00-0039710,WR,MIN,Not projected this week,,176,0.0,0.0,0.0,0.0,176,,0,,0.86,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Allen (BUF),Josh Allen,00-0034857,QB,BUF,Plays this week,,1,24.1,24.1,24.1,24.1,1,1.0,1,24.1,23.61,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Joe Burrow (CIN),Joe Burrow,00-0036442,QB,CIN,Plays this week,,2,23.0,23.0,23.0,23.0,2,2.0,1,23.0,22.26,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Brock Purdy (SF),Brock Purdy,00-0037834,QB,SF,Plays this week,,3,21.4,21.4,21.4,20.6,4,3.0,1,21.4,21.37,14,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Dak Prescott (DAL),Dak Prescott,00-0033077,QB,DAL,Plays this week,,4,20.6,20.6,20.6,21.4,3,6.0,1,20.6,21.27,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,Caleb Williams (CHI),Caleb Williams,00-0039918,QB,CHI,Plays this week,,5,19.6,19.6,19.6,18.7,6,5.0,1,19.6,19.0,12,,96.0,High
+17,live,2026-12-30T03:47:01+00:00,Jordan Love (GB),Jordan Love,00-0036264,QB,GB,Plays this week,,6,18.7,18.7,18.7,17.2,8,4.0,1,18.7,20.0,15,,90.0,High
+17,live,2026-12-30T03:47:01+00:00,Patrick Mahomes (KC),Patrick Mahomes,00-0033873,QB,KC,Plays this week,,7,18.0,18.0,18.0,18.0,7,8.0,1,18.0,17.13,15,,83.0,High
+17,live,2026-12-30T03:47:01+00:00,Trevor Lawrence (JAX),Trevor Lawrence,00-0036971,QB,JAX,Plays this week,,8,17.2,17.2,17.2,17.0,9,7.0,1,17.2,16.75,14,,71.0,High
+17,live,2026-12-30T03:47:01+00:00,Fernando Mendoza (LV),Fernando Mendoza,00-0041562,QB,LV,Plays this week,,9,17.0,17.0,17.0,19.6,5,14.0,1,17.0,14.36,7,,67.0,High
+17,live,2026-12-30T03:47:01+00:00,Jared Goff (DET),Jared Goff,00-0033106,QB,DET,Plays this week,,10,16.5,16.5,16.5,15.8,14,9.0,1,16.5,17.65,15,,58.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Shedeur Sanders (CLE),Shedeur Sanders,00-0040668,QB,CLE,Plays this week,,11,16.2,16.2,16.2,16.5,10,17.0,1,16.2,9.94,8,,52.0,Medium
+17,live,2026-12-30T03:47:01+00:00,C.J. Stroud (HOU),C.J. Stroud,00-0039163,QB,HOU,Plays this week,,12,16.1,16.1,16.1,14.7,18,10.0,1,16.1,18.5,15,,50.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Bryce Young (CAR),Bryce Young,00-0039150,QB,CAR,Plays this week,,13,15.9,15.9,15.9,15.5,16,13.0,1,15.9,18.86,15,,46.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Bo Nix (DEN),Bo Nix,00-0039732,QB,DEN,Plays this week,,14,15.8,15.8,15.8,15.9,13,18.0,1,15.8,14.85,15,,44.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Anthony Richardson (IND),Anthony Richardson,00-0039164,QB,IND,Plays this week,,15,15.7,15.7,15.7,14.2,21,12.0,1,15.7,12.94,6,,42.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Cam Ward (TEN),Cam Ward,00-0040676,QB,TEN,Plays this week,,16,15.5,15.5,15.5,13.9,22,11.0,1,15.5,16.08,15,,38.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Sam Darnold (SEA),Sam Darnold,00-0034869,QB,SEA,Plays this week,,17,14.8,14.8,14.8,16.1,12,23.0,1,14.8,14.25,12,,26.0,Low
+17,live,2026-12-30T03:47:01+00:00,Spencer Rattler (NO),Spencer Rattler,00-0039376,QB,NO,Plays this week,,18,14.7,14.7,14.7,14.3,19,16.0,1,14.7,13.72,6,,24.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jameis Winston (NYG),Jameis Winston,00-0031503,QB,NYG,Plays this week,,19,14.3,14.3,14.3,16.2,11,27.0,1,14.3,6.55,14,,18.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jayden Daniels (WAS),Jayden Daniels,00-0039910,QB,WAS,Plays this week,,20,14.3,14.3,14.3,14.3,20,15.0,1,14.3,15.57,13,,18.0,Low
+17,live,2026-12-30T03:47:01+00:00,Justin Herbert (LAC),Justin Herbert,00-0036355,QB,LAC,Plays this week,,21,14.2,14.2,14.2,13.5,24,20.0,1,14.2,14.23,14,,17.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kirk Cousins (MIN),Kirk Cousins,00-0029604,QB,MIN,Plays this week,,22,13.9,13.9,13.9,13.2,25,21.0,1,13.9,16.42,16,,14.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jacoby Brissett (BAL),Jacoby Brissett,00-0033119,QB,BAL,Plays this week,,23,13.8,13.8,13.8,13.8,23,24.0,1,13.8,13.57,14,,13.0,Low
+17,live,2026-12-30T03:47:01+00:00,Carson Beck (ARI),Carson Beck,00-0041561,QB,ARI,Plays this week,,24,13.5,13.5,13.5,14.8,17,32.0,1,13.5,4.33,3,,10.0,Low
+17,live,2026-12-30T03:47:01+00:00,Baker Mayfield (TB),Baker Mayfield,00-0034855,QB,TB,Plays this week,,25,13.2,13.2,13.2,12.1,27,22.0,1,13.2,12.54,12,,7.0,Low
+17,live,2026-12-30T03:47:01+00:00,Matthew Stafford (LA),Matthew Stafford,00-0026498,QB,LA,Plays this week,,26,13.0,13.0,13.0,11.7,28,25.0,1,13.0,13.34,15,,6.0,Low
+17,live,2026-12-30T03:47:01+00:00,Drew Allar (PIT),Drew Allar,00-0041565,QB,PIT,Plays this week,,27,12.1,12.1,12.1,15.7,15,42.0,1,12.1,6.78,1,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tommy DeVito (NE),Tommy DeVito,00-0038476,QB,NE,Plays this week,,28,11.7,11.7,11.7,11.1,29,28.0,1,11.7,8.37,8,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Geno Smith (NYJ),Geno Smith,00-0030565,QB,NYJ,Plays this week,,29,11.1,11.1,11.1,4.8,33,26.0,1,11.1,13.37,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Shough (NO),Tyler Shough,00-0040743,QB,NO,Plays this week,,30,10.7,10.7,10.7,13.0,26,36.0,1,10.7,16.65,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Drake Maye (NE),Drake Maye,00-0039851,QB,NE,Plays this week,,31,10.0,10.0,10.0,10.0,31,30.0,1,10.0,18.22,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tanner McKee (PHI),Tanner McKee,00-0038400,QB,PHI,Plays this week,,32,6.5,6.5,6.5,4.4,34,29.0,1,6.5,6.34,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kyle McCord (MIA),Kyle McCord,00-0040014,QB,MIA,Plays this week,,33,4.8,4.8,4.8,6.5,32,34.0,1,4.8,10.89,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Andy Dalton (ATL),Andy Dalton,00-0027973,QB,ATL,Plays this week,,34,4.4,4.4,4.4,3.0,35,31.0,1,4.4,12.67,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,J.J. McCarthy (NYG),J.J. McCarthy,00-0039923,QB,NYG,Not projected this week,Out,35,3.0,3.0,3.0,0.0,52,19.0,0,,11.31,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cade Klubnik (NYJ),Cade Klubnik,00-0041056,QB,NYJ,Plays this week,,36,2.1,2.1,2.1,10.7,30,45.0,1,2.1,10.29,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kedon Slovis (ARI),Kedon Slovis,00-0039577,QB,ARI,Plays this week,,37,1.8,1.8,1.8,1.8,37,37.0,1,1.8,10.29,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mason Rudolph (PIT),Mason Rudolph,00-0034771,QB,PIT,Plays this week,,38,1.4,1.4,1.4,1.4,38,40.0,1,1.4,6.06,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Will Howard (PIT),Will Howard,00-0040203,QB,PIT,Plays this week,,39,1.4,1.4,1.4,1.4,39,35.0,1,1.4,-3.36,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Riley Leonard (IND),Riley Leonard,00-0040206,QB,IND,Plays this week,,40,1.3,1.3,1.3,1.3,40,39.0,1,1.3,0.48,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Marcus Mariota (WAS),Marcus Mariota,00-0032268,QB,WAS,Plays this week,,41,1.2,1.2,1.2,1.2,41,41.0,1,1.2,9.1,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mac Jones (SF),Mac Jones,00-0036972,QB,SF,Plays this week,,42,0.7,0.7,0.7,0.5,46,38.0,1,0.7,3.24,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Joe Flacco (CIN),Joe Flacco,00-0026158,QB,CIN,Plays this week,,43,0.7,0.7,0.7,0.7,43,49.0,1,0.7,0.42,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyrod Taylor (GB),Tyrod Taylor,00-0028118,QB,GB,Plays this week,,44,0.6,0.6,0.6,0.6,44,57.0,1,0.6,0.09,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Joe Fagnano (BAL),Joe Fagnano,00-0040981,QB,BAL,Plays this week,,45,0.6,0.6,0.6,0.6,45,48.0,1,0.6,-0.12,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,DJ Uiagalelei (LAC),DJ Uiagalelei,00-0040464,QB,LAC,Not projected this week,,46,0.5,0.5,0.5,0.0,48,56.0,0,,4.33,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Quinn Ewers (JAX),Quinn Ewers,00-0040234,QB,JAX,Plays this week,,47,0.4,0.4,0.4,0.4,47,61.0,1,0.4,0.74,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Behren Morton (NE),Behren Morton,00-0041123,QB,NE,Plays this week,,48,0.0,0.0,0.0,2.1,36,,1,0.0,-0.15,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kenny Pickett (CAR),Kenny Pickett,00-0038102,QB,CAR,Plays this week,,49,0.0,0.0,0.0,0.7,42,,1,0.0,1.46,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Joe Milton III (PHI),Joe Milton III,00-0039398,QB,PHI,IR / reserve,Out (Wk 16) · Ankle,50,0.0,0.0,0.0,0.0,49,,0,,14.13,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jarrett Stidham (DEN),Jarrett Stidham,00-0035264,QB,DEN,Not projected this week,,51,0.0,0.0,0.0,0.0,50,,0,,0.36,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Malik Willis (MIA),Malik Willis,00-0038128,QB,MIA,Not projected this week,Out,52,0.0,0.0,0.0,0.0,51,,0,,12.26,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Johnson (ARI),Josh Johnson,00-0026300,QB,ARI,Not projected this week,,53,0.0,0.0,0.0,0.0,53,43.0,0,,3.26,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Sam Howell (DAL),Sam Howell,00-0037077,QB,DAL,Not projected this week,,54,0.0,0.0,0.0,0.0,54,62.0,0,,0.8,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Aidan O'Connell (LV),Aidan O'Connell,00-0038579,QB,LV,Not projected this week,,55,0.0,0.0,0.0,0.0,55,,0,,7.68,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen Milroe (SEA),Jalen Milroe,00-0040673,QB,SEA,Not projected this week,,56,0.0,0.0,0.0,0.0,56,,0,,0.0,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jahmyr Gibbs (DET),Jahmyr Gibbs,00-0039139,RB,DET,Plays this week,,1,23.7,23.7,23.7,23.7,1,1.0,1,23.7,29.11,14,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Christian McCaffrey (SF),Christian McCaffrey,00-0033280,RB,SF,Plays this week,,2,21.7,21.7,21.7,21.7,2,2.0,1,21.7,21.51,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Kenneth Walker III (KC),Kenneth Walker III,00-0038134,RB,KC,Plays this week,,3,20.6,20.6,20.6,20.6,3,4.0,1,20.6,22.32,12,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Ashton Jeanty (LV),Ashton Jeanty,00-0040122,RB,LV,Plays this week,,4,19.0,19.0,19.0,19.0,4,7.0,1,19.0,16.81,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Bijan Robinson (ATL),Bijan Robinson,00-0038542,RB,ATL,Plays this week,,5,18.1,18.1,18.1,18.1,5,6.0,1,18.1,18.94,14,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Chuba Hubbard (CAR),Chuba Hubbard,00-0036555,RB,CAR,Plays this week,,6,17.8,17.8,17.8,17.8,6,5.0,1,17.8,23.15,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,James Cook (BUF),James Cook,00-0037248,RB,BUF,Plays this week,,7,17.3,17.3,17.3,17.0,8,3.0,1,17.3,18.19,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Blake Corum (LA),Blake Corum,00-0039738,RB,LA,Plays this week,,8,17.0,17.0,17.0,16.2,9,9.0,1,17.0,13.87,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,D'Andre Swift (CHI),D'Andre Swift,00-0036275,RB,CHI,Plays this week,,9,16.2,16.2,16.2,17.3,7,12.0,1,16.2,16.92,14,,98.0,High
+17,live,2026-12-30T03:47:01+00:00,Tony Pollard (TEN),Tony Pollard,00-0035261,RB,TEN,Plays this week,,10,15.8,15.8,15.8,15.4,11,8.0,1,15.8,16.03,15,,97.0,High
+17,live,2026-12-30T03:47:01+00:00,Josh Jacobs (GB),Josh Jacobs,00-0035700,RB,GB,Plays this week,,11,15.4,15.4,15.4,14.9,12,13.0,1,15.4,13.67,7,,96.0,High
+17,live,2026-12-30T03:47:01+00:00,Jonathan Taylor (IND),Jonathan Taylor,00-0036223,RB,IND,Plays this week,,12,14.9,14.9,14.9,14.4,14,11.0,1,14.9,16.81,15,,93.0,High
+17,live,2026-12-30T03:47:01+00:00,Javonte Williams (DAL),Javonte Williams,00-0036997,RB,DAL,Plays this week,,13,14.7,14.7,14.7,15.8,10,18.0,1,14.7,16.53,15,,92.0,High
+17,live,2026-12-30T03:47:01+00:00,Zach Charbonnet (SEA),Zach Charbonnet,00-0039165,RB,SEA,Plays this week,,14,14.4,14.4,14.4,14.7,13,15.0,1,14.4,12.29,7,,89.0,High
+17,live,2026-12-30T03:47:01+00:00,Bhayshul Tuten (JAX),Bhayshul Tuten,00-0040719,RB,JAX,Plays this week,,15,14.2,14.2,14.2,12.9,18,10.0,1,14.2,15.01,13,,87.0,High
+17,live,2026-12-30T03:47:01+00:00,Sean Tucker (TB),Sean Tucker,00-0038951,RB,TB,Plays this week,,16,13.6,13.6,13.6,13.6,16,17.0,1,13.6,6.14,11,,80.0,High
+17,live,2026-12-30T03:47:01+00:00,Rhamondre Stevenson (NE),Rhamondre Stevenson,00-0036875,RB,NE,Plays this week,,17,13.1,13.1,13.1,14.2,15,20.0,1,13.1,13.67,15,,73.0,High
+17,live,2026-12-30T03:47:01+00:00,Jonah Coleman (DEN),Jonah Coleman,00-0041496,RB,DEN,Plays this week,,18,12.9,12.9,12.9,12.5,21,14.0,1,12.9,15.15,11,,69.0,High
+17,live,2026-12-30T03:47:01+00:00,Chase Brown (CIN),Chase Brown,00-0038597,RB,CIN,Plays this week,,19,12.7,12.7,12.7,13.1,17,21.0,1,12.7,13.19,14,,66.0,High
+17,live,2026-12-30T03:47:01+00:00,Omarion Hampton (LAC),Omarion Hampton,00-0040666,RB,LAC,Plays this week,,20,12.5,12.5,12.5,12.2,23,16.0,1,12.5,10.21,15,,62.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Jaylen Warren (PIT),Jaylen Warren,00-0037228,RB,PIT,Plays this week,,21,12.5,12.5,12.5,12.4,22,22.0,1,12.5,12.7,15,,62.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Justice Hill (BAL),Justice Hill,00-0034975,RB,BAL,Plays this week,,22,12.4,12.4,12.4,12.7,19,27.0,1,12.4,9.68,15,,60.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Jeremiyah Love (ARI),Jeremiyah Love,00-0041027,RB,ARI,Plays this week,,23,12.2,12.2,12.2,12.5,20,26.0,1,12.2,9.6,7,,56.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Cam Skattebo (NYG),Cam Skattebo,00-0040715,RB,NYG,Plays this week,,24,11.9,11.9,11.9,11.4,27,19.0,1,11.9,10.8,13,,50.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Travis Etienne (NO),Travis Etienne,00-0036973,RB,NO,Plays this week,,25,11.7,11.7,11.7,11.9,24,25.0,1,11.7,10.62,10,,46.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Ollie Gordon II (MIA),Ollie Gordon II,00-0040198,RB,MIA,Plays this week,,26,11.5,11.5,11.5,11.5,26,24.0,1,11.5,11.04,13,,42.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Derrick Henry (BAL),Derrick Henry,00-0032764,RB,BAL,Plays this week,,27,11.4,11.4,11.4,11.7,25,30.0,1,11.4,14.16,15,,40.0,Medium
+17,live,2026-12-30T03:47:01+00:00,RJ Harvey (DEN),RJ Harvey,00-0040730,RB,DEN,Plays this week,,28,11.2,11.2,11.2,11.2,28,29.0,1,11.2,12.5,10,,36.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Braelon Allen (NYJ),Braelon Allen,00-0039794,RB,NYJ,Plays this week,,29,10.8,10.8,10.8,9.9,35,23.0,1,10.8,11.82,15,,29.0,Low
+17,live,2026-12-30T03:47:01+00:00,Audric Estime (NO),Audric Estime,00-0039373,RB,NO,Plays this week,,30,10.6,10.6,10.6,10.6,30,36.0,1,10.6,10.4,8,,26.0,Low
+17,live,2026-12-30T03:47:01+00:00,Breece Hall (NYJ),Breece Hall,00-0038120,RB,NYJ,Plays this week,,31,10.6,10.6,10.6,10.6,31,31.0,1,10.6,11.28,10,,26.0,Low
+17,live,2026-12-30T03:47:01+00:00,Quinshon Judkins (CLE),Quinshon Judkins,00-0040784,RB,CLE,Plays this week,,32,10.5,10.5,10.5,10.3,34,34.0,1,10.5,11.02,12,,24.0,Low
+17,live,2026-12-30T03:47:01+00:00,Aaron Jones (MIN),Aaron Jones,00-0033293,RB,MIN,Plays this week,,33,10.3,10.3,10.3,10.8,29,41.0,1,10.3,11.27,15,,21.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jacory Croskey-Merritt (WAS),Jacory Croskey-Merritt,00-0040242,RB,WAS,Plays this week,,34,10.3,10.3,10.3,9.1,40,28.0,1,10.3,11.38,11,,21.0,Low
+17,live,2026-12-30T03:47:01+00:00,Samaje Perine (CIN),Samaje Perine,00-0033526,RB,CIN,Plays this week,,35,9.9,9.9,9.9,9.8,37,35.0,1,9.9,8.19,15,,16.0,Low
+17,live,2026-12-30T03:47:01+00:00,Emanuel Wilson (SEA),Emanuel Wilson,00-0038797,RB,SEA,Plays this week,,36,9.8,9.8,9.8,9.5,39,33.0,1,9.8,10.79,11,,15.0,Low
+17,live,2026-12-30T03:47:01+00:00,Woody Marks (HOU),Woody Marks,00-0040583,RB,HOU,Plays this week,,37,9.8,9.8,9.8,9.8,36,37.0,1,9.8,8.44,14,,15.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kyren Williams (LA),Kyren Williams,00-0037840,RB,LA,Plays this week,,38,9.6,9.6,9.6,10.5,32,45.0,1,9.6,14.09,15,,13.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dylan Sampson (CLE),Dylan Sampson,00-0040162,RB,CLE,Plays this week,,39,9.5,9.5,9.5,9.6,38,39.0,1,9.5,8.82,10,,12.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Allgeier (ARI),Tyler Allgeier,00-0037263,RB,ARI,Plays this week,,40,9.1,9.1,9.1,8.2,42,38.0,1,9.1,10.31,15,,8.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyrone Tracy Jr. (NYG),Tyrone Tracy Jr.,00-0039384,RB,NYG,Plays this week,,41,8.8,8.8,8.8,10.3,33,49.0,1,8.8,5.4,10,,6.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jordan Mason (MIN),Jordan Mason,00-0037525,RB,MIN,Plays this week,,42,8.2,8.2,8.2,7.5,43,40.0,1,8.2,7.8,11,,3.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tank Bigsby (PHI),Tank Bigsby,00-0038555,RB,PHI,Plays this week,,43,7.5,7.5,7.5,7.4,44,42.0,1,7.5,4.66,7,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Rico Dowdle (PIT),Rico Dowdle,00-0036139,RB,PIT,Plays this week,,44,7.4,7.4,7.4,8.8,41,48.0,1,7.4,6.62,12,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brian Robinson (ATL),Brian Robinson,00-0037746,RB,ATL,Plays this week,,45,6.9,6.9,6.9,6.6,46,43.0,1,6.9,8.14,8,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,J.K. Dobbins (JAX),J.K. Dobbins,00-0036158,RB,JAX,Plays this week,,46,6.6,6.6,6.6,5.6,49,44.0,1,6.6,6.9,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Emmett Johnson (KC),Emmett Johnson,00-0041013,RB,KC,Plays this week,,47,6.2,6.2,6.2,6.2,47,47.0,1,6.2,10.23,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kaelon Black (SF),Kaelon Black,00-0041052,RB,SF,Plays this week,,48,6.0,6.0,6.0,5.4,50,46.0,1,6.0,5.51,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mike Washington Jr. (LV),Mike Washington Jr.,00-0040878,RB,LV,Plays this week,,49,5.6,5.6,5.6,6.0,48,52.0,1,5.6,4.22,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Seth McGowan (IND),Seth McGowan,00-0041125,RB,IND,Plays this week,,50,5.4,5.4,5.4,5.2,52,54.0,1,5.4,4.91,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jonathon Brooks (CAR),Jonathon Brooks,00-0039344,RB,CAR,Plays this week,,51,5.3,5.3,5.3,4.7,56,51.0,1,5.3,5.67,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Austin Ekeler (WAS),Austin Ekeler,00-0033699,RB,WAS,Plays this week,,52,5.2,5.2,5.2,5.0,53,57.0,1,5.2,5.3,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kaytron Allen (MIA),Kaytron Allen,00-0041096,RB,MIA,Plays this week,,53,5.0,5.0,5.0,4.0,59,55.0,1,5.0,2.5,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Raheim Sanders (CLE),Raheim Sanders,00-0040466,RB,CLE,Plays this week,,54,5.0,5.0,5.0,3.4,62,50.0,1,5.0,6.03,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Williams (TB),Josh Williams,00-0040429,RB,TB,Plays this week,,55,4.7,4.7,4.7,4.6,57,60.0,1,4.7,3.28,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ty Johnson (BUF),Ty Johnson,00-0035537,RB,BUF,Plays this week,,56,4.7,4.7,4.7,5.3,51,67.0,1,4.7,5.38,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Sione Vaki (DET),Sione Vaki,00-0039364,RB,DET,Plays this week,,57,4.6,4.6,4.6,3.7,60,59.0,1,4.6,4.0,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Alvin Kamara (NO),Alvin Kamara,00-0033906,RB,NO,Plays this week,,58,4.2,4.2,4.2,3.1,63,62.0,1,4.2,8.2,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Rachaad White (WAS),Rachaad White,00-0037256,RB,WAS,Plays this week,,59,4.0,4.0,4.0,3.6,61,65.0,1,4.0,6.61,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Will Shipley (PHI),Will Shipley,00-0039746,RB,PHI,Plays this week,,60,3.7,3.7,3.7,3.0,65,61.0,1,3.7,3.01,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Bam Knight (ARI),Bam Knight,00-0037157,RB,ARI,Plays this week,,61,3.6,3.6,3.6,1.6,73,53.0,1,3.6,3.75,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Brooks (GB),Chris Brooks,00-0038685,RB,GB,Plays this week,,62,3.4,3.4,3.4,4.7,55,74.0,1,3.4,4.41,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jaylen Wright (MIA),Jaylen Wright,00-0039874,RB,MIA,Plays this week,,63,3.1,3.1,3.1,2.0,70,58.0,1,3.1,2.44,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Corey Kiner (NE),Corey Kiner,00-0040556,RB,NE,Plays this week,,64,3.1,3.1,3.1,3.1,64,64.0,1,3.1,2.97,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Emari Demercado (HOU),Emari Demercado,00-0038705,RB,HOU,Plays this week,,65,3.0,3.0,3.0,6.9,45,88.0,1,3.0,2.44,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Goodson (DAL),Tyler Goodson,00-0037120,RB,DAL,Plays this week,,66,2.7,2.7,2.7,4.2,58,76.0,1,2.7,3.28,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Rodriguez Jr. (JAX),Chris Rodriguez Jr.,00-0038611,RB,JAX,Plays this week,,67,2.5,2.5,2.5,2.5,67,66.0,1,2.5,6.2,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kyle Monangai (CHI),Kyle Monangai,00-0040236,RB,CHI,Not projected this week,Out,68,2.3,2.3,2.3,0.0,104,32.0,0,,12.22,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ray Davis (BUF),Ray Davis,00-0039875,RB,BUF,Plays this week,,69,2.1,2.1,2.1,1.7,71,68.0,1,2.1,1.02,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Devin Singletary (NYG),Devin Singletary,00-0035250,RB,NYG,Plays this week,,70,2.0,2.0,2.0,2.1,69,72.0,1,2.0,4.84,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kimani Vidal (LAC),Kimani Vidal,00-0039391,RB,LAC,Plays this week,,71,1.7,1.7,1.7,2.7,66,77.0,1,1.7,5.12,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Keaton Mitchell (LAC),Keaton Mitchell,00-0038454,RB,LAC,Plays this week,,72,1.7,1.7,1.7,2.3,68,75.0,1,1.7,4.04,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kaleb Johnson (GB),Kaleb Johnson,00-0040142,RB,GB,Plays this week,,73,1.6,1.6,1.6,0.6,83,71.0,1,1.6,2.76,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,TreVeyon Henderson (NE),TreVeyon Henderson,00-0040734,RB,NE,IR / reserve,Out (Wk 16) · Illness,74,1.5,1.5,1.5,0.0,99,56.0,0,,5.63,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Roschon Johnson (CHI),Roschon Johnson,00-0039021,RB,CHI,Plays this week,,75,1.3,1.3,1.3,1.5,74,87.0,1,1.3,2.66,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nicholas Singleton (TEN),Nicholas Singleton,00-0040886,RB,TEN,Plays this week,,76,1.2,1.2,1.2,0.8,78,84.0,1,1.2,0.49,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ameer Abdullah (JAX),Ameer Abdullah,00-0032104,RB,JAX,Plays this week,,77,0.9,0.9,0.9,0.7,80,81.0,1,0.9,2.78,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Trevor Etienne (CAR),Trevor Etienne,00-0040644,RB,CAR,Plays this week,,78,0.8,0.8,0.8,0.5,88,79.0,1,0.8,1.15,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Bucky Irving (TB),Bucky Irving,00-0039361,RB,TB,Not projected this week,Out (Wk 16) · Ankle,79,0.8,0.8,0.8,0.0,101,63.0,0,,18.34,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jacob Saylors (DET),Jacob Saylors,00-0038896,RB,DET,Plays this week,,80,0.7,0.7,0.7,0.4,89,85.0,1,0.7,0.21,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,LeQuint Allen Jr. (JAX),LeQuint Allen Jr.,00-0040238,RB,JAX,Plays this week,,81,0.7,0.7,0.7,0.7,81,95.0,1,0.7,0.65,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kenny Gainwell (TB),Kenny Gainwell,00-0036919,RB,TB,IR / reserve,,82,0.7,0.7,0.7,0.0,100,69.0,0,,7.25,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tahj Brooks (CIN),Tahj Brooks,00-0040208,RB,CIN,Plays this week,,83,0.6,0.6,0.6,0.6,84,103.0,1,0.6,0.53,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Salvon Ahmed (CHI),Salvon Ahmed,00-0036020,RB,CHI,Not projected this week,,84,0.6,0.6,0.6,0.0,105,70.0,0,,3.5,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Isaiah Davis (NYJ),Isaiah Davis,00-0039798,RB,NYJ,Plays this week,,85,0.5,0.5,0.5,0.2,95,86.0,1,0.5,1.25,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jordan James (SF),Jordan James,00-0040177,RB,SF,Plays this week,,86,0.5,0.5,0.5,0.4,91,96.0,1,0.5,0.67,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,MarShawn Lloyd (GB),MarShawn Lloyd,00-0039811,RB,GB,Not projected this week,,87,0.5,0.5,0.5,0.0,102,83.0,0,,6.13,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,DJ Giddens (IND),DJ Giddens,00-0040179,RB,IND,Not projected this week,,88,0.5,0.5,0.5,0.0,107,78.0,0,,1.78,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Lan Larison (NE),Lan Larison,00-0040568,RB,NE,Plays this week,,89,0.4,0.4,0.4,1.3,75,,1,0.4,1.89,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,AJ Dillon (PHI),AJ Dillon,00-0036265,RB,PHI,Plays this week,,90,0.4,0.4,0.4,5.0,54,,1,0.4,2.83,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Khalil Herbert (ATL),Khalil Herbert,00-0036906,RB,ATL,Plays this week,,91,0.4,0.4,0.4,1.7,72,,1,0.4,2.77,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Isiah Pacheco (DET),Isiah Pacheco,00-0037197,RB,DET,Not projected this week,Questionable (Wk 16) · Ankle,92,0.4,0.4,0.4,0.0,106,80.0,0,,8.7,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,DeeJay Dallas (MIN),DeeJay Dallas,00-0036425,RB,MIN,Plays this week,,93,0.3,0.3,0.3,0.9,77,,1,0.3,1.2,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Velus Jones Jr. (SEA),Velus Jones Jr.,00-0037745,RB,SEA,Plays this week,,94,0.3,0.3,0.3,1.2,76,,1,0.3,0.89,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dylan Laube (LV),Dylan Laube,00-0039407,RB,LV,Plays this week,,95,0.2,0.2,0.2,0.5,85,,1,0.2,1.47,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ronnie Rivers (LA),Ronnie Rivers,00-0037557,RB,LA,Plays this week,,96,0.2,0.2,0.2,0.5,86,,1,0.2,1.64,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Badie (DEN),Tyler Badie,00-0037085,RB,DEN,Plays this week,,97,0.2,0.2,0.2,0.8,79,,1,0.2,2.04,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jam Miller (ATL),Jam Miller,00-0041129,RB,ATL,Plays this week,,98,0.2,0.2,0.2,0.7,82,,1,0.2,1.33,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jaydn Ott (KC),Jaydn Ott,00-0040959,RB,KC,Plays this week,,99,0.0,0.0,0.0,0.5,87,,1,0.0,0.44,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Julius Chestnut (TEN),Julius Chestnut,00-0037594,RB,TEN,Plays this week,,100,0.0,0.0,0.0,0.3,93,,1,0.0,0.0,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Craig Reynolds (TB),Craig Reynolds,00-0035567,RB,TB,Plays this week,,101,0.0,0.0,0.0,0.4,90,,1,0.0,0.2,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Anthony Tyus III (CAR),Anthony Tyus III,00-0040394,RB,CAR,Plays this week,,102,0.0,0.0,0.0,0.2,96,,1,0.0,0.69,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Evan Hull (ARI),Evan Hull,00-0038397,RB,ARI,Plays this week,,103,0.0,0.0,0.0,0.3,94,,1,0.0,0.52,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kene Nwangwu (NYJ),Kene Nwangwu,00-0036842,RB,NYJ,Plays this week,,104,0.0,0.0,0.0,0.2,97,,1,0.0,0.0,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Lew Nichols III (PIT),Lew Nichols III,00-0038409,RB,PIT,Plays this week,,105,0.0,0.0,0.0,0.2,98,,1,0.0,0.52,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Rasheen Ali (BAL),Rasheen Ali,00-0039796,RB,BAL,Plays this week,,106,0.0,0.0,0.0,0.4,92,,1,0.0,0.2,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Saquon Barkley (PHI),Saquon Barkley,00-0034844,RB,PHI,IR / reserve,Out (Wk 16) · Neck,107,0.0,0.0,0.0,0.0,103,,0,,9.2,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brock Bowers (LV),Brock Bowers,00-0039338,TE,LV,Plays this week,,1,17.9,17.9,17.9,17.9,1,1.0,1,17.9,17.94,11,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Trey McBride (ARI),Trey McBride,00-0037744,TE,ARI,Plays this week,,2,15.4,15.4,15.4,15.4,2,3.0,1,15.4,15.71,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Isaiah Likely (NYG),Isaiah Likely,00-0037838,TE,NYG,Plays this week,,3,13.9,13.9,13.9,13.9,3,4.0,1,13.9,15.33,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,George Kittle (SF),George Kittle,00-0033288,TE,SF,Plays this week,,4,13.3,13.3,13.3,12.3,5,2.0,1,13.3,13.59,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,Travis Kelce (KC),Travis Kelce,00-0030506,TE,KC,Plays this week,,5,12.3,12.3,12.3,13.3,4,7.0,1,12.3,12.89,15,,96.0,High
+17,live,2026-12-30T03:47:01+00:00,Harold Fannin Jr. (CLE),Harold Fannin Jr.,00-0040663,TE,CLE,Plays this week,,6,11.8,11.8,11.8,11.8,6,5.0,1,11.8,12.41,15,,93.0,High
+17,live,2026-12-30T03:47:01+00:00,T.J. Hockenson (MIN),T.J. Hockenson,00-0035229,TE,MIN,Plays this week,,7,11.4,11.4,11.4,11.4,7,6.0,1,11.4,11.49,14,,89.0,High
+17,live,2026-12-30T03:47:01+00:00,Tyler Warren (IND),Tyler Warren,00-0040128,TE,IND,Plays this week,,8,10.4,10.4,10.4,10.4,8,8.0,1,10.4,10.94,13,,77.0,High
+17,live,2026-12-30T03:47:01+00:00,Sam LaPorta (DET),Sam LaPorta,00-0039065,TE,DET,Plays this week,,9,9.8,9.8,9.8,9.6,10,9.0,1,9.8,9.48,15,,67.0,High
+17,live,2026-12-30T03:47:01+00:00,Colston Loveland (CHI),Colston Loveland,00-0040126,TE,CHI,Plays this week,,10,9.6,9.6,9.6,9.8,9,11.0,1,9.6,8.33,12,,64.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Dalton Kincaid (BUF),Dalton Kincaid,00-0038933,TE,BUF,Plays this week,,11,9.1,9.1,9.1,8.9,12,10.0,1,9.1,9.83,14,,54.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Kyle Pitts (ATL),Kyle Pitts,00-0036970,TE,ATL,Plays this week,,12,8.9,8.9,8.9,9.1,11,14.0,1,8.9,8.09,15,,50.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Juwan Johnson (NO),Juwan Johnson,00-0036040,TE,NO,Plays this week,,13,8.7,8.7,8.7,8.2,15,12.0,1,8.7,8.62,14,,46.0,Medium
+17,live,2026-12-30T03:47:01+00:00,AJ Barner (SEA),AJ Barner,00-0039793,TE,SEA,Plays this week,,14,8.3,8.3,8.3,8.7,13,18.0,1,8.3,7.35,15,,38.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Brenton Strange (JAX),Brenton Strange,00-0038935,TE,JAX,Plays this week,,15,8.2,8.2,8.2,8.1,16,15.0,1,8.2,7.67,14,,36.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Tommy Tremble (CAR),Tommy Tremble,00-0037005,TE,CAR,Plays this week,,16,8.1,8.1,8.1,7.5,19,13.0,1,8.1,8.04,15,,34.0,Low
+17,live,2026-12-30T03:47:01+00:00,Hunter Henry (NE),Hunter Henry,00-0033090,TE,NE,Plays this week,,17,7.9,7.9,7.9,7.8,18,16.0,1,7.9,8.69,15,,31.0,Low
+17,live,2026-12-30T03:47:01+00:00,Pat Freiermuth (PIT),Pat Freiermuth,00-0036894,TE,PIT,Plays this week,,18,7.8,7.8,7.8,8.3,14,22.0,1,7.8,9.43,14,,29.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cade Otton (TB),Cade Otton,00-0038129,TE,TB,Plays this week,,19,7.5,7.5,7.5,7.2,20,17.0,1,7.5,6.53,15,,24.0,Low
+17,live,2026-12-30T03:47:01+00:00,Colby Parkinson (LA),Colby Parkinson,00-0036244,TE,LA,Plays this week,,20,7.2,7.2,7.2,7.9,17,26.0,1,7.2,5.99,13,,20.0,Low
+17,live,2026-12-30T03:47:01+00:00,Gunnar Helm (TEN),Gunnar Helm,00-0040584,TE,TEN,Plays this week,,21,7.2,7.2,7.2,6.8,25,20.0,1,7.2,5.59,15,,20.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mike Gesicki (CIN),Mike Gesicki,00-0034829,TE,CIN,Plays this week,,22,7.1,7.1,7.1,6.9,24,23.0,1,7.1,7.54,15,,18.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dallas Goedert (PHI),Dallas Goedert,00-0034351,TE,PHI,Plays this week,,23,6.9,6.9,6.9,7.1,22,28.0,1,6.9,8.76,10,,16.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chig Okonkwo (WAS),Chig Okonkwo,00-0037809,TE,WAS,Plays this week,,24,6.9,6.9,6.9,6.2,29,19.0,1,6.9,6.35,13,,16.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mark Andrews (BAL),Mark Andrews,00-0034753,TE,BAL,Plays this week,,25,6.8,6.8,6.8,6.9,23,29.0,1,6.8,6.56,15,,15.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Higbee (LA),Tyler Higbee,00-0033110,TE,LA,Plays this week,,26,6.7,6.7,6.7,6.2,28,24.0,1,6.7,5.97,15,,14.0,Low
+17,live,2026-12-30T03:47:01+00:00,Greg Dulcich (MIA),Greg Dulcich,00-0037252,TE,MIA,Plays this week,,27,6.3,6.3,6.3,6.3,27,27.0,1,6.3,6.15,15,,10.0,Low
+17,live,2026-12-30T03:47:01+00:00,Eli Raridon (NE),Eli Raridon,00-0041395,TE,NE,Plays this week,,28,6.2,6.2,6.2,5.9,30,25.0,1,6.2,6.61,14,,9.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dalton Schultz (HOU),Dalton Schultz,00-0034383,TE,HOU,Plays this week,,29,6.2,6.2,6.2,6.7,26,32.0,1,6.2,7.29,15,,9.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brevyn Spann-Ford (DAL),Brevyn Spann-Ford,00-0039530,TE,DAL,Plays this week,,30,5.9,5.9,5.9,7.2,21,39.0,1,5.9,4.8,15,,7.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mason Taylor (NYJ),Mason Taylor,00-0040736,TE,NYJ,Plays this week,,31,5.7,5.7,5.7,5.6,32,31.0,1,5.7,7.06,13,,5.0,Low
+17,live,2026-12-30T03:47:01+00:00,David Njoku (LAC),David Njoku,00-0033885,TE,LAC,Plays this week,,32,5.6,5.6,5.6,5.4,33,34.0,1,5.6,4.99,9,,5.0,Low
+17,live,2026-12-30T03:47:01+00:00,Darnell Washington (PIT),Darnell Washington,00-0038558,TE,PIT,Plays this week,,33,5.4,5.4,5.4,4.6,37,30.0,1,5.4,5.67,15,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kenyon Sadiq (NYJ),Kenyon Sadiq,00-0041032,TE,NYJ,Plays this week,,34,5.2,5.2,5.2,5.2,34,35.0,1,5.2,6.08,15,,3.0,Low
+17,live,2026-12-30T03:47:01+00:00,Evan Engram (DEN),Evan Engram,00-0033881,TE,DEN,Plays this week,,35,5.0,5.0,5.0,5.0,35,36.0,1,5.0,4.54,15,,3.0,Low
+17,live,2026-12-30T03:47:01+00:00,Charlie Kolar (LAC),Charlie Kolar,00-0038046,TE,LAC,Plays this week,,36,4.6,4.6,4.6,4.3,38,37.0,1,4.6,4.35,13,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jonnu Smith (GB),Jonnu Smith,00-0033858,TE,GB,Plays this week,,37,4.6,4.6,4.6,5.7,31,42.0,1,4.6,1.94,14,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Sam Roush (CHI),Sam Roush,00-0041558,TE,CHI,Plays this week,,38,4.3,4.3,4.3,3.8,42,38.0,1,4.3,2.27,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Noah Fant (NO),Noah Fant,00-0035644,TE,NO,Plays this week,,39,4.2,4.2,4.2,3.9,40,45.0,1,4.2,4.55,14,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mitchell Evans (CAR),Mitchell Evans,00-0040187,TE,CAR,Plays this week,,40,3.9,3.9,3.9,3.9,41,49.0,1,3.9,4.31,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jack Endries (CIN),Jack Endries,00-0041116,TE,CIN,Plays this week,,41,3.9,3.9,3.9,3.0,47,41.0,1,3.9,2.97,11,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Noah Gray (KC),Noah Gray,00-0036637,TE,KC,Plays this week,,42,3.8,3.8,3.8,4.6,36,56.0,1,3.8,4.37,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Eli Stowers (PHI),Eli Stowers,00-0041483,TE,PHI,Plays this week,,43,3.7,3.7,3.7,2.3,53,40.0,1,3.7,2.6,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Max Klare (LA),Max Klare,00-0041510,TE,LA,Plays this week,,44,3.4,3.4,3.4,3.2,46,48.0,1,3.4,1.9,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dawson Knox (BUF),Dawson Knox,00-0035689,TE,BUF,Plays this week,,45,3.4,3.4,3.4,3.7,43,52.0,1,3.4,2.62,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Cuevas (BAL),Josh Cuevas,00-0040887,TE,BAL,Plays this week,,46,3.2,3.2,3.2,3.4,45,50.0,1,3.2,3.76,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Oronde Gadsden II (LAC),Oronde Gadsden II,00-0040189,TE,LAC,Plays this week,,47,3.0,3.0,3.0,2.8,49,46.0,1,3.0,4.06,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nate Boerkircher (JAX),Nate Boerkircher,00-0041503,TE,JAX,Plays this week,,48,2.9,2.9,2.9,2.5,51,47.0,1,2.9,3.13,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Oscar Delp (NO),Oscar Delp,00-0041041,TE,NO,Plays this week,,49,2.8,2.8,2.8,1.9,57,44.0,1,2.8,0.84,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ben Sinnott (WAS),Ben Sinnott,00-0039912,TE,WAS,Plays this week,,50,2.7,2.7,2.7,2.0,55,54.0,1,2.7,1.71,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Daniel Bellinger (TEN),Daniel Bellinger,00-0038115,TE,TEN,Plays this week,,51,2.5,2.5,2.5,2.1,54,60.0,1,2.5,2.31,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Will Kacmarek (MIA),Will Kacmarek,00-0041524,TE,MIA,Plays this week,,52,2.4,2.4,2.4,1.8,58,59.0,1,2.4,0.99,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Zach Ertz (PHI),Zach Ertz,00-0030061,TE,PHI,Plays this week,,53,2.3,2.3,2.3,1.2,68,51.0,1,2.3,1.82,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,John Bates (WAS),John Bates,00-0036628,TE,WAS,Plays this week,,54,2.1,2.1,2.1,1.3,66,58.0,1,2.1,1.01,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Theo Johnson (NYG),Theo Johnson,00-0039847,TE,NYG,Plays this week,,55,2.0,2.0,2.0,1.5,64,61.0,1,2.0,1.98,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ja'Tavion Sanders (CAR),Ja'Tavion Sanders,00-0039356,TE,CAR,Plays this week,,56,1.9,1.9,1.9,0.6,84,53.0,1,1.9,0.0,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Michael Mayer (LV),Michael Mayer,00-0039066,TE,LV,Not projected this week,Out,57,1.9,1.9,1.9,0.0,114,21.0,0,,8.2,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Marlin Klein (HOU),Marlin Klein,00-0041472,TE,HOU,Not projected this week,Out (Wk 16) · Concussion,58,1.8,1.8,1.8,0.0,112,43.0,0,,3.38,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Darren Waller (CAR),Darren Waller,00-0031610,TE,CAR,Not projected this week,Doubtful (Wk 16) · Knee,59,1.8,1.8,1.8,0.0,118,33.0,0,,8.58,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Drew Sample (CIN),Drew Sample,00-0035631,TE,CIN,Plays this week,,60,1.6,1.6,1.6,3.4,44,,1,1.6,2.73,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Matthew Hibner (BAL),Matthew Hibner,00-0040879,TE,BAL,Plays this week,,61,1.6,1.6,1.6,4.2,39,,1,1.6,3.05,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ian Thomas (LV),Ian Thomas,00-0034365,TE,LV,Plays this week,,62,1.5,1.5,1.5,2.9,48,,1,1.5,3.07,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Adam Trautman (DEN),Adam Trautman,00-0036422,TE,DEN,Plays this week,,63,1.5,1.5,1.5,2.7,50,,1,1.5,2.43,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Elijah Higgins (ARI),Elijah Higgins,00-0039041,TE,ARI,Plays this week,,64,1.5,1.5,1.5,2.4,52,,1,1.5,2.99,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mark Redman (GB),Mark Redman,00-0040598,TE,GB,Plays this week,,65,1.4,1.4,1.4,1.9,56,,1,1.4,0.44,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brock Wright (DET),Brock Wright,00-0036754,TE,DET,Plays this week,,66,1.3,1.3,1.3,1.6,60,,1,1.3,1.33,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Austin Hooper (ATL),Austin Hooper,00-0032392,TE,ATL,Plays this week,,67,1.3,1.3,1.3,1.8,59,,1,1.3,1.96,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Eric Saubert (SEA),Eric Saubert,00-0033576,TE,SEA,Plays this week,,68,1.2,1.2,1.2,1.6,61,,1,1.2,0.95,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Foster Moreau (HOU),Foster Moreau,00-0034981,TE,HOU,Plays this week,,69,1.1,1.1,1.1,1.5,62,,1,1.1,3.11,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nate Adkins (DEN),Nate Adkins,00-0038783,TE,DEN,Plays this week,,70,1.1,1.1,1.1,1.5,63,,1,1.1,2.33,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ben Yurosek (MIN),Ben Yurosek,00-0040509,TE,MIN,Plays this week,,71,1.0,1.0,1.0,1.4,65,,1,1.0,1.65,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Charlie Woerner (ATL),Charlie Woerner,00-0036429,TE,ATL,Plays this week,,72,1.0,1.0,1.0,1.3,67,,1,1.0,1.32,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jeremy Ruckert (NYJ),Jeremy Ruckert,00-0037805,TE,NYJ,Plays this week,,73,0.9,0.9,0.9,1.0,71,,1,0.9,1.79,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Luke Farrell (SF),Luke Farrell,00-0036887,TE,SF,Plays this week,,74,0.9,0.9,0.9,1.1,69,,1,0.9,1.29,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,James Mitchell (DAL),James Mitchell,00-0037282,TE,DAL,Plays this week,,75,0.9,0.9,0.9,1.0,72,,1,0.9,0.91,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Blake Whiteheart (CLE),Blake Whiteheart,00-0038710,TE,CLE,Plays this week,,76,0.9,0.9,0.9,1.1,70,,1,0.9,1.09,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Carter Runyon (LV),Carter Runyon,00-0040488,TE,LV,Plays this week,,77,0.8,0.8,0.8,0.9,73,,1,0.8,0.32,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tanner Koziol (JAX),Tanner Koziol,00-0041084,TE,JAX,Plays this week,,78,0.8,0.8,0.8,0.9,74,,1,0.8,0.84,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Bauer Sharp (TB),Bauer Sharp,00-0041094,TE,TB,Plays this week,,79,0.8,0.8,0.8,0.9,75,,1,0.8,1.29,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Andrew Ogletree (IND),Andrew Ogletree,00-0037292,TE,IND,Plays this week,,80,0.7,0.7,0.7,0.8,77,,1,0.7,0.44,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jackson Hawes (BUF),Jackson Hawes,00-0040194,TE,BUF,Plays this week,,81,0.7,0.7,0.7,0.9,76,,1,0.7,0.23,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nick Kallerup (SEA),Nick Kallerup,00-0040058,TE,SEA,Plays this week,,82,0.6,0.6,0.6,0.7,80,,1,0.6,0.14,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Luke Schoonmaker (DAL),Luke Schoonmaker,00-0038547,TE,DAL,Plays this week,,83,0.6,0.6,0.6,0.8,78,,1,0.6,1.18,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cam Grandy (CIN),Cam Grandy,00-0039631,TE,CIN,Plays this week,,84,0.6,0.6,0.6,0.8,79,,1,0.6,0.01,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Hunter Long (ARI),Hunter Long,00-0037004,TE,ARI,Plays this week,,85,0.6,0.6,0.6,0.7,81,,1,0.6,0.93,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jake Briningstool (KC),Jake Briningstool,00-0040081,TE,KC,Plays this week,,86,0.5,0.5,0.5,0.6,82,,1,0.5,0.52,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyler Conklin (DET),Tyler Conklin,00-0034270,TE,DET,Plays this week,,87,0.5,0.5,0.5,0.6,83,,1,0.5,0.95,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Carsen Ryan (CLE),Carsen Ryan,00-0041131,TE,CLE,Plays this week,,88,0.4,0.4,0.4,0.6,85,,1,0.4,0.5,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cameron Latu (NE),Cameron Latu,00-0038564,TE,NE,Plays this week,,89,0.3,0.3,0.3,0.3,89,,1,0.3,0.0,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cade Stover (HOU),Cade Stover,00-0039359,TE,HOU,Plays this week,,90,0.3,0.3,0.3,0.3,90,,1,0.3,0.55,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Quintin Morris (JAX),Quintin Morris,00-0036590,TE,JAX,Plays this week,,91,0.3,0.3,0.3,0.3,91,,1,0.3,0.11,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Pharaoh Brown (IND),Pharaoh Brown,00-0033439,TE,IND,Plays this week,,92,0.3,0.3,0.3,0.3,92,,1,0.3,0.21,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Payne Durham (TB),Payne Durham,00-0039050,TE,TB,Plays this week,,93,0.3,0.3,0.3,0.5,86,,1,0.3,0.31,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Robert Tonyan (PIT),Robert Tonyan,00-0033757,TE,PIT,Plays this week,,94,0.3,0.3,0.3,0.5,87,,1,0.3,0.29,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Qadir Ismail (CHI),Qadir Ismail,00-0039843,TE,CHI,Plays this week,,95,0.3,0.3,0.3,0.4,88,,1,0.3,0.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Devin Culp (MIN),Devin Culp,00-0039754,TE,MIN,Plays this week,,96,0.2,0.2,0.2,0.2,96,,1,0.2,0.0,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brevin Jordan (HOU),Brevin Jordan,00-0036556,TE,HOU,Plays this week,,97,0.2,0.2,0.2,0.2,97,,1,0.2,0.46,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tanner Arkin (GB),Tanner Arkin,00-0041314,TE,GB,Plays this week,,98,0.2,0.2,0.2,0.2,98,,1,0.2,0.0,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Harrison Bryant (IND),Harrison Bryant,00-0036232,TE,IND,Plays this week,,99,0.2,0.2,0.2,0.2,99,,1,0.2,0.0,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Colson Yankoff (WAS),Colson Yankoff,00-0039686,TE,WAS,Plays this week,,100,0.2,0.2,0.2,0.3,93,,1,0.2,0.4,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Grant Calcaterra (PHI),Grant Calcaterra,00-0037086,TE,PHI,Plays this week,,101,0.2,0.2,0.2,0.2,100,,1,0.2,0.27,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Thomas Fidone II (NYG),Thomas Fidone II,00-0040225,TE,NYG,Plays this week,,102,0.2,0.2,0.2,0.2,101,,1,0.2,0.95,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Hayden Large (CHI),Hayden Large,00-0041170,TE,CHI,Plays this week,,103,0.2,0.2,0.2,0.3,94,,1,0.2,2.6,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Manhertz (NYG),Chris Manhertz,00-0031484,TE,NYG,Plays this week,,104,0.2,0.2,0.2,0.2,102,,1,0.2,0.16,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brayden Willis (SF),Brayden Willis,00-0038643,TE,SF,Plays this week,,105,0.2,0.2,0.2,0.2,103,,1,0.2,0.0,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nick Vannett (BAL),Nick Vannett,00-0032394,TE,BAL,Plays this week,,106,0.2,0.2,0.2,0.3,95,,1,0.2,0.0,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Johnny Mundt (PHI),Johnny Mundt,00-0033246,TE,PHI,Plays this week,,107,0.1,0.1,0.1,0.2,104,,1,0.1,0.58,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Zaire Mitchell-Paden (CLE),Zaire Mitchell-Paden,00-0037340,TE,CLE,Plays this week,,108,0.1,0.1,0.1,0.2,105,,1,0.1,0.0,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ko Kieft (TB),Ko Kieft,00-0037311,TE,TB,Plays this week,,109,0.0,0.0,0.0,0.1,107,,1,0.0,0.0,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jack Stoll (LA),Jack Stoll,00-0036741,TE,LA,Plays this week,,110,0.0,0.0,0.0,0.1,108,,1,0.0,0.0,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nick Muse (ATL),Nick Muse,00-0037317,TE,ATL,Plays this week,,111,0.0,0.0,0.0,0.2,106,,1,0.0,0.59,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Stephen Carlson (CHI),Stephen Carlson,00-0035039,TE,CHI,IR / reserve,,112,0.0,0.0,0.0,0.0,109,,0,,1.33,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tucker Kraft (GB),Tucker Kraft,00-0038996,TE,GB,IR / reserve,,113,0.0,0.0,0.0,0.0,110,,0,,8.39,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Keleki Latu (BUF),Keleki Latu,00-0040363,TE,BUF,Not projected this week,Out (Wk 16) · Thumb,114,0.0,0.0,0.0,0.0,111,,0,,1.04,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Gavin Bartholomew (MIN),Gavin Bartholomew,00-0040215,TE,MIN,IR / reserve,,115,0.0,0.0,0.0,0.0,113,,0,,2.5,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jake Ferguson (DAL),Jake Ferguson,00-0038041,TE,DAL,IR / reserve,,116,0.0,0.0,0.0,0.0,115,,0,,6.07,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Teagan Quitoriano (ARI),Teagan Quitoriano,00-0037277,TE,ARI,IR / reserve,,117,0.0,0.0,0.0,0.0,116,,0,,2.16,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,David Martin-Robinson (TEN),David Martin-Robinson,00-0039648,TE,TEN,Not projected this week,Out,118,0.0,0.0,0.0,0.0,117,,0,,0.0,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kylen Granson (TEN),Kylen Granson,00-0036876,TE,TEN,Not projected this week,,119,0.0,0.0,0.0,0.0,119,,0,,0.0,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jaxon Smith-Njigba (SEA),Jaxon Smith-Njigba,00-0038543,WR,SEA,Plays this week,,1,23.0,23.0,23.0,23.0,1,1.0,1,23.0,25.46,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Ja'Marr Chase (CIN),Ja'Marr Chase,00-0036900,WR,CIN,Plays this week,,2,20.8,20.8,20.8,20.8,2,2.0,1,20.8,19.31,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Justin Jefferson (MIN),Justin Jefferson,00-0036322,WR,MIN,Plays this week,,3,19.4,19.4,19.4,17.7,5,4.0,1,19.4,16.3,14,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,CeeDee Lamb (DAL),CeeDee Lamb,00-0036358,WR,DAL,Plays this week,,4,18.5,18.5,18.5,19.4,3,8.0,1,18.5,20.59,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Amon-Ra St. Brown (DET),Amon-Ra St. Brown,00-0036963,WR,DET,Plays this week,,5,17.7,17.7,17.7,18.5,4,10.0,1,17.7,18.59,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,George Pickens (DAL),George Pickens,00-0037247,WR,DAL,Plays this week,,6,16.6,16.6,16.6,16.1,7,7.0,1,16.6,16.71,14,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Chris Olave (NO),Chris Olave,00-0037239,WR,NO,Plays this week,,7,16.1,16.1,16.1,15.2,10,6.0,1,16.1,16.82,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Matthew Golden (GB),Matthew Golden,00-0040667,WR,GB,Plays this week,,8,15.7,15.7,15.7,15.0,11,5.0,1,15.7,17.11,15,,100.0,High
+17,live,2026-12-30T03:47:01+00:00,Malik Nabers (NYG),Malik Nabers,00-0039337,WR,NYG,Plays this week,,9,15.5,15.5,15.5,16.6,6,12.0,1,15.5,14.25,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,Tee Higgins (CIN),Tee Higgins,00-0036410,WR,CIN,Plays this week,,10,15.2,15.2,15.2,15.5,9,9.0,1,15.2,16.94,13,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,Christian Watson (GB),Christian Watson,00-0038124,WR,GB,Plays this week,,11,15.0,15.0,15.0,14.3,15,3.0,1,15.0,17.66,15,,99.0,High
+17,live,2026-12-30T03:47:01+00:00,Zay Flowers (BAL),Zay Flowers,00-0039064,WR,BAL,Plays this week,,12,14.7,14.7,14.7,15.7,8,11.0,1,14.7,15.53,14,,98.0,High
+17,live,2026-12-30T03:47:01+00:00,Tetairoa McMillan (CAR),Tetairoa McMillan,00-0040124,WR,CAR,Plays this week,,13,14.5,14.5,14.5,14.7,12,13.0,1,14.5,17.34,15,,98.0,High
+17,live,2026-12-30T03:47:01+00:00,Drake London (ATL),Drake London,00-0037238,WR,ATL,Plays this week,,14,14.4,14.4,14.4,14.5,13,15.0,1,14.4,14.62,14,,97.0,High
+17,live,2026-12-30T03:47:01+00:00,Parker Washington (JAX),Parker Washington,00-0038606,WR,JAX,Plays this week,,15,14.3,14.3,14.3,14.4,14,14.0,1,14.3,13.82,12,,97.0,High
+17,live,2026-12-30T03:47:01+00:00,DJ Moore (BUF),DJ Moore,00-0034827,WR,BUF,Plays this week,,16,14.1,14.1,14.1,14.1,16,19.0,1,14.1,13.56,13,,96.0,High
+17,live,2026-12-30T03:47:01+00:00,Carnell Tate (TEN),Carnell Tate,00-0041438,WR,TEN,Plays this week,,17,13.9,13.9,13.9,13.9,17,20.0,1,13.9,14.35,12,,96.0,High
+17,live,2026-12-30T03:47:01+00:00,Nico Collins (HOU),Nico Collins,00-0036554,WR,HOU,Plays this week,,18,13.7,13.7,13.7,12.8,22,16.0,1,13.7,13.83,13,,95.0,High
+17,live,2026-12-30T03:47:01+00:00,Jameson Williams (DET),Jameson Williams,00-0037240,WR,DET,Plays this week,,19,13.5,13.5,13.5,13.5,19,21.0,1,13.5,14.18,15,,93.0,High
+17,live,2026-12-30T03:47:01+00:00,DeVonta Smith (PHI),DeVonta Smith,00-0036912,WR,PHI,Plays this week,,20,13.3,13.3,13.3,13.7,18,23.0,1,13.3,16.44,10,,92.0,High
+17,live,2026-12-30T03:47:01+00:00,Garrett Wilson (NYJ),Garrett Wilson,00-0037740,WR,NYJ,Plays this week,,21,13.0,13.0,13.0,12.4,24,17.0,1,13.0,14.32,14,,89.0,High
+17,live,2026-12-30T03:47:01+00:00,Pat Bryant (DEN),Pat Bryant,00-0040134,WR,DEN,Plays this week,,22,12.8,12.8,12.8,12.2,26,18.0,1,12.8,14.53,11,,87.0,High
+17,live,2026-12-30T03:47:01+00:00,Khalil Shakir (BUF),Khalil Shakir,00-0037261,WR,BUF,Plays this week,,23,12.6,12.6,12.6,13.0,21,24.0,1,12.6,12.99,15,,85.0,High
+17,live,2026-12-30T03:47:01+00:00,Luther Burden III (CHI),Luther Burden III,00-0040735,WR,CHI,Plays this week,,24,12.4,12.4,12.4,12.3,25,22.0,1,12.4,13.07,15,,83.0,High
+17,live,2026-12-30T03:47:01+00:00,Rome Odunze (CHI),Rome Odunze,00-0039919,WR,CHI,Plays this week,,25,12.3,12.3,12.3,12.6,23,25.0,1,12.3,12.6,15,,82.0,High
+17,live,2026-12-30T03:47:01+00:00,Ladd McConkey (LAC),Ladd McConkey,00-0039915,WR,LAC,Plays this week,,26,12.2,12.2,12.2,11.7,29,27.0,1,12.2,10.65,12,,80.0,High
+17,live,2026-12-30T03:47:01+00:00,Mike Evans (SF),Mike Evans,00-0031408,WR,SF,Plays this week,,27,12.0,12.0,12.0,13.3,20,41.0,1,12.0,13.24,11,,77.0,High
+17,live,2026-12-30T03:47:01+00:00,Harrison Wallace III (ARI),Harrison Wallace III,00-0041368,WR,ARI,Plays this week,,28,11.9,11.9,11.9,12.0,27,34.0,1,11.9,9.61,7,,76.0,High
+17,live,2026-12-30T03:47:01+00:00,DK Metcalf (PIT),DK Metcalf,00-0035640,WR,PIT,Plays this week,,29,11.7,11.7,11.7,11.5,30,31.0,1,11.7,10.03,15,,73.0,High
+17,live,2026-12-30T03:47:01+00:00,KC Concepcion (CLE),KC Concepcion,00-0041547,WR,CLE,Plays this week,,30,11.5,11.5,11.5,10.8,35,26.0,1,11.5,10.45,15,,69.0,High
+17,live,2026-12-30T03:47:01+00:00,Rashee Rice (KC),Rashee Rice,00-0039067,WR,KC,Plays this week,,31,11.3,11.3,11.3,11.9,28,38.0,1,11.3,10.12,13,,66.0,High
+17,live,2026-12-30T03:47:01+00:00,Denzel Boston (CLE),Denzel Boston,00-0041037,WR,CLE,Plays this week,,32,11.3,11.3,11.3,10.4,37,29.0,1,11.3,9.49,14,,66.0,High
+17,live,2026-12-30T03:47:01+00:00,Jakobi Meyers (JAX),Jakobi Meyers,00-0034960,WR,JAX,Plays this week,,33,11.2,11.2,11.2,10.2,38,28.0,1,11.2,10.88,15,,64.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Antonio Williams (WAS),Antonio Williams,00-0041040,WR,WAS,Plays this week,,34,11.0,11.0,11.0,11.3,31,36.0,1,11.0,10.53,13,,60.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Jalen Coker (CAR),Jalen Coker,00-0039491,WR,CAR,Plays this week,,35,10.8,10.8,10.8,11.2,33,35.0,1,10.8,11.7,14,,56.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Konata Mumpfield (LA),Konata Mumpfield,00-0040590,WR,LA,Plays this week,,36,10.5,10.5,10.5,11.3,32,37.0,1,10.5,6.76,15,,50.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Caleb Douglas (MIA),Caleb Douglas,00-0041523,WR,MIA,Plays this week,,37,10.4,10.4,10.4,10.5,36,33.0,1,10.4,11.38,12,,48.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Stefon Diggs (WAS),Stefon Diggs,00-0031588,WR,WAS,Plays this week,,38,10.2,10.2,10.2,9.9,40,32.0,1,10.2,11.54,14,,44.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Deebo Samuel Sr. (SF),Deebo Samuel Sr.,00-0035719,WR,SF,Plays this week,,39,10.0,10.0,10.0,11.0,34,47.0,1,10.0,13.46,10,,40.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Emeka Egbuka (TB),Emeka Egbuka,00-0040129,WR,TB,Plays this week,,40,9.9,9.9,9.9,9.7,41,40.0,1,9.9,11.45,13,,38.0,Medium
+17,live,2026-12-30T03:47:01+00:00,Keenan Allen (SF),Keenan Allen,00-0030279,WR,SF,Plays this week,,41,9.7,9.7,9.7,8.1,52,30.0,1,9.7,9.95,15,,34.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jordyn Tyson (NO),Jordyn Tyson,00-0041029,WR,NO,Plays this week,,42,9.6,9.6,9.6,9.6,42,42.0,1,9.6,9.07,8,,33.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jaylen Waddle (DEN),Jaylen Waddle,00-0036613,WR,DEN,Plays this week,,43,9.5,9.5,9.5,9.5,43,44.0,1,9.5,9.47,15,,31.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Downs (KC),Josh Downs,00-0038997,WR,KC,Plays this week,,44,9.3,9.3,9.3,8.8,48,39.0,1,9.3,8.17,16,,27.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jordan Addison (MIN),Jordan Addison,00-0038994,WR,MIN,Plays this week,,45,9.2,9.2,9.2,10.0,39,50.0,1,9.2,9.16,11,,26.0,Low
+17,live,2026-12-30T03:47:01+00:00,Quentin Johnston (LAC),Quentin Johnston,00-0038544,WR,LAC,Plays this week,,46,9.1,9.1,9.1,9.0,47,45.0,1,9.1,7.76,14,,24.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ted Hurst III (TB),Ted Hurst III,00-0041048,WR,TB,Plays this week,,47,9.0,9.0,9.0,8.4,50,43.0,1,9.0,7.28,15,,23.0,Low
+17,live,2026-12-30T03:47:01+00:00,Marvin Harrison Jr. (HOU),Marvin Harrison Jr.,00-0039849,WR,HOU,Plays this week,,48,8.8,8.8,8.8,7.9,53,46.0,1,8.8,8.82,12,,20.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ja'Kobi Lane (BAL),Ja'Kobi Lane,00-0040870,WR,BAL,Plays this week,,49,8.6,8.6,8.6,9.3,44,56.0,1,8.6,5.55,11,,17.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tre Tucker (LV),Tre Tucker,00-0038563,WR,LV,Plays this week,,50,8.4,8.4,8.4,9.2,45,58.0,1,8.4,10.17,15,,15.0,Low
+17,live,2026-12-30T03:47:01+00:00,Makai Lemon (PHI),Makai Lemon,00-0040867,WR,PHI,Plays this week,,51,8.3,8.3,8.3,8.3,51,53.0,1,8.3,8.18,15,,14.0,Low
+17,live,2026-12-30T03:47:01+00:00,Elic Ayomanor (TEN),Elic Ayomanor,00-0040170,WR,TEN,Plays this week,,52,8.1,8.1,8.1,7.4,58,48.0,1,8.1,7.6,15,,12.0,Low
+17,live,2026-12-30T03:47:01+00:00,Germie Bernard (PIT),Germie Bernard,00-0041489,WR,PIT,Plays this week,,53,7.9,7.9,7.9,8.6,49,59.0,1,7.9,7.36,15,,10.0,Low
+17,live,2026-12-30T03:47:01+00:00,Malachi Fields (NYG),Malachi Fields,00-0041042,WR,NYG,Plays this week,,54,7.7,7.7,7.7,7.5,55,54.0,1,7.7,6.62,15,,8.0,Low
+17,live,2026-12-30T03:47:01+00:00,Xavier Hutchinson (HOU),Xavier Hutchinson,00-0038618,WR,HOU,Plays this week,,55,7.5,7.5,7.5,6.9,64,49.0,1,7.5,8.43,15,,7.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ryan Flournoy (DAL),Ryan Flournoy,00-0039410,WR,DAL,Plays this week,,56,7.5,7.5,7.5,7.3,59,52.0,1,7.5,8.03,15,,7.0,Low
+17,live,2026-12-30T03:47:01+00:00,Savion Williams (GB),Savion Williams,00-0040009,WR,GB,Plays this week,,57,7.4,7.4,7.4,7.7,54,64.0,1,7.4,8.61,10,,6.0,Low
+17,live,2026-12-30T03:47:01+00:00,Romeo Doubs (NE),Romeo Doubs,00-0037816,WR,NE,Plays this week,,58,7.4,7.4,7.4,7.5,56,60.0,1,7.4,7.88,10,,6.0,Low
+17,live,2026-12-30T03:47:01+00:00,Omar Cooper Jr. (NYJ),Omar Cooper Jr.,00-0041511,WR,NYJ,Plays this week,,59,7.3,7.3,7.3,7.0,63,55.0,1,7.3,9.57,9,,5.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mack Hollins (NE),Mack Hollins,00-0033555,WR,NE,Plays this week,,60,7.2,7.2,7.2,7.2,60,67.0,1,7.2,8.3,11,,5.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tank Dell (HOU),Tank Dell,00-0038977,WR,HOU,Plays this week,,61,7.1,7.1,7.1,6.9,65,62.0,1,7.1,8.94,8,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,DeMario Douglas (NE),DeMario Douglas,00-0038621,WR,NE,Plays this week,,62,7.0,7.0,7.0,6.6,67,61.0,1,7.0,8.55,15,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,Devaughn Vele (NO),Devaughn Vele,00-0039424,WR,NO,Plays this week,,63,7.0,7.0,7.0,7.0,62,66.0,1,7.0,9.39,15,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,Adonai Mitchell (NYJ),Adonai Mitchell,00-0039890,WR,NYJ,Plays this week,,64,6.9,6.9,6.9,5.9,72,57.0,1,6.9,8.35,11,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,Reggie Virgil (ARI),Reggie Virgil,00-0041070,WR,ARI,Plays this week,,65,6.9,6.9,6.9,9.1,46,83.0,1,6.9,5.2,11,,4.0,Low
+17,live,2026-12-30T03:47:01+00:00,Xavier Restrepo (TEN),Xavier Restrepo,00-0040522,WR,TEN,Plays this week,,66,6.8,6.8,6.8,7.1,61,70.0,1,6.8,6.09,8,,3.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jahan Dotson (ATL),Jahan Dotson,00-0037741,WR,ATL,Plays this week,,67,6.6,6.6,6.6,7.4,57,75.0,1,6.6,8.08,13,,3.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Bell (MIA),Chris Bell,00-0041525,WR,MIA,Plays this week,,68,6.4,6.4,6.4,6.4,68,68.0,1,6.4,4.85,14,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cooper Kupp (SEA),Cooper Kupp,00-0033908,WR,SEA,Plays this week,,69,6.3,6.3,6.3,6.8,66,77.0,1,6.3,7.35,15,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Anthony Gould (IND),Anthony Gould,00-0039816,WR,IND,Plays this week,,70,6.2,6.2,6.2,5.8,74,69.0,1,6.2,4.0,12,,2.0,Low
+17,live,2026-12-30T03:47:01+00:00,Josh Cameron (JAX),Josh Cameron,00-0041100,WR,JAX,Plays this week,,71,6.1,6.1,6.1,4.7,82,63.0,1,6.1,5.67,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kalif Raymond (CHI),Kalif Raymond,00-0032464,WR,CHI,Plays this week,,72,5.9,5.9,5.9,6.1,71,79.0,1,5.9,7.11,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Keon Coleman (BUF),Keon Coleman,00-0039901,WR,BUF,Plays this week,,73,5.9,5.9,5.9,6.3,69,81.0,1,5.9,6.66,14,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Xavier Worthy (KC),Xavier Worthy,00-0039894,WR,KC,Plays this week,,74,5.8,5.8,5.8,5.1,79,71.0,1,5.8,5.97,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Godwin Jr. (TB),Chris Godwin Jr.,00-0033921,WR,TB,Plays this week,,75,5.7,5.7,5.7,5.7,75,76.0,1,5.7,6.09,14,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Courtland Sutton (DEN),Courtland Sutton,00-0034348,WR,DEN,Plays this week,,76,5.7,5.7,5.7,4.3,86,74.0,1,5.7,5.06,15,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Treylon Burks (WAS),Treylon Burks,00-0037742,WR,WAS,Plays this week,,77,5.5,5.5,5.5,5.5,77,84.0,1,5.5,6.9,12,,1.0,Low
+17,live,2026-12-30T03:47:01+00:00,Laquon Treadwell (IND),Laquon Treadwell,00-0032951,WR,IND,Plays this week,,78,5.3,5.3,5.3,5.9,73,90.0,1,5.3,4.61,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jerry Jeudy (CLE),Jerry Jeudy,00-0036407,WR,CLE,Plays this week,,79,5.1,5.1,5.1,4.5,84,78.0,1,5.1,5.57,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Zachariah Branch (ATL),Zachariah Branch,00-0041044,WR,ATL,Plays this week,,80,5.0,5.0,5.0,6.2,70,95.0,1,5.0,4.47,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jack Bech (LV),Jack Bech,00-0040729,WR,LV,Plays this week,,81,4.9,4.9,4.9,5.0,80,86.0,1,4.9,5.22,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cyrus Allen (KC),Cyrus Allen,00-0040890,WR,KC,Plays this week,,82,4.7,4.7,4.7,4.3,85,80.0,1,4.7,3.51,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kevin Coleman Jr. (MIA),Kevin Coleman Jr.,00-0041529,WR,MIA,Plays this week,,83,4.6,4.6,4.6,5.3,78,94.0,1,4.6,4.16,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Rashid Shaheed (SEA),Rashid Shaheed,00-0037545,WR,SEA,Plays this week,,84,4.5,4.5,4.5,5.7,76,97.0,1,4.5,4.44,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brian Thomas Jr. (JAX),Brian Thomas Jr.,00-0039893,WR,JAX,Plays this week,,85,4.3,4.3,4.3,4.6,83,93.0,1,4.3,3.71,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jordan Watkins (SF),Jordan Watkins,00-0040172,WR,SF,Plays this week,,86,4.3,4.3,4.3,2.8,101,73.0,1,4.3,4.71,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Isaac TeSlaa (DET),Isaac TeSlaa,00-0040669,WR,DET,Plays this week,,87,4.1,4.1,4.1,4.0,88,89.0,1,4.1,3.95,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Calvin Ridley (TEN),Calvin Ridley,00-0034837,WR,TEN,Plays this week,,88,4.0,4.0,4.0,4.9,81,98.0,1,4.0,3.79,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Michael Pittman (PIT),Michael Pittman,00-0036252,WR,PIT,Plays this week,,89,4.0,4.0,4.0,3.1,98,82.0,1,4.0,3.31,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Simi Fehoko (ARI),Simi Fehoko,00-0036646,WR,ARI,Plays this week,,90,3.9,3.9,3.9,4.0,89,99.0,1,3.9,2.1,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen Nailor (LV),Jalen Nailor,00-0037291,WR,LV,Plays this week,,91,3.8,3.8,3.8,4.1,87,106.0,1,3.8,2.78,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen McMillan (TB),Jalen McMillan,00-0039855,WR,TB,Plays this week,,92,3.7,3.7,3.7,3.2,96,96.0,1,3.7,2.62,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ashton Dulin (IND),Ashton Dulin,00-0035021,WR,IND,Plays this week,,93,3.6,3.6,3.6,3.8,91,105.0,1,3.6,3.5,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,CJ Daniels (LA),CJ Daniels,00-0041399,WR,LA,Plays this week,,94,3.5,3.5,3.5,3.6,93,107.0,1,3.5,1.08,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Andrei Iosivas (CIN),Andrei Iosivas,00-0038619,WR,CIN,Plays this week,,95,3.5,3.5,3.5,3.9,90,109.0,1,3.5,3.1,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kayshon Boutte (HOU),Kayshon Boutte,00-0038608,WR,HOU,Plays this week,,96,3.2,3.2,3.2,2.1,113,87.0,1,3.2,6.81,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Demarcus Robinson (SF),Demarcus Robinson,00-0032775,WR,SF,Plays this week,,97,3.2,3.2,3.2,2.4,109,91.0,1,3.2,4.4,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dohnte Meyers (CIN),Dohnte Meyers,00-0040785,WR,CIN,Plays this week,,98,3.1,3.1,3.1,3.0,99,103.0,1,3.1,4.26,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tutu Atwell (LA),Tutu Atwell,00-0036849,WR,LA,Plays this week,,99,3.0,3.0,3.0,3.5,95,111.0,1,3.0,2.78,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Myles Price (MIN),Myles Price,00-0040506,WR,MIN,Plays this week,,100,2.9,2.9,2.9,3.5,94,115.0,1,2.9,3.89,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kyle Williams (NE),Kyle Williams,00-0040131,WR,NE,Plays this week,,101,2.8,2.8,2.8,2.2,111,100.0,1,2.8,2.95,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Troy Franklin (DEN),Troy Franklin,00-0039868,WR,DEN,Plays this week,,102,2.8,2.8,2.8,2.9,100,110.0,1,2.8,3.2,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Marvin Mims Jr. (DEN),Marvin Mims Jr.,00-0038976,WR,DEN,Plays this week,,103,2.7,2.7,2.7,2.8,102,113.0,1,2.7,2.85,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Davante Adams (LA),Davante Adams,00-0031381,WR,LA,IR / reserve,Out (Wk 16) · Hamstring,104,2.6,2.6,2.6,0.0,161,51.0,0,,17.0,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Efton Chism III (NE),Efton Chism III,00-0040563,WR,NE,Plays this week,,105,2.5,2.5,2.5,1.4,122,102.0,1,2.5,3.72,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tez Johnson (TB),Tez Johnson,00-0040237,WR,TB,Plays this week,,106,2.5,2.5,2.5,2.5,105,118.0,1,2.5,3.92,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Max Hurleman (PIT),Max Hurleman,00-0040618,WR,PIT,Plays this week,,107,2.5,2.5,2.5,2.5,106,122.0,1,2.5,4.93,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Zavion Thomas (CHI),Zavion Thomas,00-0041051,WR,CHI,Plays this week,,108,2.4,2.4,2.4,2.5,107,133.0,1,2.4,2.69,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,De'Zhaun Stribling (SF),De'Zhaun Stribling,00-0041035,WR,SF,IR / reserve,,109,2.4,2.4,2.4,0.0,160,65.0,0,,0.0,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Elijah Sarratt (BAL),Elijah Sarratt,00-0040876,WR,BAL,Plays this week,,110,2.3,2.3,2.3,2.1,114,120.0,1,2.3,2.72,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen Tolbert (MIA),Jalen Tolbert,00-0037666,WR,MIA,Plays this week,,111,2.2,2.2,2.2,2.2,112,126.0,1,2.2,2.95,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Van Jefferson (WAS),Van Jefferson,00-0036415,WR,WAS,Plays this week,,112,2.2,2.2,2.2,1.6,120,116.0,1,2.2,2.19,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Colbie Young (CIN),Colbie Young,00-0041069,WR,CIN,Plays this week,,113,2.1,2.1,2.1,1.2,128,117.0,1,2.1,2.08,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tory Horton (SEA),Tory Horton,00-0040648,WR,SEA,Plays this week,,114,2.1,2.1,2.1,1.3,127,114.0,1,2.1,2.24,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tre Harris (LAC),Tre Harris,00-0040727,WR,LAC,Not projected this week,Out (Wk 16) · Back,115,2.1,2.1,2.1,0.0,173,72.0,0,,7.29,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Darnell Mooney (NYG),Darnell Mooney,00-0036309,WR,NYG,Not projected this week,Out (Wk 16) · Knee,116,2.0,2.0,2.0,0.0,162,88.0,0,,3.78,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tai Felton (MIN),Tai Felton,00-0040154,WR,MIN,Plays this week,,117,1.8,1.8,1.8,1.3,126,136.0,1,1.8,2.57,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Olamide Zaccheaus (ATL),Olamide Zaccheaus,00-0035208,WR,ATL,Plays this week,,118,1.7,1.7,1.7,0.8,135,128.0,1,1.7,1.25,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Malik Benson (LV),Malik Benson,00-0040894,WR,LV,Plays this week,,119,1.6,1.6,1.6,0.3,146,119.0,1,1.6,0.24,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brycen Tremayne (CAR),Brycen Tremayne,00-0038840,WR,CAR,Plays this week,,120,1.6,1.6,1.6,0.9,133,135.0,1,1.6,1.48,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Darius Cooper (PHI),Darius Cooper,00-0040024,WR,PHI,Not projected this week,Out (Wk 16) · Knee,121,1.5,1.5,1.5,0.0,164,101.0,0,,6.35,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cedric Tillman (NO),Cedric Tillman,00-0038979,WR,NO,Plays this week,,122,1.4,1.4,1.4,0.4,144,134.0,1,1.4,0.2,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Skyler Bell (BUF),Skyler Bell,00-0041443,WR,BUF,Not projected this week,,123,1.4,1.4,1.4,0.0,169,124.0,0,,0.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Bryce Lance (NO),Bryce Lance,00-0041067,WR,NO,Not projected this week,,124,1.4,1.4,1.4,0.0,174,112.0,0,,1.9,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Roman Wilson (PIT),Roman Wilson,00-0039739,WR,PIT,Plays this week,,125,1.3,1.3,1.3,3.7,92,,1,1.3,6.15,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,KaVontae Turpin (DAL),KaVontae Turpin,00-0037801,WR,DAL,Plays this week,,126,1.3,1.3,1.3,3.2,97,,1,1.3,3.73,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Isaiah Bond (CLE),Isaiah Bond,00-0040782,WR,CLE,Not projected this week,,127,1.3,1.3,1.3,0.0,170,129.0,0,,1.13,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,John Metchie III (CAR),John Metchie III,00-0037614,WR,CAR,Plays this week,,128,1.2,1.2,1.2,2.7,103,,1,1.2,4.38,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Xavier Smith (LA),Xavier Smith,00-0038359,WR,LA,Plays this week,,129,1.1,1.1,1.1,2.6,104,,1,1.1,3.03,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cedrick Wilson Jr. (DET),Cedrick Wilson Jr.,00-0034418,WR,DET,Plays this week,,130,1.0,1.0,1.0,2.3,110,,1,1.0,2.1,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Deion Burks (IND),Deion Burks,00-0041132,WR,IND,Plays this week,,131,1.0,1.0,1.0,2.4,108,,1,1.0,1.47,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Quez Watkins (IND),Quez Watkins,00-0036271,WR,IND,Plays this week,,132,0.9,0.9,0.9,2.0,116,,1,0.9,2.94,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Chris Blair (ATL),Chris Blair,00-0036463,WR,ATL,Plays this week,,133,0.9,0.9,0.9,2.1,115,,1,0.9,1.29,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Derius Davis (LAC),Derius Davis,00-0038573,WR,LAC,Plays this week,,134,0.8,0.8,0.8,1.7,118,,1,0.8,1.93,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Isaiah Williams (NYJ),Isaiah Williams,00-0039451,WR,NYJ,Plays this week,,135,0.8,0.8,0.8,1.8,117,,1,0.8,4.3,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Cody White (MIN),Cody White,00-0035891,WR,MIN,Plays this week,,136,0.7,0.7,0.7,1.5,121,,1,0.7,3.35,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Bo Melton (GB),Bo Melton,00-0037091,WR,GB,Plays this week,,137,0.7,0.7,0.7,1.6,119,,1,0.7,1.68,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Elijah Moore (PHI),Elijah Moore,00-0036980,WR,PHI,Plays this week,,138,0.7,0.7,0.7,1.4,123,,1,0.7,1.38,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,KeAndre Lambert-Smith (LAC),KeAndre Lambert-Smith,00-0040184,WR,LAC,Plays this week,,139,0.5,0.5,0.5,1.3,125,,1,0.5,2.23,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tyrell Shavers (BUF),Tyrell Shavers,00-0038679,WR,BUF,Plays this week,,140,0.5,0.5,0.5,1.4,124,,1,0.5,1.67,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jaden Bradley (WAS),Jaden Bradley,00-0041176,WR,WAS,Plays this week,,141,0.4,0.4,0.4,0.9,132,,1,0.4,1.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalin Hyatt (NYG),Jalin Hyatt,00-0038938,WR,NYG,Plays this week,,142,0.4,0.4,0.4,1.1,129,,1,0.4,0.88,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Xavier Gipson (NYG),Xavier Gipson,00-0038496,WR,NYG,Plays this week,,143,0.4,0.4,0.4,1.0,130,,1,0.4,4.18,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jonathan Mingo (DAL),Jonathan Mingo,00-0039062,WR,DAL,Plays this week,,144,0.4,0.4,0.4,0.8,134,,1,0.4,0.85,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tylan Wallace (CLE),Tylan Wallace,00-0036630,WR,CLE,Plays this week,,145,0.4,0.4,0.4,1.0,131,,1,0.4,1.28,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dareke Young (LV),Dareke Young,00-0037093,WR,LV,Plays this week,,146,0.3,0.3,0.3,0.7,136,,1,0.3,0.37,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brandin Cooks (SF),Brandin Cooks,00-0031236,WR,SF,Plays this week,,147,0.3,0.3,0.3,0.5,139,,1,0.3,2.8,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jahdae Walker (CHI),Jahdae Walker,00-0040277,WR,CHI,Plays this week,,148,0.3,0.3,0.3,0.7,137,,1,0.3,0.95,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Mitchell Tinsley (CIN),Mitchell Tinsley,00-0038839,WR,CIN,Plays this week,,149,0.3,0.3,0.3,0.5,140,,1,0.3,1.38,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Malachi Corley (CLE),Malachi Corley,00-0039920,WR,CLE,Plays this week,,150,0.3,0.3,0.3,0.7,138,,1,0.3,0.78,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Andrew Armstrong (KC),Andrew Armstrong,00-0040298,WR,KC,Plays this week,,151,0.2,0.2,0.2,0.4,141,,1,0.2,1.56,11,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,J. Michael Sturdivant (GB),J. Michael Sturdivant,00-0040948,WR,GB,Plays this week,,152,0.2,0.2,0.2,0.4,142,,1,0.2,1.39,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Skyy Moore (GB),Skyy Moore,00-0038090,WR,GB,Plays this week,,153,0.2,0.2,0.2,0.4,143,,1,0.2,1.52,10,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Lucky Jackson (DET),Lucky Jackson,00-0038181,WR,DET,Plays this week,,154,0.2,0.2,0.2,0.3,147,,1,0.2,0.0,1,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Britain Covey (PHI),Britain Covey,00-0037132,WR,PHI,Plays this week,,155,0.2,0.2,0.2,0.3,148,,1,0.2,0.43,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Greg Dortch (BUF),Greg Dortch,00-0035500,WR,BUF,Plays this week,,156,0.2,0.2,0.2,0.3,149,,1,0.2,0.05,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Ke'Shawn Williams (ARI),Ke'Shawn Williams,00-0040534,WR,ARI,Plays this week,,157,0.2,0.2,0.2,0.4,145,,1,0.2,0.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Nikko Remigio (HOU),Nikko Remigio,00-0038519,WR,HOU,Plays this week,,158,0.1,0.1,0.1,0.2,151,,1,0.1,0.09,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Devin Duvernay (BAL),Devin Duvernay,00-0036331,WR,BAL,Plays this week,,159,0.1,0.1,0.1,0.3,150,,1,0.1,0.84,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tay Martin (DET),Tay Martin,00-0037524,WR,DET,Plays this week,,160,0.0,0.0,0.0,0.2,152,,1,0.0,0.27,15,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen Cropper (NO),Jalen Cropper,00-0038740,WR,NO,Plays this week,,161,0.0,0.0,0.0,0.2,153,,1,0.0,0.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,C.J. Williams (JAX),C.J. Williams,00-0041106,WR,JAX,Plays this week,,162,0.0,0.0,0.0,0.2,154,,1,0.0,0.52,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,K.J. Osborn (TEN),K.J. Osborn,00-0036345,WR,TEN,Plays this week,,163,0.0,0.0,0.0,0.2,155,,1,0.0,0.0,4,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Irvin Charles (SEA),Irvin Charles,00-0037156,WR,SEA,Plays this week,,164,0.0,0.0,0.0,0.1,158,,1,0.0,0.0,8,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jacob Cowing (SF),Jacob Cowing,00-0039365,WR,SF,Plays this week,,165,0.0,0.0,0.0,0.2,156,,1,0.0,0.9,13,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Malik McClain (NYJ),Malik McClain,00-0041267,WR,NYJ,Plays this week,,166,0.0,0.0,0.0,0.1,159,,1,0.0,0.0,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dillon Bell (CLE),Dillon Bell,00-0041342,WR,CLE,Plays this week,,167,0.0,0.0,0.0,0.2,157,,1,0.0,0.0,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Devontez Walker (BAL),Devontez Walker,00-0039792,WR,BAL,IR / reserve,,168,0.0,0.0,0.0,0.0,163,,0,,3.08,12,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Dyami Brown (WAS),Dyami Brown,00-0036626,WR,WAS,IR / reserve,,169,0.0,0.0,0.0,0.0,165,,0,,2.32,9,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Kameron Johnson (TB),Kameron Johnson,00-0039589,WR,TB,IR / reserve,,170,0.0,0.0,0.0,0.0,166,,0,,0.09,14,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Camden Brown (DAL),Camden Brown,00-0040930,WR,DAL,IR / reserve,Out (Wk 16) · Collarbone,171,0.0,0.0,0.0,0.0,167,,0,,0.48,6,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jalen Reagor (MIA),Jalen Reagor,00-0036387,WR,MIA,Not projected this week,Out (Wk 16) · Groin,172,0.0,0.0,0.0,0.0,168,,0,,0.53,3,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,DeAndre Carter (DET),DeAndre Carter,00-0031763,WR,DET,Not projected this week,,173,0.0,0.0,0.0,0.0,171,,0,,0.21,7,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Brennan Presley (LA),Brennan Presley,00-0040597,WR,LA,Not projected this week,,174,0.0,0.0,0.0,0.0,172,,0,,0.0,2,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Tim Patrick (NYJ),Tim Patrick,00-0033375,WR,NYJ,Not projected this week,,175,0.0,0.0,0.0,0.0,175,,0,,1.72,5,,0.0,Low
+17,live,2026-12-30T03:47:01+00:00,Jeshaun Jones (MIN),Jeshaun Jones,00-0039710,WR,MIN,Not projected this week,,176,0.0,0.0,0.0,0.0,176,,0,,0.86,7,,0.0,Low
