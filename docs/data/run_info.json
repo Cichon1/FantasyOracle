@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30T03:46:58+00:00",
+ "updated": "2026-12-30T11:48:58+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 16,
  "games_started": false,
- "reason": "schedule_and_lines,fp_rankings,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 35,
+   "seconds": 40,
    "ok": true
   },
   {
@@ -18,12 +18,12 @@
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 261,
+   "seconds": 326,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 16,
+   "seconds": 41,
    "ok": true
   }
  ],
@@ -68,8 +68,8 @@
    }
   },
   "inactive_rows": 0,
-  "players": 412,
-  "upcoming": 412,
+  "players": 410,
+  "upcoming": 410,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -88,13 +88,13 @@
   "week": 17,
   "next_frames": [],
   "last_week": 17,
-  "players": 458,
+  "players": 456,
   "out_this_week": 46,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 412,
+   "checked": 410,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 0,
@@ -102,17 +102,17 @@
    "out_last_row": 21,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
-  "training_snapshots": 47946,
+  "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 72,
-   "WR/TE": 56
+   "RB": 108,
+   "WR/TE": 62
   },
   "experts_ros_date": "2026-12-29 00:00:00",
-  "seconds": 15,
+  "seconds": 39,
   "model_cache": {
-   "hit": 18,
-   "miss": 0,
+   "hit": 0,
+   "miss": 18,
    "on": true
   },
   "top": {
@@ -127,13 +127,13 @@
     ],
     [
      "Brock Purdy",
-     21.4
+     21.3
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     23.7
+     23.8
     ],
     [
      "Christian McCaffrey",
@@ -151,17 +151,17 @@
     ],
     [
      "Trey McBride",
-     15.4
+     15.3
     ],
     [
      "Isaiah Likely",
-     13.9
+     14.0
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     23.0
+     22.7
     ],
     [
      "Ja'Marr Chase",
@@ -175,12 +175,14 @@
   }
  },
  "injuries_live": {
-  "nfl_week": 16,
-  "nfl_rows": 343,
+  "nfl_week": 17,
+  "nfl_rows": 70,
+  "nfl_matched": 70,
+  "nfl_unmatched": [],
   "espn_out": 23,
   "espn_unmatched": [],
-  "hash": "5fe505d49cf0",
-  "rows_added": 23,
+  "hash": "63e7c4c56245",
+  "rows_added": 20,
   "values_updated": 0
  }
 }
