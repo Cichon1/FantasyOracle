@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-30T11:48:58+00:00",
+ "updated": "2026-12-30T19:20:31+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 16,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,ftn_charting,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 44,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 1,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 326,
+   "seconds": 31,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 41,
+   "seconds": 14,
    "ok": true
   }
  ],
@@ -68,8 +68,8 @@
    }
   },
   "inactive_rows": 0,
-  "players": 410,
-  "upcoming": 410,
+  "players": 409,
+  "upcoming": 409,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -89,17 +89,17 @@
   "next_frames": [],
   "last_week": 17,
   "players": 456,
-  "out_this_week": 46,
+  "out_this_week": 47,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 410,
+   "checked": 409,
    "stale": 0,
    "stale_players": [],
    "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 21,
+   "out_last_row": 22,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
@@ -109,45 +109,45 @@
    "WR/TE": 62
   },
   "experts_ros_date": "2026-12-29 00:00:00",
-  "seconds": 39,
+  "seconds": 13,
   "model_cache": {
-   "hit": 0,
-   "miss": 18,
+   "hit": 18,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     24.1
+     23.4
     ],
     [
      "Joe Burrow",
-     23.0
+     22.5
     ],
     [
      "Brock Purdy",
-     21.3
+     21.2
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     23.8
+     24.0
     ],
     [
      "Christian McCaffrey",
-     21.7
+     21.4
     ],
     [
      "Kenneth Walker III",
-     20.6
+     20.4
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     17.9
+     17.5
     ],
     [
      "Trey McBride",
@@ -165,11 +165,11 @@
     ],
     [
      "Ja'Marr Chase",
-     20.8
+     20.4
     ],
     [
      "Justin Jefferson",
-     19.4
+     19.1
     ]
    ]
   }
@@ -179,10 +179,10 @@
   "nfl_rows": 70,
   "nfl_matched": 70,
   "nfl_unmatched": [],
-  "espn_out": 23,
+  "espn_out": 35,
   "espn_unmatched": [],
-  "hash": "63e7c4c56245",
-  "rows_added": 20,
+  "hash": "5ea310604bb5",
+  "rows_added": 32,
   "values_updated": 0
  }
 }
