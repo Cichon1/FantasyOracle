@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-31T15:46:37+00:00",
+ "updated": "2026-12-31T21:53:54+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 16,
  "games_started": false,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_news",
+ "reason": "schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 38,
+   "seconds": 34,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
    "step": "cloud_run.py results",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 372,
+   "seconds": 298,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 43,
+   "seconds": 30,
    "ok": true
   }
  ],
@@ -58,7 +58,7 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.968,
+    "sleeper": 0.956,
     "espn": 1.0
    },
    "availability": {
@@ -105,39 +105,39 @@
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 73,
-   "WR/TE": 55
+   "RB": 82,
+   "WR/TE": 59
   },
   "experts_ros_date": "2026-12-30 00:00:00",
-  "seconds": 41,
+  "seconds": 29,
   "model_cache": {
-   "hit": 0,
-   "miss": 18,
+   "hit": 6,
+   "miss": 12,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     23.7
+     23.5
     ],
     [
      "Joe Burrow",
-     22.7
+     22.8
     ],
     [
      "Brock Purdy",
-     21.2
+     21.3
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     24.1
+     24.0
     ],
     [
      "Christian McCaffrey",
-     21.2
+     21.3
     ],
     [
      "Kenneth Walker III",
@@ -151,7 +151,7 @@
     ],
     [
      "Isaiah Likely",
-     14.7
+     14.8
     ],
     [
      "Trey McBride",
@@ -179,9 +179,9 @@
   "nfl_rows": 330,
   "nfl_matched": 330,
   "nfl_unmatched": [],
-  "espn_out": 64,
+  "espn_out": 75,
   "espn_unmatched": [],
-  "hash": "21e962d51c62",
+  "hash": "81ce95f244f8",
   "rows_added": 30,
   "values_updated": 0
  }
