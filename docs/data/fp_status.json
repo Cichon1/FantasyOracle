@@ -1,39 +1,39 @@
 {
- "pulled_at": "2026-12-30T21:11-05:00",
+ "pulled_at": "2026-12-31T21:28-05:00",
  "cutoff_ros": "2026-12-28T23:35-05:00",
  "cutoff_weekly": "2026-12-28T23:35-05:00",
  "experts": {
   "weekly|QB": {
-   "default": 17,
-   "recent": 39
+   "default": 44,
+   "recent": 57
   },
   "weekly|RB": {
-   "default": 15,
-   "recent": 35
+   "default": 40,
+   "recent": 52
   },
   "weekly|WR": {
-   "default": 15,
-   "recent": 35
+   "default": 40,
+   "recent": 52
   },
   "weekly|TE": {
-   "default": 15,
-   "recent": 35
+   "default": 40,
+   "recent": 52
   },
   "ros|QB": {
    "default": 3,
-   "recent": 4
+   "recent": 2
   },
   "ros|RB": {
    "default": 3,
-   "recent": 4
+   "recent": 2
   },
   "ros|WR": {
    "default": 3,
-   "recent": 4
+   "recent": 2
   },
   "ros|TE": {
    "default": 3,
-   "recent": 4
+   "recent": 2
   }
  }
 }
