@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01T02:38:38+00:00",
+ "updated": "2027-01-01T10:13:26+00:00",
  "season": 2026,
  "projection_week": 17,
- "results_week": 16,
+ "results_week": 17,
  "games_started": true,
- "reason": "schedule_and_lines,fp_rankings,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 41,
+   "seconds": 40,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 168,
+   "seconds": 236,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 14,
+   "seconds": 42,
    "ok": true
   }
  ],
@@ -58,8 +58,8 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.963,
-    "espn": 1.0
+    "sleeper": 0.957,
+    "espn": 0.996
    },
    "availability": {
     "designated": 2,
@@ -69,7 +69,7 @@
   },
   "inactive_rows": 0,
   "players": 408,
-  "upcoming": 408,
+  "upcoming": 381,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -88,60 +88,81 @@
   "week": 17,
   "next_frames": [],
   "last_week": 17,
-  "players": 456,
-  "out_this_week": 48,
+  "players": 457,
+  "out_this_week": 56,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 408,
-   "stale": 0,
-   "stale_players": [],
+   "checked": 401,
+   "stale": 20,
+   "stale_players": [
+    "Derrick Henry (BAL): inputs through week 16, played week 17",
+    "Colbie Young (CIN): inputs through week 16, played week 17",
+    "Josh Cuevas (BAL): inputs through week 16, played week 17",
+    "Matthew Hibner (BAL): inputs through week 16, played week 17",
+    "Ja'Kobi Lane (BAL): inputs through week 16, played week 17",
+    "Dohnte Meyers (CIN): inputs through week 16, played week 17",
+    "Tahj Brooks (CIN): inputs through week 16, played week 17",
+    "Zay Flowers (BAL): inputs through week 16, played week 17",
+    "Andrei Iosivas (CIN): inputs through week 16, played week 17",
+    "Chase Brown (CIN): inputs through week 16, played week 17",
+    "Ja'Marr Chase (CIN): inputs through week 16, played week 17",
+    "Joe Burrow (CIN): inputs through week 16, played week 17",
+    "Tee Higgins (CIN): inputs through week 16, played week 17",
+    "Devin Duvernay (BAL): inputs through week 16, played week 17",
+    "Drew Sample (CIN): inputs through week 16, played week 17",
+    "Justice Hill (BAL): inputs through week 16, played week 17",
+    "Mike Gesicki (CIN): inputs through week 16, played week 17",
+    "Mark Andrews (BAL): inputs through week 16, played week 17",
+    "Samaje Perine (CIN): inputs through week 16, played week 17",
+    "Jacoby Brissett (BAL): inputs through week 16, played week 17"
+   ],
    "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 23,
+   "out_last_row": 24,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 82,
-   "WR/TE": 59
+   "RB": 77,
+   "WR/TE": 50
   },
   "experts_ros_date": "2026-12-31 00:00:00",
-  "seconds": 13,
+  "seconds": 41,
   "model_cache": {
-   "hit": 18,
-   "miss": 0,
+   "hit": 0,
+   "miss": 18,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     23.7
-    ],
-    [
-     "Joe Burrow",
-     22.8
+     23.3
     ],
     [
      "Brock Purdy",
-     21.5
+     21.8
+    ],
+    [
+     "Dak Prescott",
+     20.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     23.1
+     23.2
     ],
     [
      "Kenneth Walker III",
-     20.4
+     20.6
     ],
     [
      "James Cook",
-     18.7
+     18.6
     ]
    ],
    "TE": [
@@ -150,26 +171,26 @@
      17.5
     ],
     [
-     "Isaiah Likely",
-     14.8
+     "Trey McBride",
+     15.2
     ],
     [
-     "Trey McBride",
-     14.0
+     "Isaiah Likely",
+     14.1
     ]
    ],
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     22.2
-    ],
-    [
-     "Ja'Marr Chase",
-     19.9
+     21.6
     ],
     [
      "Justin Jefferson",
      18.8
+    ],
+    [
+     "George Pickens",
+     17.7
     ]
    ]
   }
@@ -179,10 +200,10 @@
   "nfl_rows": 371,
   "nfl_matched": 371,
   "nfl_unmatched": [],
-  "espn_out": 81,
+  "espn_out": 86,
   "espn_unmatched": [],
-  "hash": "3febfa28b704",
-  "rows_added": 74,
-  "values_updated": 111
+  "hash": "3ffb7f450cb4",
+  "rows_added": 34,
+  "values_updated": 0
  }
 }
