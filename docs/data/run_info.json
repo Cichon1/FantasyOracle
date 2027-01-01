@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01T10:13:26+00:00",
+ "updated": "2027-01-01T18:31:13+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 17,
  "games_started": true,
- "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters,injury_news",
+ "reason": "player_stats,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,expected_points,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 40,
+   "seconds": 35,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 5,
+   "seconds": 4,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 2,
+   "seconds": 3,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 1,
+   "seconds": 0,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 236,
+   "seconds": 183,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 42,
+   "seconds": 33,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.957,
+    "sleeper": 0.94,
     "espn": 0.996
    },
    "availability": {
     "designated": 2,
-    "news_unlikely": 1,
+    "news_unlikely": 2,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 408,
-  "upcoming": 381,
+  "players": 406,
+  "upcoming": 379,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -89,15 +89,17 @@
   "next_frames": [],
   "last_week": 17,
   "players": 457,
-  "out_this_week": 56,
+  "out_this_week": 54,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 401,
-   "stale": 20,
+   "checked": 403,
+   "stale": 24,
    "stale_players": [
     "Derrick Henry (BAL): inputs through week 16, played week 17",
+    "Cam Grandy (CIN): inputs through week 16, played week 17",
+    "Jack Endries (CIN): inputs through week 16, played week 17",
     "Colbie Young (CIN): inputs through week 16, played week 17",
     "Josh Cuevas (BAL): inputs through week 16, played week 17",
     "Matthew Hibner (BAL): inputs through week 16, played week 17",
@@ -116,21 +118,23 @@
     "Mike Gesicki (CIN): inputs through week 16, played week 17",
     "Mark Andrews (BAL): inputs through week 16, played week 17",
     "Samaje Perine (CIN): inputs through week 16, played week 17",
-    "Jacoby Brissett (BAL): inputs through week 16, played week 17"
+    "Jacoby Brissett (BAL): inputs through week 16, played week 17",
+    "Nick Vannett (BAL): inputs through week 16, played week 17",
+    "Elijah Sarratt (BAL): inputs through week 16, played week 17"
    ],
    "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 24,
+   "out_last_row": 26,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 77,
-   "WR/TE": 50
+   "RB": 93,
+   "WR/TE": 58
   },
   "experts_ros_date": "2026-12-31 00:00:00",
-  "seconds": 41,
+  "seconds": 32,
   "model_cache": {
    "hit": 0,
    "miss": 18,
@@ -140,15 +144,15 @@
    "QB": [
     [
      "Josh Allen",
-     23.3
+     23.4
     ],
     [
      "Brock Purdy",
-     21.8
+     21.7
     ],
     [
      "Dak Prescott",
-     20.8
+     20.9
     ]
    ],
    "RB": [
@@ -158,7 +162,7 @@
     ],
     [
      "Kenneth Walker III",
-     20.6
+     20.4
     ],
     [
      "James Cook",
@@ -182,11 +186,11 @@
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     21.6
+     22.6
     ],
     [
      "Justin Jefferson",
-     18.8
+     18.7
     ],
     [
      "George Pickens",
@@ -200,10 +204,10 @@
   "nfl_rows": 371,
   "nfl_matched": 371,
   "nfl_unmatched": [],
-  "espn_out": 86,
+  "espn_out": 88,
   "espn_unmatched": [],
-  "hash": "3ffb7f450cb4",
-  "rows_added": 34,
+  "hash": "15b8be823b68",
+  "rows_added": 33,
   "values_updated": 0
  }
 }
