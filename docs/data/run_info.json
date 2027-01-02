@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-02T05:46:14+00:00",
+ "updated": "2027-01-02T13:27:18+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 17,
  "games_started": true,
- "reason": "schedule_and_lines,fp_rankings,injury_news",
+ "reason": "player_stats,play_by_play,schedule_and_lines,injury_reports,depth_charts,rosters",
  "steps": [
   {
    "step": "bash",
-   "seconds": 41,
+   "seconds": 34,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 3,
+   "seconds": 5,
    "ok": true
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 3,
+   "seconds": 2,
    "ok": true
   },
   {
@@ -33,17 +33,17 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 154,
+   "seconds": 67,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 12,
+   "seconds": 41,
    "ok": true
   }
  ],
@@ -130,29 +130,29 @@
   "training_snapshots": 47937,
   "rounds": {
    "QB": 50,
-   "RB": 93,
-   "WR/TE": 58
+   "RB": 85,
+   "WR/TE": 85
   },
   "experts_ros_date": "2027-01-01 00:00:00",
-  "seconds": 11,
+  "seconds": 40,
   "model_cache": {
-   "hit": 18,
-   "miss": 0,
+   "hit": 0,
+   "miss": 18,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     23.6
+     23.5
     ],
     [
      "Brock Purdy",
-     21.7
+     22.0
     ],
     [
      "Dak Prescott",
-     20.7
+     20.5
     ]
    ],
    "RB": [
@@ -207,7 +207,7 @@
   "espn_out": 140,
   "espn_unmatched": [],
   "hash": "ee5ed91f06fb",
-  "rows_added": 49,
-  "values_updated": 214
+  "rows_added": 36,
+  "values_updated": 0
  }
 }
