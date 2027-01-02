@@ -1,132 +1,132 @@
 {
- "pulled_at": "2026-12-31T21:28-05:00",
+ "pulled_at": "2027-01-01T21:26-05:00",
  "pages": 8,
- "expert_pages": 45,
+ "expert_pages": 41,
  "errors": [],
- "expert_pages_waiting": 17,
+ "expert_pages_waiting": 0,
  "cutoff_ros": "2026-12-28T23:35-05:00",
  "cutoff_weekly": "2026-12-28T23:35-05:00",
  "panels": {
   "weekly|QB": {
-   "default": 44,
-   "recent": 57,
+   "default": 42,
+   "recent": 71,
    "recent_acc": 20,
-   "listed": 136,
+   "listed": 137,
    "public_pages": 71,
    "recent_rule": "since cutoff",
    "players": {
     "default": 85,
     "recent": 35,
-    "recent_acc": 40
+    "recent_acc": 35
    },
-   "agree_recent": 0.996,
-   "agree_recent_acc": 0.998
+   "agree_recent": 0.994,
+   "agree_recent_acc": 0.997
   },
   "weekly|RB": {
    "default": 40,
-   "recent": 52,
+   "recent": 66,
    "recent_acc": 20,
-   "listed": 127,
+   "listed": 128,
    "public_pages": 66,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 146,
-    "recent": 99,
+    "default": 142,
+    "recent": 98,
     "recent_acc": 101
    },
-   "agree_recent": 0.931,
-   "agree_recent_acc": 0.979
-  },
-  "weekly|WR": {
-   "default": 40,
-   "recent": 52,
-   "recent_acc": 20,
-   "listed": 127,
-   "public_pages": 66,
-   "recent_rule": "since cutoff",
-   "players": {
-    "default": 226,
-    "recent": 108,
-    "recent_acc": 116
-   },
-   "agree_recent": 0.993,
+   "agree_recent": 0.968,
    "agree_recent_acc": 0.993
   },
-  "weekly|TE": {
-   "default": 40,
-   "recent": 52,
+  "weekly|WR": {
+   "default": 39,
+   "recent": 66,
    "recent_acc": 20,
-   "listed": 127,
+   "listed": 128,
    "public_pages": 66,
    "recent_rule": "since cutoff",
    "players": {
-    "default": 128,
-    "recent": 45,
-    "recent_acc": 50
+    "default": 219,
+    "recent": 107,
+    "recent_acc": 135
    },
-   "agree_recent": 0.997,
+   "agree_recent": 0.989,
+   "agree_recent_acc": 0.994
+  },
+  "weekly|TE": {
+   "default": 39,
+   "recent": 66,
+   "recent_acc": 20,
+   "listed": 128,
+   "public_pages": 66,
+   "recent_rule": "since cutoff",
+   "players": {
+    "default": 127,
+    "recent": 41,
+    "recent_acc": 43
+   },
+   "agree_recent": 0.996,
    "agree_recent_acc": 0.997
   },
   "ros|QB": {
    "default": 3,
-   "recent": 2,
-   "recent_acc": 2,
-   "listed": 25,
-   "public_pages": 14,
+   "recent": 3,
+   "recent_acc": 3,
+   "listed": 23,
+   "public_pages": 13,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 64,
-    "recent": 46,
-    "recent_acc": 46
+    "recent": 50,
+    "recent_acc": 50
    },
-   "agree_recent": 0.989,
-   "agree_recent_acc": 0.989
+   "agree_recent": 0.979,
+   "agree_recent_acc": 0.979
   },
   "ros|RB": {
    "default": 3,
-   "recent": 2,
-   "recent_acc": 2,
-   "listed": 20,
-   "public_pages": 14,
+   "recent": 3,
+   "recent_acc": 3,
+   "listed": 19,
+   "public_pages": 13,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 107,
-    "recent": 103,
-    "recent_acc": 103
+    "recent": 104,
+    "recent_acc": 104
    },
-   "agree_recent": 0.977,
-   "agree_recent_acc": 0.977
+   "agree_recent": 0.931,
+   "agree_recent_acc": 0.931
   },
   "ros|WR": {
    "default": 3,
-   "recent": 2,
-   "recent_acc": 2,
-   "listed": 21,
-   "public_pages": 14,
+   "recent": 3,
+   "recent_acc": 3,
+   "listed": 19,
+   "public_pages": 13,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 137,
-    "recent": 129,
-    "recent_acc": 129
+    "recent": 130,
+    "recent_acc": 130
    },
-   "agree_recent": 0.935,
-   "agree_recent_acc": 0.935
+   "agree_recent": 0.903,
+   "agree_recent_acc": 0.903
   },
   "ros|TE": {
    "default": 3,
-   "recent": 2,
-   "recent_acc": 2,
-   "listed": 21,
-   "public_pages": 14,
+   "recent": 3,
+   "recent_acc": 3,
+   "listed": 19,
+   "public_pages": 13,
    "recent_rule": "fallback: last 7 days",
    "players": {
     "default": 62,
     "recent": 61,
     "recent_acc": 61
    },
-   "agree_recent": 0.973,
-   "agree_recent_acc": 0.973
+   "agree_recent": 0.949,
+   "agree_recent_acc": 0.949
   }
  },
- "stamp": "71f8fccea1ac"
+ "stamp": "37e1b66baa33"
 }
