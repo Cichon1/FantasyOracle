@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01T18:31:13+00:00",
+ "updated": "2027-01-02T00:02:13+00:00",
  "season": 2026,
  "projection_week": 17,
  "results_week": 17,
  "games_started": true,
- "reason": "player_stats,schedule_and_lines,injury_reports,depth_charts,rosters,snap_counts,expected_points,injury_news",
+ "reason": "schedule_and_lines,injury_news",
  "steps": [
   {
    "step": "bash",
-   "seconds": 35,
+   "seconds": 36,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/fp_inject.py fpdata",
-   "seconds": 4,
+   "seconds": 6,
    "ok": true
   },
   {
@@ -23,27 +23,27 @@
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/weather.py --data",
-   "seconds": 3,
+   "seconds": 32,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/injuries_live.py --data",
-   "seconds": 1,
+   "seconds": 2,
    "ok": true
   },
   {
    "step": "/home/runner/work/FantasyOracle/FantasyOracle/automation/inactives_nfl.py --season",
-   "seconds": 0,
+   "seconds": 1,
    "ok": true
   },
   {
    "step": "cloud_run.py project",
-   "seconds": 183,
+   "seconds": 39,
    "ok": true
   },
   {
    "step": "cloud_run.py ros",
-   "seconds": 33,
+   "seconds": 18,
    "ok": true
   }
  ],
@@ -58,18 +58,18 @@
   "weekly_blend": {
    "blend": "model+Sleeper+ESPN",
    "coverage": {
-    "sleeper": 0.94,
+    "sleeper": 0.936,
     "espn": 0.996
    },
    "availability": {
     "designated": 2,
-    "news_unlikely": 2,
+    "news_unlikely": 0,
     "unlikely_play": 0.15
    }
   },
   "inactive_rows": 0,
-  "players": 406,
-  "upcoming": 379,
+  "players": 404,
+  "upcoming": 377,
   "season_scoreboard": {
    "model": 0.3961,
    "experts": 0.3927,
@@ -89,12 +89,12 @@
   "next_frames": [],
   "last_week": 17,
   "players": 457,
-  "out_this_week": 54,
+  "out_this_week": 56,
   "on_bye": 0,
   "this_week_source": "official",
   "next_game_rows": 0,
   "freshness": {
-   "checked": 403,
+   "checked": 401,
    "stale": 24,
    "stale_players": [
     "Derrick Henry (BAL): inputs through week 16, played week 17",
@@ -124,7 +124,7 @@
    ],
    "manual_out_skipped": 0,
    "not_expected_next_game": [],
-   "out_last_row": 26,
+   "out_last_row": 28,
    "rule": "every player projected to play has inputs through his latest played game (out players and manual return estimates excepted: the return-timing model prices their missed games)"
   },
   "training_snapshots": 47937,
@@ -134,45 +134,45 @@
    "WR/TE": 58
   },
   "experts_ros_date": "2026-12-31 00:00:00",
-  "seconds": 32,
+  "seconds": 17,
   "model_cache": {
-   "hit": 0,
-   "miss": 18,
+   "hit": 18,
+   "miss": 0,
    "on": true
   },
   "top": {
    "QB": [
     [
      "Josh Allen",
-     23.4
+     23.5
     ],
     [
      "Brock Purdy",
-     21.7
+     21.8
     ],
     [
      "Dak Prescott",
-     20.9
+     20.8
     ]
    ],
    "RB": [
     [
      "Jahmyr Gibbs",
-     23.2
+     23.1
     ],
     [
      "Kenneth Walker III",
-     20.4
+     20.7
     ],
     [
-     "James Cook",
-     18.6
+     "Ashton Jeanty",
+     19.3
     ]
    ],
    "TE": [
     [
      "Brock Bowers",
-     17.5
+     17.6
     ],
     [
      "Trey McBride",
@@ -186,7 +186,7 @@
    "WR": [
     [
      "Jaxon Smith-Njigba",
-     22.6
+     22.5
     ],
     [
      "Justin Jefferson",
@@ -194,20 +194,20 @@
     ],
     [
      "George Pickens",
-     17.7
+     17.5
     ]
    ]
   }
  },
  "injuries_live": {
   "nfl_week": 17,
-  "nfl_rows": 371,
-  "nfl_matched": 371,
+  "nfl_rows": 375,
+  "nfl_matched": 375,
   "nfl_unmatched": [],
-  "espn_out": 88,
+  "espn_out": 134,
   "espn_unmatched": [],
-  "hash": "15b8be823b68",
-  "rows_added": 33,
-  "values_updated": 0
+  "hash": "178bd730b5f6",
+  "rows_added": 40,
+  "values_updated": 25
  }
 }
